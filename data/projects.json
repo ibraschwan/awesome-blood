@@ -1,105 +1,2450 @@
 [
-  {"name": "Blood", "url": "https://github.com/anomalyco/blood", "cat": "official", "official": true, "desc": "The language repository: self-hosting compiler, standard library, first-party packages, apps, editor support and docs."},
-  {"name": "blood-lang.org", "url": "https://blood-lang.org", "cat": "official", "official": true, "desc": "Official website with the install command, feature overview and links."},
-  {"name": "Releases", "url": "https://github.com/anomalyco/blood/releases", "cat": "official", "official": true, "desc": "Prebuilt toolchains for macOS arm64, Linux x86-64 and Linux arm64, with SHA256SUMS."},
-  {"name": "Guide", "url": "https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md", "cat": "official", "official": true, "desc": "The official guide: language, ownership, effects, testing, packages, FFI, concurrency, UI and performance."},
-  {"name": "Examples", "url": "https://github.com/anomalyco/blood/blob/dev/examples/README.md", "cat": "official", "official": true, "desc": "Small programs from the language repository."},
-  {"name": "Agent skill", "url": "https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md", "cat": "official", "official": true, "desc": "Instructions for coding agents: syntax to write, std signatures, pitfalls and the CLI."},
-  {"name": "Editor support", "url": "https://github.com/anomalyco/blood/blob/dev/editors/README.md", "cat": "official", "official": true, "desc": "Official setup for VS Code, Zed, Neovim and Sublime Text, using the built-in language server."},
-  {"name": "Discord", "url": "https://discord.gg/blood-lang", "cat": "official", "official": true, "desc": "Community server linked from blood-lang.org."},
-  {"name": "tree-sitter-blood", "url": "https://github.com/anomalyco/tree-sitter-blood", "cat": "official", "official": true, "desc": "Tree-sitter grammar for Blood, a generated parser mirror."},
-  {"name": "blood-benchmarks", "url": "https://github.com/anomalyco/blood-benchmarks", "cat": "official", "official": true, "desc": "Benchmark suite comparing Blood with Rust, C, C++, Go and Zig, with the code to reproduce it."},
-  {"name": "thorn", "url": "https://github.com/anomalyco/thorn", "cat": "official", "official": true, "desc": "Package manager and build system with JavaScript recipes, written in Blood."},
-  {"name": "thorn-packages", "url": "https://github.com/anomalyco/thorn-packages", "cat": "official", "official": true, "desc": "The default package registry for thorn."},
-  {"name": "bpack", "url": "https://github.com/anomalyco/bpack", "cat": "official", "official": true, "desc": "Builds Linux OCI images from Dockerfiles without Docker, BuildKit or a daemon."},
-  {"name": "casket", "url": "https://github.com/anomalyco/casket", "cat": "official", "official": true, "desc": "Native build isolation for Linux and macOS."},
-  {"name": "blood-watch", "url": "https://github.com/anomalyco/blood-watch", "cat": "official", "official": true, "desc": "Tracks public Blood repositories on GitHub. Written in Blood."},
-  {"name": "bgrep", "url": "https://github.com/anomalyco/blood/tree/dev/apps/bgrep", "cat": "devtools", "official": true, "desc": "Recursive search that prints matches in a ripgrep-style format."},
-  {"name": "bbat", "url": "https://github.com/anomalyco/blood/tree/dev/apps/bbat", "cat": "devtools", "official": true, "desc": "A cat clone with syntax highlighting and Git change markers."},
-  {"name": "bcsv", "url": "https://github.com/anomalyco/blood/tree/dev/apps/bcsv", "cat": "devtools", "official": true, "desc": "Filters, selects, slices and summarizes CSV and TSV files."},
-  {"name": "bdu", "url": "https://github.com/anomalyco/blood/tree/dev/apps/bdu", "cat": "devtools", "official": true, "desc": "Interactive and scriptable disk usage analyzer."},
-  {"name": "bmd", "url": "https://github.com/anomalyco/blood/tree/dev/apps/bmd", "cat": "devtools", "official": true, "desc": "Renders Markdown to a styled terminal document or semantic HTML."},
-  {"name": "bterm", "url": "https://github.com/anomalyco/blood/tree/dev/apps/bterm", "cat": "terminal", "official": true, "desc": "Desktop terminal built with Blood's own UI toolkit."},
-
-  {"name": "Blood by Example", "url": "https://github.com/Auhely/blood-by-example", "cat": "learning", "desc": "Runnable examples, tests and exercises in English and Spanish."},
-  {"name": "bloodlings", "url": "https://github.com/mcncl/bloodlings", "cat": "learning", "desc": "Small exercises for learning Blood step by step."},
-  {"name": "blood-samples", "url": "https://github.com/closetheloop-dev/blood-samples", "cat": "learning", "desc": "Sample programs aimed at TypeScript and Rust developers."},
-
-  {"name": "Blood Native demo", "url": "https://x.com/erkamyaman_ng/status/2135994546345374146", "cat": "videos", "video": true, "desc": "Launch video for Blood Native by its author."},
-  {"name": "BloodQL demo", "url": "https://x.com/heyuros/status/2136218581457310039", "cat": "videos", "video": true, "desc": "Launch video for BloodQL by its author."},
-  {"name": "HexEngine demo", "url": "https://x.com/Elkhatebai/status/2136194027234218401", "cat": "videos", "video": true, "desc": "Author's video of HexEngine running local inference on Snapdragon hardware."},
-  {"name": "handoff demo", "url": "https://x.com/MrGon134/status/2136342483097575866", "cat": "videos", "video": true, "desc": "Author's introduction to handoff."},
-  {"name": "Blood Programming Language Tested: 13x Faster, or a Tie?", "url": "https://www.youtube.com/watch?v=cGYjkdwOkx4", "cat": "videos", "video": true, "review": true, "desc": "Language review by Eigen Panda. Its benchmark results are the reviewer's own."},
-  {"name": "Is This The New Rust? Blood Language First Look", "url": "https://www.youtube.com/watch?v=kSsBdt8bqr8", "cat": "videos", "video": true, "review": true, "desc": "First-look review by WEBdoze. Its benchmark results are the reviewer's own."},
-
-  {"name": "Made with Blood", "url": "https://madewithblood.com", "cat": "directories", "desc": "Independent community directory with project pages, votes and live demos."},
-  {"name": "madewithblood-cli", "url": "https://github.com/Versatly/madewithblood-cli", "cat": "directories", "desc": "Blood CLI for the Made with Blood directory."},
-
-  {"name": "Blood Native", "url": "https://github.com/erkamyaman/blood-native", "cat": "mobile", "featured": true, "video_url": "https://x.com/erkamyaman_ng/status/2135994546345374146", "desc": "Write iOS and Android apps in Blood that render real native views through React Native's Fabric, run with Expo."},
-  {"name": "BloodQL", "url": "https://github.com/UrosNikolic/bloodql", "cat": "databases", "featured": true, "demo": "https://bloodql.com", "video_url": "https://x.com/heyuros/status/2136218581457310039", "desc": "Open-source database GUI for PostgreSQL, MySQL, SQLite and ClickHouse on macOS and Linux."},
-  {"name": "HexEngine", "url": "https://github.com/abdelkareemkobo/hexengine", "cat": "agents", "featured": true, "video_url": "https://x.com/Elkhatebai/status/2136194027234218401", "desc": "Local LLM and speech inference for Snapdragon NPUs with a Blood core. Research project; a legacy C host remains in the repo."},
-  {"name": "handoff", "url": "https://github.com/Mrgon134/handoff", "cat": "agents", "featured": true, "video_url": "https://x.com/MrGon134/status/2136342483097575866", "desc": "Local CLI that turns a Claude Code, Codex CLI or OpenCode session plus git state into a handoff brief for the next agent."},
-
-  {"name": "Fleam Code Editor", "url": "https://github.com/anartz/Blood-Ide", "cat": "editors", "desc": "Native code editor for Blood with autocompletion, inline errors and one-key check, test and run."},
-  {"name": "Blood Oath", "url": "https://github.com/komplexkonjugat/blood-oath", "cat": "security", "desc": "Proves requires/ensures contracts on Blood functions or returns a counterexample, with Lean 4 cross-checks."},
-  {"name": "Undermind", "url": "https://github.com/eznix86/undermind", "cat": "devtools", "desc": "Runs a Procfile and cron jobs from one binary on Linux, macOS and in containers."},
-  {"name": "bsoup", "url": "https://github.com/dallas-ng/bsoup", "cat": "formats", "demo": "https://bsoup.dallasng.me/", "desc": "Beautiful Soup port that parses, searches, edits and prints broken HTML, plus RSS and Atom."},
-  {"name": "bctx", "url": "https://github.com/saadel/bctx", "cat": "agents", "desc": "Local codebase context engine and MCP server for coding agents, backed by SQLite FTS5."},
-  {"name": "blood-react-compiler", "url": "https://github.com/saadel/blood-react-compiler", "cat": "web", "demo": "https://saadel.dev/brc/", "desc": "Auto-memoizing TSX/JSX React compiler, native and WebAssembly."},
-  {"name": "skbd-blood", "url": "https://github.com/starkwm/skbd-blood", "cat": "platform", "desc": "Experimental Blood port of skbd, the macOS keyboard shortcut daemon."},
-  {"name": "stark-blood", "url": "https://github.com/starkwm/stark-blood", "cat": "platform", "desc": "Blood libraries for macOS system services: global hotkeys, app lifecycle, timers and fd watching."},
-  {"name": "bludcord", "url": "https://github.com/binoverfl0w/bludcord", "cat": "desktop", "demo": "https://binoverfl0w.github.io/bludcord/", "desc": "A Discord client written in Blood."},
-  {"name": "sennctl", "url": "https://github.com/binoverfl0w/sennctl", "cat": "platform", "desc": "Controls Sennheiser MOMENTUM 5 headphones from the Linux terminal. Unofficial."},
-  {"name": "discord.blood", "url": "https://github.com/infinitytmbots/discord.blood", "cat": "networking", "demo": "https://discord.bloodpkgs.org/", "desc": "Discord bot library with slash commands, components, typed events, sharding and offline testing."},
-  {"name": "mongo.blood", "url": "https://github.com/infinitytmbots/mongo.blood", "cat": "databases", "demo": "https://mongo.bloodpkgs.org/", "desc": "MongoDB client."},
-  {"name": "bson.blood", "url": "https://github.com/infinitytmbots/bson.blood", "cat": "formats", "demo": "https://bson.bloodpkgs.org/", "desc": "MongoDB BSON and Extended JSON."},
-  {"name": "humanize.blood", "url": "https://github.com/infinitytmbots/humanize.blood", "cat": "libraries", "desc": "Formats numbers, byte sizes, durations and times as readable text."},
-  {"name": "BLADE", "url": "https://github.com/ryuzcorp/blade", "cat": "web", "desc": "Proof-of-concept Durable Objects runtime that runs JavaScript and TypeScript apps with KV, queues and cron."},
-  {"name": "argos", "url": "https://github.com/ribelo/argos", "cat": "agents", "desc": "Headless virtual Wayland window manager for AI agents, built on bwl."},
-  {"name": "bwl", "url": "https://github.com/ribelo/bwl", "cat": "platform", "desc": "Pure-Blood Wayland wire codec, protocol codegen, headless compositor and client library."},
-  {"name": "BloodChef", "url": "https://github.com/slfg/bloodChef", "cat": "security", "desc": "Single-binary CyberChef-style CLI for encoding, hashing, regex and forensics pipelines."},
-  {"name": "blood.nix", "url": "https://github.com/sakompella/blood.nix", "cat": "build", "desc": "Nix packaging for Blood and buildBloodPackage for Blood projects."},
-  {"name": "Mandelblood", "url": "https://github.com/fbehrens/mandelblood", "cat": "graphics", "demo": "https://mandelblood.aufb.de/", "desc": "Deep-zoom Mandelbrot explorer compiled to WebAssembly."},
-  {"name": "Blood Pressure", "url": "https://github.com/fedeya/blood-pressure", "cat": "terminal", "desc": "Turns CPU load into a beating heart in your terminal; it flatlines when the process exits."},
-  {"name": "Bloodboard", "url": "https://github.com/dennist12/bloodboard", "cat": "web", "desc": "Small kanban board with server-rendered HTML and SQLite."},
-  {"name": "Blood Metal", "url": "https://github.com/0xZKnw/blood-metal", "cat": "graphics", "desc": "Apple Metal compute bindings with typed wrappers."},
-  {"name": "baoc", "url": "https://github.com/WillCraig/baoc", "cat": "devtools", "demo": "https://willcraig.github.io/baoc/", "desc": "Fetches Advent of Code puzzles and submits answers from your shell."},
-
-  {"name": "native-kit", "url": "https://github.com/danielwh2/native-kit", "cat": "platform", "desc": "macOS SDK for background browser automation, embedded WebKit and Apple Silicon media."},
-  {"name": "BloodDB", "url": "https://github.com/0xkernveil/BloodDB", "cat": "databases", "desc": "Single-file versioned database with branches, three-way merge and vector search, aimed at local data and agent memory."},
-  {"name": "batatui", "url": "https://github.com/orhun/batatui", "cat": "terminal", "desc": "Terminal UI library, a rewrite of Ratatui."},
-  {"name": "microgpt-blood", "url": "https://github.com/vixhal-baraiya/microgpt-blood", "cat": "science", "desc": "Minimal, dependency-free GPT training and inference."},
-  {"name": "Marrow", "url": "https://github.com/MarrowMC/marrow", "cat": "games", "desc": "Standalone Minecraft mod loader with live reload and headless testing."},
-  {"name": "retina", "url": "https://github.com/BenGFly/retina", "cat": "graphics", "desc": "GPU path tracer built for AI agents that make films."},
-  {"name": "blood-computer-use", "url": "https://github.com/robzilla1738/blood-computer-use", "cat": "agents", "desc": "Lets AI agents use Mac apps in the background: MCP server, CLI, C library and Blood package."},
-  {"name": "blood-transfusion", "url": "https://github.com/robzilla1738/blood-transfusion", "cat": "networking", "desc": "End-to-end encrypted file transfer between two computers using a short code."},
-  {"name": "blood-nix (grisetio)", "url": "https://github.com/grisetio/blood-nix", "cat": "build", "desc": "Nix packages, modules, templates and a hermetic builder for Blood."},
-  {"name": "bgpu", "url": "https://github.com/Joseluk/bgpu", "cat": "graphics", "desc": "Cross-platform graphics API in pure Blood."},
-  {"name": "bpip", "url": "https://github.com/tryalan-ai/bpip", "cat": "build", "desc": "Drop-in pip implementation shipped as a native binary."},
-  {"name": "blood-mcp", "url": "https://github.com/AndreaGriffiths11/blood-mcp", "cat": "agents", "desc": "An MCP server written in Blood."},
-  {"name": "Murmur", "url": "https://github.com/mattmartinez/Murmur", "cat": "media", "desc": "Background dictation for Hyprland."},
-  {"name": "paint2blood", "url": "https://github.com/haalp/paint2blood", "cat": "devtools", "desc": "Ports Python, Go, TypeScript and Rust code to Blood and checks the result against the original."},
-  {"name": "uq", "url": "https://github.com/kaumnen/uq", "cat": "devtools", "desc": "Command-line processor for YAML, JSON, XML, TOML and more."},
-  {"name": "bliggity", "url": "https://github.com/Den1zzDev/bliggity", "cat": "devtools", "desc": "Unofficial rewrite of ziggity with subprocess-free Git reads."},
-  {"name": "vein (ferdiunal)", "url": "https://github.com/ferdiunal/vein", "cat": "web", "desc": "Web framework written in Blood."},
-  {"name": "blood-nix (polyvariant)", "url": "https://github.com/polyvariant/blood-nix", "cat": "build", "desc": "Nix packaging for Blood applications."},
-  {"name": "iceblood", "url": "https://github.com/nicosuave/iceblood", "cat": "databases", "desc": "Apache Iceberg-native analytics engine."},
-  {"name": "spatter", "url": "https://github.com/rvcas/spatter", "cat": "databases", "desc": "Drizzle-style type-safe SQL query builder."},
-  {"name": "vein (atresnjo)", "url": "https://github.com/atresnjo/vein", "cat": "mobile", "desc": "Write apps in Blood and get real UIKit and AppKit views on iPhone and Mac."},
-  {"name": "bloodyframes", "url": "https://github.com/tuancookiez-hub/bloodyframes", "cat": "media", "desc": "Videos from code: SVG, captions, footage, sound, shaders and 3D. A rewrite of fframes."},
-  {"name": "bloodborne", "url": "https://github.com/sxnzs/bloodborne", "cat": "agents", "desc": "A Blood fork of the Pi coding agent."},
-  {"name": "hyper-blood", "url": "https://github.com/tunnckoCoreHQ/hyper-blood", "cat": "web", "desc": "Define an API once and get the server, OpenAPI, MCP tools, auth, a CLI and typed clients."},
-  {"name": "blu", "url": "https://github.com/cortesi/blu", "cat": "systems", "desc": "Embeddable Luau runtime with type checker, bytecode compiler, VM and WebAssembly playground."},
-  {"name": "blood-aws (guizmaii)", "url": "https://github.com/guizmaii-opensource/blood-aws", "cat": "networking", "desc": "Unofficial AWS SDK generated from AWS Smithy models."},
-  {"name": "b3code", "url": "https://github.com/maria-rcks/b3code", "cat": "agents", "desc": "T3 Code rewritten in Blood."},
-  {"name": "oxy", "url": "https://github.com/mysbryce/oxy", "cat": "desktop", "desc": "Lightweight cross-platform desktop application framework."},
-  {"name": "Necronomicon", "url": "https://github.com/sxnzs/necronomicon", "cat": "directories", "desc": "Live tracker that ranks Blood projects and serves them over MCP. Written in Blood."},
-  {"name": "blood-note", "url": "https://github.com/andcross-studio/blood-note", "cat": "graphics", "desc": "Early-stage typesetter: styled text and a width in, positioned lines out."},
-  {"name": "blood-oath (baronunread)", "url": "https://github.com/baronunread/blood-oath", "cat": "web", "desc": "Accounts and sign-in for Blood apps."},
-  {"name": "vitals", "url": "https://github.com/cabrinha/vitals", "cat": "networking", "desc": "OpenTelemetry traces, metrics and logs over OTLP/HTTP."},
-  {"name": "bloodbank", "url": "https://github.com/consolelabs/bloodbank", "cat": "directories", "desc": "Directory of Blood packages, each installed and type-checked."},
-  {"name": "bernel", "url": "https://github.com/maria-rcks/bernel", "cat": "systems", "desc": "A kernel that runs Linux programs."},
-  {"name": "clottr", "url": "https://github.com/maria-rcks/clottr", "cat": "desktop", "desc": "Small screenshot tool for the Mac."},
-  {"name": "macml-blood", "url": "https://github.com/pottekkat/macml-blood", "cat": "platform", "desc": "Bindings for Apple's on-device Vision, Speech, Natural Language, Translation and Foundation Models frameworks."},
-  {"name": "gyrase", "url": "https://github.com/zaydiscold/gyrase", "cat": "science", "desc": "Searches, aligns, translates and cleans DNA and protein files on Mac and Linux."}
+ {
+  "name": "Blood",
+  "url": "https://github.com/anomalyco/blood",
+  "cat": "official",
+  "official": true,
+  "desc": "The language repository: self-hosting compiler, standard library, first-party packages, apps, editor support and docs."
+ },
+ {
+  "name": "blood-lang.org",
+  "url": "https://blood-lang.org",
+  "cat": "official",
+  "official": true,
+  "desc": "Official website with the install command, feature overview and links."
+ },
+ {
+  "name": "Releases",
+  "url": "https://github.com/anomalyco/blood/releases",
+  "cat": "official",
+  "official": true,
+  "desc": "Prebuilt toolchains for macOS arm64, Linux x86-64 and Linux arm64, with SHA256SUMS."
+ },
+ {
+  "name": "Guide",
+  "url": "https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md",
+  "cat": "official",
+  "official": true,
+  "desc": "The official guide: language, ownership, effects, testing, packages, FFI, concurrency, UI and performance."
+ },
+ {
+  "name": "Examples",
+  "url": "https://github.com/anomalyco/blood/blob/dev/examples/README.md",
+  "cat": "official",
+  "official": true,
+  "desc": "Small programs from the language repository."
+ },
+ {
+  "name": "Agent skill",
+  "url": "https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md",
+  "cat": "official",
+  "official": true,
+  "desc": "Instructions for coding agents: syntax to write, std signatures, pitfalls and the CLI."
+ },
+ {
+  "name": "Editor support",
+  "url": "https://github.com/anomalyco/blood/blob/dev/editors/README.md",
+  "cat": "official",
+  "official": true,
+  "desc": "Official setup for VS Code, Zed, Neovim and Sublime Text, using the built-in language server."
+ },
+ {
+  "name": "Discord",
+  "url": "https://discord.gg/blood-lang",
+  "cat": "official",
+  "official": true,
+  "desc": "Community server linked from blood-lang.org."
+ },
+ {
+  "name": "tree-sitter-blood",
+  "url": "https://github.com/anomalyco/tree-sitter-blood",
+  "cat": "official",
+  "official": true,
+  "desc": "Tree-sitter grammar for Blood, a generated parser mirror."
+ },
+ {
+  "name": "blood-benchmarks",
+  "url": "https://github.com/anomalyco/blood-benchmarks",
+  "cat": "official",
+  "official": true,
+  "desc": "Benchmark suite comparing Blood with Rust, C, C++, Go and Zig, with the code to reproduce it."
+ },
+ {
+  "name": "thorn",
+  "url": "https://github.com/anomalyco/thorn",
+  "cat": "official",
+  "official": true,
+  "desc": "Package manager and build system with JavaScript recipes, written in Blood."
+ },
+ {
+  "name": "thorn-packages",
+  "url": "https://github.com/anomalyco/thorn-packages",
+  "cat": "official",
+  "official": true,
+  "desc": "The default package registry for thorn."
+ },
+ {
+  "name": "bpack",
+  "url": "https://github.com/anomalyco/bpack",
+  "cat": "official",
+  "official": true,
+  "desc": "Builds Linux OCI images from Dockerfiles without Docker, BuildKit or a daemon."
+ },
+ {
+  "name": "casket",
+  "url": "https://github.com/anomalyco/casket",
+  "cat": "official",
+  "official": true,
+  "desc": "Native build isolation for Linux and macOS."
+ },
+ {
+  "name": "blood-watch",
+  "url": "https://github.com/anomalyco/blood-watch",
+  "cat": "official",
+  "official": true,
+  "desc": "Tracks public Blood repositories on GitHub. Written in Blood."
+ },
+ {
+  "name": "bgrep",
+  "url": "https://github.com/anomalyco/blood/tree/dev/apps/bgrep",
+  "cat": "devtools",
+  "official": true,
+  "desc": "Recursive search that prints matches in a ripgrep-style format."
+ },
+ {
+  "name": "bbat",
+  "url": "https://github.com/anomalyco/blood/tree/dev/apps/bbat",
+  "cat": "devtools",
+  "official": true,
+  "desc": "A cat clone with syntax highlighting and Git change markers."
+ },
+ {
+  "name": "bcsv",
+  "url": "https://github.com/anomalyco/blood/tree/dev/apps/bcsv",
+  "cat": "devtools",
+  "official": true,
+  "desc": "Filters, selects, slices and summarizes CSV and TSV files."
+ },
+ {
+  "name": "bdu",
+  "url": "https://github.com/anomalyco/blood/tree/dev/apps/bdu",
+  "cat": "devtools",
+  "official": true,
+  "desc": "Interactive and scriptable disk usage analyzer."
+ },
+ {
+  "name": "bmd",
+  "url": "https://github.com/anomalyco/blood/tree/dev/apps/bmd",
+  "cat": "devtools",
+  "official": true,
+  "desc": "Renders Markdown to a styled terminal document or semantic HTML."
+ },
+ {
+  "name": "bterm",
+  "url": "https://github.com/anomalyco/blood/tree/dev/apps/bterm",
+  "cat": "terminal",
+  "official": true,
+  "desc": "Desktop terminal built with Blood's own UI toolkit."
+ },
+ {
+  "name": "Blood by Example",
+  "url": "https://github.com/Auhely/blood-by-example",
+  "cat": "learning",
+  "desc": "Runnable examples, tests and exercises in English and Spanish."
+ },
+ {
+  "name": "bloodlings",
+  "url": "https://github.com/mcncl/bloodlings",
+  "cat": "learning",
+  "desc": "Small exercises for learning Blood step by step."
+ },
+ {
+  "name": "blood-samples",
+  "url": "https://github.com/closetheloop-dev/blood-samples",
+  "cat": "learning",
+  "desc": "Sample programs aimed at TypeScript and Rust developers."
+ },
+ {
+  "name": "Blood Native demo",
+  "url": "https://x.com/erkamyaman_ng/status/2135994546345374146",
+  "cat": "videos",
+  "video": true,
+  "desc": "Launch video for Blood Native by its author."
+ },
+ {
+  "name": "BloodQL demo",
+  "url": "https://x.com/heyuros/status/2136218581457310039",
+  "cat": "videos",
+  "video": true,
+  "desc": "Launch video for BloodQL by its author."
+ },
+ {
+  "name": "HexEngine demo",
+  "url": "https://x.com/Elkhatebai/status/2136194027234218401",
+  "cat": "videos",
+  "video": true,
+  "desc": "Author's video of HexEngine running local inference on Snapdragon hardware."
+ },
+ {
+  "name": "handoff demo",
+  "url": "https://x.com/MrGon134/status/2136342483097575866",
+  "cat": "videos",
+  "video": true,
+  "desc": "Author's introduction to handoff."
+ },
+ {
+  "name": "Blood Programming Language Tested: 13x Faster, or a Tie?",
+  "url": "https://www.youtube.com/watch?v=cGYjkdwOkx4",
+  "cat": "videos",
+  "video": true,
+  "review": true,
+  "desc": "Language review by Eigen Panda. Its benchmark results are the reviewer's own."
+ },
+ {
+  "name": "Is This The New Rust? Blood Language First Look",
+  "url": "https://www.youtube.com/watch?v=kSsBdt8bqr8",
+  "cat": "videos",
+  "video": true,
+  "review": true,
+  "desc": "First-look review by WEBdoze. Its benchmark results are the reviewer's own."
+ },
+ {
+  "name": "Made with Blood",
+  "url": "https://madewithblood.com",
+  "cat": "directories",
+  "desc": "Independent community directory with project pages, votes and live demos."
+ },
+ {
+  "name": "madewithblood-cli",
+  "url": "https://github.com/Versatly/madewithblood-cli",
+  "cat": "directories",
+  "desc": "Blood CLI for the Made with Blood directory."
+ },
+ {
+  "name": "Blood Native",
+  "url": "https://github.com/erkamyaman/blood-native",
+  "cat": "mobile",
+  "featured": true,
+  "video_url": "https://x.com/erkamyaman_ng/status/2135994546345374146",
+  "desc": "Write iOS and Android apps in Blood that render real native views through React Native's Fabric, run with Expo."
+ },
+ {
+  "name": "BloodQL",
+  "url": "https://github.com/UrosNikolic/bloodql",
+  "cat": "databases",
+  "featured": true,
+  "demo": "https://bloodql.com",
+  "video_url": "https://x.com/heyuros/status/2136218581457310039",
+  "desc": "Open-source database GUI for PostgreSQL, MySQL, SQLite and ClickHouse on macOS and Linux."
+ },
+ {
+  "name": "HexEngine",
+  "url": "https://github.com/abdelkareemkobo/hexengine",
+  "cat": "agents",
+  "featured": true,
+  "video_url": "https://x.com/Elkhatebai/status/2136194027234218401",
+  "desc": "Local LLM and speech inference for Snapdragon NPUs with a Blood core. Research project; a legacy C host remains in the repo."
+ },
+ {
+  "name": "handoff",
+  "url": "https://github.com/Mrgon134/handoff",
+  "cat": "agents",
+  "featured": true,
+  "video_url": "https://x.com/MrGon134/status/2136342483097575866",
+  "desc": "Local CLI that turns a Claude Code, Codex CLI or OpenCode session plus git state into a handoff brief for the next agent."
+ },
+ {
+  "name": "Fleam Code Editor",
+  "url": "https://github.com/anartz/Blood-Ide",
+  "cat": "editors",
+  "desc": "Native code editor for Blood with autocompletion, inline errors and one-key check, test and run."
+ },
+ {
+  "name": "Blood Oath",
+  "url": "https://github.com/komplexkonjugat/blood-oath",
+  "cat": "security",
+  "desc": "Proves requires/ensures contracts on Blood functions or returns a counterexample, with Lean 4 cross-checks."
+ },
+ {
+  "name": "Undermind",
+  "url": "https://github.com/eznix86/undermind",
+  "cat": "devtools",
+  "desc": "Runs a Procfile and cron jobs from one binary on Linux, macOS and in containers."
+ },
+ {
+  "name": "bsoup",
+  "url": "https://github.com/dallas-ng/bsoup",
+  "cat": "formats",
+  "demo": "https://bsoup.dallasng.me/",
+  "desc": "Beautiful Soup port that parses, searches, edits and prints broken HTML, plus RSS and Atom."
+ },
+ {
+  "name": "bctx",
+  "url": "https://github.com/saadel/bctx",
+  "cat": "agents",
+  "desc": "Local codebase context engine and MCP server for coding agents, backed by SQLite FTS5."
+ },
+ {
+  "name": "blood-react-compiler",
+  "url": "https://github.com/saadel/blood-react-compiler",
+  "cat": "web",
+  "demo": "https://saadel.dev/brc/",
+  "desc": "Auto-memoizing TSX/JSX React compiler, native and WebAssembly."
+ },
+ {
+  "name": "skbd-blood",
+  "url": "https://github.com/starkwm/skbd-blood",
+  "cat": "platform",
+  "desc": "Experimental Blood port of skbd, the macOS keyboard shortcut daemon."
+ },
+ {
+  "name": "stark-blood",
+  "url": "https://github.com/starkwm/stark-blood",
+  "cat": "platform",
+  "desc": "Blood libraries for macOS system services: global hotkeys, app lifecycle, timers and fd watching."
+ },
+ {
+  "name": "bludcord",
+  "url": "https://github.com/binoverfl0w/bludcord",
+  "cat": "desktop",
+  "demo": "https://binoverfl0w.github.io/bludcord/",
+  "desc": "A Discord client written in Blood."
+ },
+ {
+  "name": "sennctl",
+  "url": "https://github.com/binoverfl0w/sennctl",
+  "cat": "platform",
+  "desc": "Controls Sennheiser MOMENTUM 5 headphones from the Linux terminal. Unofficial."
+ },
+ {
+  "name": "discord.blood (infinitytmbots)",
+  "url": "https://github.com/infinitytmbots/discord.blood",
+  "cat": "networking",
+  "demo": "https://discord.bloodpkgs.org/",
+  "desc": "Discord bot library with slash commands, components, typed events, sharding and offline testing."
+ },
+ {
+  "name": "mongo.blood",
+  "url": "https://github.com/infinitytmbots/mongo.blood",
+  "cat": "databases",
+  "demo": "https://mongo.bloodpkgs.org/",
+  "desc": "MongoDB client."
+ },
+ {
+  "name": "bson.blood",
+  "url": "https://github.com/infinitytmbots/bson.blood",
+  "cat": "formats",
+  "demo": "https://bson.bloodpkgs.org/",
+  "desc": "MongoDB BSON and Extended JSON."
+ },
+ {
+  "name": "humanize.blood",
+  "url": "https://github.com/infinitytmbots/humanize.blood",
+  "cat": "libraries",
+  "desc": "Formats numbers, byte sizes, durations and times as readable text."
+ },
+ {
+  "name": "BLADE",
+  "url": "https://github.com/ryuzcorp/blade",
+  "cat": "web",
+  "desc": "Proof-of-concept Durable Objects runtime that runs JavaScript and TypeScript apps with KV, queues and cron."
+ },
+ {
+  "name": "argos",
+  "url": "https://github.com/ribelo/argos",
+  "cat": "agents",
+  "desc": "Headless virtual Wayland window manager for AI agents, built on bwl."
+ },
+ {
+  "name": "bwl",
+  "url": "https://github.com/ribelo/bwl",
+  "cat": "platform",
+  "desc": "Pure-Blood Wayland wire codec, protocol codegen, headless compositor and client library."
+ },
+ {
+  "name": "BloodChef",
+  "url": "https://github.com/slfg/bloodChef",
+  "cat": "security",
+  "desc": "Single-binary CyberChef-style CLI for encoding, hashing, regex and forensics pipelines."
+ },
+ {
+  "name": "blood.nix",
+  "url": "https://github.com/sakompella/blood.nix",
+  "cat": "build",
+  "desc": "Nix packaging for Blood and buildBloodPackage for Blood projects."
+ },
+ {
+  "name": "Mandelblood",
+  "url": "https://github.com/fbehrens/mandelblood",
+  "cat": "graphics",
+  "demo": "https://mandelblood.aufb.de/",
+  "desc": "Deep-zoom Mandelbrot explorer compiled to WebAssembly."
+ },
+ {
+  "name": "Blood Pressure",
+  "url": "https://github.com/fedeya/blood-pressure",
+  "cat": "terminal",
+  "desc": "Turns CPU load into a beating heart in your terminal; it flatlines when the process exits."
+ },
+ {
+  "name": "Bloodboard",
+  "url": "https://github.com/dennist12/bloodboard",
+  "cat": "web",
+  "desc": "Small kanban board with server-rendered HTML and SQLite."
+ },
+ {
+  "name": "Blood Metal",
+  "url": "https://github.com/0xZKnw/blood-metal",
+  "cat": "graphics",
+  "desc": "Apple Metal compute bindings with typed wrappers."
+ },
+ {
+  "name": "baoc",
+  "url": "https://github.com/WillCraig/baoc",
+  "cat": "devtools",
+  "demo": "https://willcraig.github.io/baoc/",
+  "desc": "Fetches Advent of Code puzzles and submits answers from your shell."
+ },
+ {
+  "name": "native-kit",
+  "url": "https://github.com/danielwh2/native-kit",
+  "cat": "platform",
+  "desc": "macOS SDK for background browser automation, embedded WebKit and Apple Silicon media."
+ },
+ {
+  "name": "BloodDB",
+  "url": "https://github.com/0xkernveil/BloodDB",
+  "cat": "databases",
+  "desc": "Single-file versioned database with branches, three-way merge and vector search, aimed at local data and agent memory."
+ },
+ {
+  "name": "batatui",
+  "url": "https://github.com/orhun/batatui",
+  "cat": "terminal",
+  "desc": "Terminal UI library, a rewrite of Ratatui."
+ },
+ {
+  "name": "microgpt-blood",
+  "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+  "cat": "science",
+  "desc": "Minimal, dependency-free GPT training and inference."
+ },
+ {
+  "name": "Marrow",
+  "url": "https://github.com/MarrowMC/marrow",
+  "cat": "games",
+  "desc": "Standalone Minecraft mod loader with live reload and headless testing."
+ },
+ {
+  "name": "retina",
+  "url": "https://github.com/BenGFly/retina",
+  "cat": "graphics",
+  "desc": "GPU path tracer built for AI agents that make films."
+ },
+ {
+  "name": "blood-computer-use",
+  "url": "https://github.com/robzilla1738/blood-computer-use",
+  "cat": "agents",
+  "desc": "Lets AI agents use Mac apps in the background: MCP server, CLI, C library and Blood package."
+ },
+ {
+  "name": "blood-transfusion",
+  "url": "https://github.com/robzilla1738/blood-transfusion",
+  "cat": "networking",
+  "desc": "End-to-end encrypted file transfer between two computers using a short code."
+ },
+ {
+  "name": "blood-nix (grisetio)",
+  "url": "https://github.com/grisetio/blood-nix",
+  "cat": "build",
+  "desc": "Nix packages, modules, templates and a hermetic builder for Blood."
+ },
+ {
+  "name": "bgpu",
+  "url": "https://github.com/Joseluk/bgpu",
+  "cat": "graphics",
+  "desc": "Cross-platform graphics API in pure Blood."
+ },
+ {
+  "name": "bpip",
+  "url": "https://github.com/tryalan-ai/bpip",
+  "cat": "build",
+  "desc": "Drop-in pip implementation shipped as a native binary."
+ },
+ {
+  "name": "blood-mcp",
+  "url": "https://github.com/AndreaGriffiths11/blood-mcp",
+  "cat": "agents",
+  "desc": "An MCP server written in Blood."
+ },
+ {
+  "name": "Murmur",
+  "url": "https://github.com/mattmartinez/Murmur",
+  "cat": "media",
+  "desc": "Background dictation for Hyprland."
+ },
+ {
+  "name": "paint2blood",
+  "url": "https://github.com/haalp/paint2blood",
+  "cat": "devtools",
+  "desc": "Ports Python, Go, TypeScript and Rust code to Blood and checks the result against the original."
+ },
+ {
+  "name": "uq",
+  "url": "https://github.com/kaumnen/uq",
+  "cat": "devtools",
+  "desc": "Command-line processor for YAML, JSON, XML, TOML and more."
+ },
+ {
+  "name": "bliggity",
+  "url": "https://github.com/Den1zzDev/bliggity",
+  "cat": "devtools",
+  "desc": "Unofficial rewrite of ziggity with subprocess-free Git reads."
+ },
+ {
+  "name": "vein (ferdiunal)",
+  "url": "https://github.com/ferdiunal/vein",
+  "cat": "web",
+  "desc": "Web framework written in Blood."
+ },
+ {
+  "name": "blood-nix (polyvariant)",
+  "url": "https://github.com/polyvariant/blood-nix",
+  "cat": "build",
+  "desc": "Nix packaging for Blood applications."
+ },
+ {
+  "name": "iceblood",
+  "url": "https://github.com/nicosuave/iceblood",
+  "cat": "databases",
+  "desc": "Apache Iceberg-native analytics engine."
+ },
+ {
+  "name": "spatter",
+  "url": "https://github.com/rvcas/spatter",
+  "cat": "databases",
+  "desc": "Drizzle-style type-safe SQL query builder."
+ },
+ {
+  "name": "vein (atresnjo)",
+  "url": "https://github.com/atresnjo/vein",
+  "cat": "mobile",
+  "desc": "Write apps in Blood and get real UIKit and AppKit views on iPhone and Mac."
+ },
+ {
+  "name": "bloodyframes",
+  "url": "https://github.com/tuancookiez-hub/bloodyframes",
+  "cat": "media",
+  "desc": "Videos from code: SVG, captions, footage, sound, shaders and 3D. A rewrite of fframes."
+ },
+ {
+  "name": "bloodborne",
+  "url": "https://github.com/sxnzs/bloodborne",
+  "cat": "agents",
+  "desc": "A Blood fork of the Pi coding agent."
+ },
+ {
+  "name": "hyper-blood",
+  "url": "https://github.com/tunnckoCoreHQ/hyper-blood",
+  "cat": "web",
+  "desc": "Define an API once and get the server, OpenAPI, MCP tools, auth, a CLI and typed clients."
+ },
+ {
+  "name": "blu",
+  "url": "https://github.com/cortesi/blu",
+  "cat": "systems",
+  "desc": "Embeddable Luau runtime with type checker, bytecode compiler, VM and WebAssembly playground."
+ },
+ {
+  "name": "blood-aws (guizmaii)",
+  "url": "https://github.com/guizmaii-opensource/blood-aws",
+  "cat": "networking",
+  "desc": "Unofficial AWS SDK generated from AWS Smithy models."
+ },
+ {
+  "name": "b3code",
+  "url": "https://github.com/maria-rcks/b3code",
+  "cat": "agents",
+  "desc": "T3 Code rewritten in Blood."
+ },
+ {
+  "name": "oxy",
+  "url": "https://github.com/mysbryce/oxy",
+  "cat": "desktop",
+  "desc": "Lightweight cross-platform desktop application framework."
+ },
+ {
+  "name": "Necronomicon",
+  "url": "https://github.com/sxnzs/necronomicon",
+  "cat": "directories",
+  "desc": "Live tracker that ranks Blood projects and serves them over MCP. Written in Blood."
+ },
+ {
+  "name": "blood-note",
+  "url": "https://github.com/andcross-studio/blood-note",
+  "cat": "graphics",
+  "desc": "Early-stage typesetter: styled text and a width in, positioned lines out."
+ },
+ {
+  "name": "blood-oath (baronunread)",
+  "url": "https://github.com/baronunread/blood-oath",
+  "cat": "web",
+  "desc": "Accounts and sign-in for Blood apps."
+ },
+ {
+  "name": "vitals",
+  "url": "https://github.com/cabrinha/vitals",
+  "cat": "networking",
+  "desc": "OpenTelemetry traces, metrics and logs over OTLP/HTTP."
+ },
+ {
+  "name": "bloodbank",
+  "url": "https://github.com/consolelabs/bloodbank",
+  "cat": "directories",
+  "desc": "Directory of Blood packages, each installed and type-checked."
+ },
+ {
+  "name": "bernel",
+  "url": "https://github.com/maria-rcks/bernel",
+  "cat": "systems",
+  "desc": "A kernel that runs Linux programs."
+ },
+ {
+  "name": "clottr",
+  "url": "https://github.com/maria-rcks/clottr",
+  "cat": "desktop",
+  "desc": "Small screenshot tool for the Mac."
+ },
+ {
+  "name": "macml-blood",
+  "url": "https://github.com/pottekkat/macml-blood",
+  "cat": "platform",
+  "desc": "Bindings for Apple's on-device Vision, Speech, Natural Language, Translation and Foundation Models frameworks."
+ },
+ {
+  "name": "gyrase",
+  "url": "https://github.com/zaydiscold/gyrase",
+  "cat": "science",
+  "desc": "Searches, aligns, translates and cleans DNA and protein files on Mac and Linux."
+ },
+ {
+  "name": "Awesome Blood (HOL)",
+  "url": "https://github.com/hashgraph-online/awesome-blood",
+  "cat": "directories",
+  "desc": "Curated list of guides, packages, tools and examples for Blood, maintained by Hashgraph Online."
+ },
+ {
+  "name": "Awesome Blood (Ucok23)",
+  "url": "https://github.com/Ucok23/awesome-blood",
+  "cat": "directories",
+  "desc": "Curated list of resources, libraries, tools and projects for Blood."
+ },
+ {
+  "name": "Term1zz",
+  "url": "https://github.com/Den1zzDev/Term1zz",
+  "cat": "terminal",
+  "desc": "Terminal environment manager and dotfile orchestrator for Linux and macOS, built with the batatui terminal UI library."
+ },
+ {
+  "name": "capnp-blood",
+  "url": "https://github.com/Hebilicious/capnp-blood",
+  "cat": "formats",
+  "desc": "Cap'n Proto wire format, framing and two-party RPC runtime in pure Blood."
+ },
+ {
+  "name": "hemocharts",
+  "url": "https://github.com/fcaravaca/hemocharts",
+  "cat": "graphics",
+  "desc": "Data visualization library with a zero-dependency core and SVG and WebAssembly canvas renderers; an experiment.",
+  "demo": "https://fcaravaca.github.io/hemocharts/"
+ },
+ {
+  "name": "Blood2D",
+  "url": "https://github.com/sapatevaibhav/blood2D",
+  "cat": "games",
+  "desc": "Code-first 2D game framework for native Android games, with Aseprite decoding; independent and pre-alpha."
+ },
+ {
+  "name": "BloodTriage",
+  "url": "https://github.com/0xkernveil/BloodTriage",
+  "cat": "security",
+  "desc": "Preflight security scanner for AI model packages and release binaries from Hugging Face, Ollama and local files."
+ },
+ {
+  "name": "Awesome Blood (TechDev009)",
+  "url": "https://github.com/TechDev009/awesome-blood",
+  "cat": "directories",
+  "desc": "Curated index and interactive website of open-source repositories built with Blood.",
+  "demo": "https://techdev009.github.io/awesome-blood/"
+ },
+ {
+  "name": "vessel (cabrinha)",
+  "url": "https://github.com/cabrinha/vessel",
+  "cat": "devtools",
+  "desc": "Native Kubernetes API client built on Blood's http and yaml packages."
+ },
+ {
+  "name": "mqtt",
+  "url": "https://github.com/infinitytmbots/mqtt.blood",
+  "cat": "networking",
+  "desc": "MQTT 5.0 and 3.1.1 client over TCP, TLS and WebSocket; not for production yet.",
+  "demo": "https://mqtt.bloodpkgs.org/"
+ },
+ {
+  "name": "bloodsweeper",
+  "url": "https://github.com/luiscleto/bloodsweeper",
+  "cat": "games",
+  "desc": "Minesweeper with a no-guess assist and a blood theme, interface included.",
+  "demo": "https://cleto.dev/bloodsweeper/"
+ },
+ {
+  "name": "bleet",
+  "url": "https://github.com/maria-rcks/bleet",
+  "cat": "devtools",
+  "desc": "Runs jobs on whichever of your machines has room and shows them all on one page; early work."
+ },
+ {
+  "name": "blood-totem",
+  "url": "https://github.com/neiii/blood-totem",
+  "cat": "graphics",
+  "desc": "Unofficial port of the TOTEMui instrument components (faders, meters, scopes and readouts) for native apps."
+ },
+ {
+  "name": "arteria",
+  "url": "https://github.com/regueiroangel/arteria",
+  "cat": "media",
+  "desc": "Motion graphics renderer that turns a JSON scene file into an MP4, designed for use by agents."
+ },
+ {
+  "name": "The Last Elevator",
+  "url": "https://github.com/Adolanium/the-last-elevator",
+  "cat": "graphics",
+  "desc": "45-second short film rendered entirely by a path tracer written in Blood."
+ },
+ {
+  "name": "Systole",
+  "url": "https://github.com/GabrielCoelhoCruz/systole",
+  "cat": "media",
+  "desc": "Native Mac music player for Spotify, Audius and local files."
+ },
+ {
+  "name": "jsonschema-blood",
+  "url": "https://github.com/Hebilicious/jsonschema-blood",
+  "cat": "formats",
+  "desc": "JSON Schema Draft 2020-12 validator in pure Blood."
+ },
+ {
+  "name": "blood-aws",
+  "url": "https://github.com/adonm/blood-aws",
+  "cat": "libraries",
+  "desc": "AWS SigV4 request signer, S3 XML handling, S3 Tables ARN parsing and multi-cloud URI library in pure Blood."
+ },
+ {
+  "name": "rules_blood",
+  "url": "https://github.com/agluszak/rules_blood",
+  "cat": "build",
+  "desc": "Community-maintained Bazel 9+ rules with hermetic toolchains for Blood; not affiliated with Anomaly."
+ },
+ {
+  "name": "CrustyRedForge",
+  "url": "https://github.com/cyuxSz/CrustyRedForge",
+  "cat": "devtools",
+  "desc": "Experimental engine that searches for Rust and Blood implementations of a function and checks they produce identical output."
+ },
+ {
+  "name": "Bloodline (evalexpr)",
+  "url": "https://github.com/evalexpr/bloodline",
+  "cat": "devtools",
+  "desc": "Gource rewrite that replays Git history in a window or exports it as SVG or MP4, with code survival reports."
+ },
+ {
+  "name": "Blood Scanner",
+  "url": "https://github.com/hashgraph-online/blood-scanner",
+  "cat": "security",
+  "desc": "Static security scanner and trust scoring for Blood projects, also available as a GitHub Action."
+ },
+ {
+  "name": "Cyclops",
+  "url": "https://github.com/jimnguyendev/cyclops",
+  "cat": "agents",
+  "desc": "Headless browser for agents with its own HTML, CSS and DevTools protocol implementation and V8 for scripts; young.",
+  "demo": "https://jimnguyendev.github.io/cyclops/"
+ },
+ {
+  "name": "Redspine",
+  "url": "https://github.com/lifk/Redspine",
+  "cat": "mobile",
+  "desc": "Self-hosted reading library and native Android reader that tracks what you have read; personal test project."
+ },
+ {
+  "name": "bed",
+  "url": "https://github.com/maria-rcks/bed",
+  "cat": "devtools",
+  "desc": "sed for Linux, built on Anomaly's bsed with the same output and exit codes."
+ },
+ {
+  "name": "Bloodline (mattmartinez)",
+  "url": "https://github.com/mattmartinez/Bloodline",
+  "cat": "graphics",
+  "desc": "Visualizes a Git repository as an animated circulatory system."
+ },
+ {
+  "name": "bqtools",
+  "url": "https://github.com/phughesmcr/bqtools",
+  "cat": "games",
+  "desc": "Quake tools: a QuakeC compiler, a virtual machine and translators in both directions between QuakeC and Blood."
+ },
+ {
+  "name": "BTaffy",
+  "url": "https://github.com/six-tech/BTaffy",
+  "cat": "graphics",
+  "desc": "Port of the Taffy CSS layout engine covering Flexbox, Grid, Block and Float.",
+  "demo": "https://six-tech.github.io/BTaffy/"
+ },
+ {
+  "name": "hnsw (superintelligenceco)",
+  "url": "https://github.com/superintelligenceco/hnsw",
+  "cat": "science",
+  "desc": "SIMD-accelerated HNSW approximate nearest neighbor vector index."
+ },
+ {
+  "name": "bloodmagic",
+  "url": "https://github.com/voidfab/bloodmagic",
+  "cat": "graphics",
+  "desc": "Modular UI, graphics and audio toolkit with GPU primitives, plugin architecture and WebAssembly playgrounds.",
+  "demo": "https://voidfab.github.io/bloodmagic/"
+ },
+ {
+  "name": "btmux",
+  "url": "https://github.com/7331/btmux",
+  "cat": "terminal",
+  "desc": "tmux 3.5a-compatible terminal multiplexer for running and driving background programs from agents."
+ },
+ {
+  "name": "Red Cart",
+  "url": "https://github.com/AhmetSIRIM/red-cart-android",
+  "cat": "mobile",
+  "desc": "Experimental Android e-commerce app that rebuilds an open-source Kotlin shop app to test Blood on Android."
+ },
+ {
+  "name": "Bloodshot (DaniGarridoNunez)",
+  "url": "https://github.com/DaniGarridoNunez/bloodshot",
+  "cat": "media",
+  "desc": "Native Mac screen recorder and editor with automatic zooms, camera overlay, captions and an MCP server."
+ },
+ {
+  "name": "Glimpse",
+  "url": "https://github.com/ExtraBinoss/Glimpse",
+  "cat": "desktop",
+  "desc": "Native file previewer for GNOME Files that shows images, PDFs, video and 3D models and edits text in place."
+ },
+ {
+  "name": "Hemoglobin",
+  "url": "https://github.com/G-man3207/Hemoglobin",
+  "cat": "web",
+  "desc": "Web browser for Linux written from scratch with its own HTML, CSS and JavaScript engines, usable by people and agents; young and unaudited.",
+  "demo": "https://hemoglobin.io"
+ },
+ {
+  "name": "Bloodcord",
+  "url": "https://github.com/Logan9312/Bloodcord",
+  "cat": "networking",
+  "desc": "Discord library for building bots; early and subject to breaking changes."
+ },
+ {
+  "name": "Hemogram",
+  "url": "https://github.com/Maty910/hemogram",
+  "cat": "agents",
+  "desc": "Read-only view over OpenCode sessions, Engram memories and an Obsidian vault."
+ },
+ {
+  "name": "drive",
+  "url": "https://github.com/Noisemaker111/drive",
+  "cat": "devtools",
+  "desc": "Command-line client and protocol for driving a running game or app and diffing its frame against a reference; early."
+ },
+ {
+  "name": "25 states",
+  "url": "https://github.com/RVYNP/25-states",
+  "cat": "web",
+  "desc": "Interactive web page showing 59 US House districts as throwable stickers, with physics written in Blood.",
+  "demo": "https://25-states.election-crossover.workers.dev"
+ },
+ {
+  "name": "reylo-blood",
+  "url": "https://github.com/RockITFuel/reylo-blood",
+  "cat": "databases",
+  "desc": "Checks Blood SQL queries against a real PostgreSQL schema and migrations for types, nullability and row counts."
+ },
+ {
+  "name": "blood-osc",
+  "url": "https://github.com/TahvoDev/blood-osc",
+  "cat": "networking",
+  "desc": "Open Sound Control library with binary codec, UDP I/O, SLIP framing and address pattern matching."
+ },
+ {
+  "name": "Parallel Worlds",
+  "url": "https://github.com/Taskmaster-1/parallel-worlds",
+  "cat": "games",
+  "desc": "Small city simulation that runs two futures side by side so you can change one thing and compare the outcomes.",
+  "demo": "https://taskmaster-1.github.io/parallel-worlds/"
+ },
+ {
+  "name": "Bloodroot",
+  "url": "https://github.com/Wibias/bloodroot",
+  "cat": "desktop",
+  "desc": "Native Windows disk-space explorer with a live map, cleanup findings and read-only Git worktree review."
+ },
+ {
+  "name": "Curfew",
+  "url": "https://github.com/adelvillar1/curfew",
+  "cat": "platform",
+  "desc": "Native macOS system observatory and safe cleaner for leftovers from coding-agent sessions, with a window app and a CLI."
+ },
+ {
+  "name": "blood-font-raster",
+  "url": "https://github.com/adonm/blood-font-raster",
+  "cat": "graphics",
+  "desc": "Anti-aliased TrueType, OpenType and WOFF glyph rasterizer with glyph caches, in pure Blood."
+ },
+ {
+  "name": "blood-hnsw",
+  "url": "https://github.com/adonm/blood-hnsw",
+  "cat": "science",
+  "desc": "SIMD vector similarity kernels and an HNSW approximate nearest-neighbor index in pure Blood."
+ },
+ {
+  "name": "blood-web",
+  "url": "https://github.com/adonm/blood-web",
+  "cat": "web",
+  "desc": "Modular web engine workspace covering HTML, CSS, layout, paint, JavaScript, storage and a headless browser in pure Blood."
+ },
+ {
+  "name": "bloodgate",
+  "url": "https://github.com/adonm/bloodgate",
+  "cat": "agents",
+  "desc": "Local gateway exposing an OpenAI Responses API that bridges OpenCode to several model backends."
+ },
+ {
+  "name": "Quiver",
+  "url": "https://github.com/anilozdev/quiver",
+  "cat": "formats",
+  "desc": "Apache Arrow and Parquet reading and writing, with nested columns, encodings, compression and predicate pruning."
+ },
+ {
+  "name": "lifedashboard",
+  "url": "https://github.com/arianjinx/lifedashboard",
+  "cat": "web",
+  "desc": "Archived to-do and journal app for web and macOS, built as an experiment in writing a real app in Blood."
+ },
+ {
+  "name": "YAHCW",
+  "url": "https://github.com/arthurMPBBY/YAHCW",
+  "cat": "desktop",
+  "desc": "Hot corners for Windows with a live window overview, search, monitor brightness and sound output switching."
+ },
+ {
+  "name": "homebridge-amazon-smart-plug",
+  "url": "https://github.com/brandonarrindell/homebridge-amazon-smart-plug",
+  "cat": "platform",
+  "desc": "Homebridge plugin that exposes Amazon Smart Plugs to Apple Home and Siri through the unofficial Alexa API."
+ },
+ {
+  "name": "Hemlock",
+  "url": "https://github.com/bunkerlab-net/hemlock",
+  "cat": "security",
+  "desc": "Identity and access management server reimplementing Keycloak, with PostgreSQL and SQLite support; still a target design."
+ },
+ {
+  "name": "libphonenumber.blood",
+  "url": "https://github.com/distortriver/libphonenumber.blood",
+  "cat": "libraries",
+  "desc": "Port of Google's libphonenumber to parse, validate and format international phone numbers."
+ },
+ {
+  "name": "Rotkeeper Blood",
+  "url": "https://github.com/drawmeanelephant/rotkeeper-blood",
+  "cat": "devtools",
+  "desc": "Offline static site generator and preservation toolkit for Markdown, themes and archives; in development."
+ },
+ {
+  "name": "blood-oauth",
+  "url": "https://github.com/ericfode/blood-oauth",
+  "cat": "security",
+  "desc": "OAuth 2.1 authorization server with Model Context Protocol sign-in rules."
+ },
+ {
+  "name": "blood-views",
+  "url": "https://github.com/ericfode/blood-views",
+  "cat": "databases",
+  "desc": "Derived views over changing facts that update only the rows affected by a change."
+ },
+ {
+  "name": "Ichor",
+  "url": "https://github.com/flazouh/ichor",
+  "cat": "desktop",
+  "desc": "Design system for native desktop apps with 221 components in dark and light themes; early and tested on macOS."
+ },
+ {
+  "name": "rofi-monitor-selector-blood",
+  "url": "https://github.com/gmatheu/rofi-monitor-selector-blood",
+  "cat": "platform",
+  "desc": "Port of rofi-monitor-selector, a rofi menu for switching XRandR monitor outputs on and off."
+ },
+ {
+  "name": "inkvein",
+  "url": "https://github.com/husseymarcos/inkvein",
+  "cat": "devtools",
+  "desc": "Turns a CSV file into a formatted PDF report."
+ },
+ {
+  "name": "grew",
+  "url": "https://github.com/lancekrogers/grew",
+  "cat": "devtools",
+  "desc": "macOS command-line tool that snapshots folder sizes and compares them to show what grew on your disk."
+ },
+ {
+  "name": "LatchScribe",
+  "url": "https://github.com/lestercrafton/latchscribe",
+  "cat": "agents",
+  "desc": "Local reference tool runtime for agent drafts with a Blood policy, human approvals, durable retries and a stdio MCP server.",
+  "demo": "https://latchscribe.com"
+ },
+ {
+  "name": "blood-datastar",
+  "url": "https://github.com/logres-io/blood-datastar",
+  "cat": "web",
+  "desc": "Experimental, unofficial Datastar server SDK that updates pages with HTML and signals over Blood's http package."
+ },
+ {
+  "name": "Blood Arcade",
+  "url": "https://github.com/luispfreitas/blood-arcade",
+  "cat": "games",
+  "desc": "Small browser games compiled to WebAssembly modules with no imports."
+ },
+ {
+  "name": "bkit",
+  "url": "https://github.com/maria-rcks/bkit",
+  "cat": "devtools",
+  "desc": "Shared base for Blood command-line tools that hands calls it does not cover to the system's own tool."
+ },
+ {
+  "name": "bsh",
+  "url": "https://github.com/maria-rcks/bsh",
+  "cat": "terminal",
+  "desc": "Shell that aims to run bash scripts with the same output and exit codes as bash."
+ },
+ {
+  "name": "Vial",
+  "url": "https://github.com/mattmartinez/Vial",
+  "cat": "build",
+  "desc": "Manages local Linux virtual machines for Docker on macOS and Linux, powered by Lima."
+ },
+ {
+  "name": "Awesome Blood (monikalnbo)",
+  "url": "https://github.com/monikalnbo/awesome-blood",
+  "cat": "directories",
+  "desc": "Index of Blood ecosystem packages, libraries, tools, applications and learning resources, with a machine-readable YAML version."
+ },
+ {
+  "name": "blood-kit",
+  "url": "https://github.com/monikalnbo/blood-kit",
+  "cat": "libraries",
+  "desc": "General-purpose library with math, strings, collections, JSON, time, random, logging, crypto, schema validation and testing modules."
+ },
+ {
+  "name": "Blood AI (BML)",
+  "url": "https://github.com/mozayed007/BML",
+  "cat": "science",
+  "desc": "Independent machine learning and scientific computing stack with arrays, DataFrames, statistics, deep learning, vision and optional CUDA."
+ },
+ {
+  "name": "blood-backup",
+  "url": "https://github.com/msalexms/blood-backup",
+  "cat": "devtools",
+  "desc": "Daily config backups for Blood apps with retention and single-file restore."
+ },
+ {
+  "name": "blood-credentials",
+  "url": "https://github.com/msalexms/blood-credentials",
+  "cat": "security",
+  "desc": "Saves, reads and deletes secrets in the Windows Credential Manager and the Linux Secret Service over D-Bus."
+ },
+ {
+  "name": "blood-filedrop",
+  "url": "https://github.com/msalexms/blood-filedrop",
+  "cat": "platform",
+  "desc": "Receives files dropped on a window from Windows Explorer."
+ },
+ {
+  "name": "blood-icons",
+  "url": "https://github.com/msalexms/blood-icons",
+  "cat": "graphics",
+  "desc": "43 vector icons for apps, available as paintable shapes or SVG."
+ },
+ {
+  "name": "blood-sessions",
+  "url": "https://github.com/msalexms/blood-sessions",
+  "cat": "networking",
+  "desc": "Reads saved SSH sessions from sessions.toml and OpenSSH config files."
+ },
+ {
+  "name": "blood-sftp",
+  "url": "https://github.com/msalexms/blood-sftp",
+  "cat": "networking",
+  "desc": "SFTP version 3 client for Linux and Windows, usable over blood-ssh or the system OpenSSH."
+ },
+ {
+  "name": "blood-termstream",
+  "url": "https://github.com/msalexms/blood-termstream",
+  "cat": "terminal",
+  "desc": "Strips ANSI and VT escapes from terminal streams and keeps a bounded output ring."
+ },
+ {
+  "name": "blood-winshells",
+  "url": "https://github.com/msalexms/blood-winshells",
+  "cat": "platform",
+  "desc": "Finds installed shells on Windows and Linux, including PowerShell, Git Bash and WSL."
+ },
+ {
+  "name": "Cooktop",
+  "url": "https://github.com/ncecil/omarchy-cooktop",
+  "cat": "desktop",
+  "desc": "Omarchy bar widget showing CPU, RAM, GPU and I/O history by worktree and app, built with Blood and QML."
+ },
+ {
+  "name": "Only Blood",
+  "url": "https://github.com/nearbycoder/only-blood",
+  "cat": "games",
+  "desc": "WebGL platformer where you climb out of a living body that is filling with blood.",
+  "demo": "https://nearbycoder.github.io/only-blood/"
+ },
+ {
+  "name": "kicad-blood",
+  "url": "https://github.com/nyaaarc/kicad-blood",
+  "cat": "science",
+  "desc": "Pre-alpha clean-room KiCad rewrite with a headless CLI, DRC/ERC, fabrication exports and an MCP server."
+ },
+ {
+  "name": "openrouter-blood-sdk",
+  "url": "https://github.com/oieduardorabelo/openrouter-blood-sdk",
+  "cat": "agents",
+  "desc": "Unofficial OpenRouter SDK covering chat, streaming, embeddings, images, audio, video, files, batches and account management."
+ },
+ {
+  "name": "scab",
+  "url": "https://github.com/pabloprx/scab",
+  "cat": "databases",
+  "desc": "Repairs broken SQLite database files."
+ },
+ {
+  "name": "poppet-blood",
+  "url": "https://github.com/poppet-bot/poppet-blood",
+  "cat": "agents",
+  "desc": "Minimal personal AI agent modeled on Poppet, with SQLite storage and OpenAI-compatible model access."
+ },
+ {
+  "name": "Pi Dashboard",
+  "url": "https://github.com/raulperod/pi-dashboard",
+  "cat": "desktop",
+  "desc": "Windows monitor for a Raspberry Pi 5 showing CPU, RAM, temperature and per-project usage, built in both Go and Blood."
+ },
+ {
+  "name": "bloodsheds",
+  "url": "https://github.com/raythurman2386/bloodsheds",
+  "cat": "science",
+  "desc": "Port of pysheds for raster hydrology with a CLI and WebAssembly build."
+ },
+ {
+  "name": "fleam",
+  "url": "https://github.com/regueiroangel/fleam",
+  "cat": "devtools",
+  "desc": "SVG optimizer porting SVGO's default preset, available as a command, WebAssembly module and npm package."
+ },
+ {
+  "name": "BloodMesh",
+  "url": "https://github.com/saahiyo/BloodMesh",
+  "cat": "graphics",
+  "desc": "Image studio that reconstructs photos from geometric shapes, with layer exploration and vector export, running on WebAssembly.",
+  "demo": "https://bloodmesh.pages.dev"
+ },
+ {
+  "name": "vein (shubham22)",
+  "url": "https://github.com/shubham22/vein",
+  "cat": "agents",
+  "desc": "Locked-down browser for AI agents that drives headless Chrome over MCP with six tools."
+ },
+ {
+  "name": "BJs",
+  "url": "https://github.com/six-tech/BJs",
+  "cat": "libraries",
+  "desc": "Swappable JavaScript and TypeScript engine, analyzer and compiler workspace with QuickJS-NG and OXC backends.",
+  "demo": "https://six-tech.github.io/BJs/"
+ },
+ {
+  "name": "Bi18n",
+  "url": "https://github.com/six-tech/Bi18n",
+  "cat": "libraries",
+  "desc": "Unicode MessageFormat 2 translation workspace, ported from dXn.I18n.",
+  "demo": "https://six-tech.github.io/Bi18n/"
+ },
+ {
+  "name": "splatpack",
+  "url": "https://github.com/splat3d/splatpack",
+  "cat": "graphics",
+  "desc": "Packs 3D Gaussian splat PLY files into the SOG format on the CPU."
+ },
+ {
+  "name": "uuid (superintelligenceco)",
+  "url": "https://github.com/superintelligenceco/uuid",
+  "cat": "libraries",
+  "desc": "UUID (v4, v5, v7), ULID and NanoID library with zero-allocation parsing and formatting."
+ },
+ {
+  "name": "SessionTree",
+  "url": "https://github.com/taokeqin/sessiontree-blood",
+  "cat": "agents",
+  "desc": "Port of SessionTree, a desktop app that builds an agent, project and session tree from local agent logs."
+ },
+ {
+  "name": "blood-sentencepiece",
+  "url": "https://github.com/tedin7/blood-sentencepiece",
+  "cat": "agents",
+  "desc": "SentencePiece Unigram tokenizer for XLM-RoBERTa, multilingual E5 and BGE-M3 models."
+ },
+ {
+  "name": "Blood Runner",
+  "url": "https://github.com/tonyler/blood-runner",
+  "cat": "games",
+  "desc": "Small playable 3D city-block traversal demo for native Linux X11 and WebAssembly.",
+  "demo": "https://tonyler.github.io/blood-runner/"
+ },
+ {
+  "name": "Awesome Blood (usamaejaz)",
+  "url": "https://github.com/usamaejaz/awesome-blood",
+  "cat": "directories",
+  "desc": "Curated list of projects, rewrites, tools, benchmarks and discussions for Blood."
+ },
+ {
+  "name": "Blood Squared",
+  "url": "https://github.com/wmfeht/blood-squared",
+  "cat": "games",
+  "desc": "Port of the 1997 game Blood derived from NBlood, running as WebAssembly with a WebGL2 renderer.",
+  "demo": "https://wmfeht.github.io/blood-squared/"
+ },
+ {
+  "name": "blood-math3d",
+  "url": "https://github.com/yusakman/blood-math3d",
+  "cat": "graphics",
+  "desc": "Dependency-free 3D math with Mat4, Vec3, quaternions and a spherical camera rig."
+ },
+ {
+  "name": "blood-compat",
+  "url": "https://github.com/yuseferi/blood-compat",
+  "cat": "build",
+  "desc": "Checks which community projects a new Blood release breaks, in the spirit of Rust's Crater."
+ },
+ {
+  "name": "Awesome Blood (neiii)",
+  "url": "https://github.com/neiii/awesome-blood",
+  "cat": "directories",
+  "desc": "Curated list of apps, libraries, tools, games and articles for Blood."
+ },
+ {
+  "name": "packages.blood",
+  "url": "https://github.com/infinitytmbots/packages.blood",
+  "cat": "build",
+  "desc": "Free NAME.bloodpkgs.org subdomains for hosting the docs of Blood packages, handled through pull requests."
+ },
+ {
+  "name": "Oh My Blood",
+  "url": "https://github.com/G-man3207/oh-my-blood",
+  "cat": "agents",
+  "desc": "Minimal terminal AI coding agent that works with Claude, ChatGPT and Grok."
+ },
+ {
+  "name": "Vein (TryWorld2026)",
+  "url": "https://github.com/TryWorld2026/vein",
+  "cat": "desktop",
+  "desc": "Windows disk space visualizer and cleaner, a port of Leech with a Chinese and English interface."
+ },
+ {
+  "name": "bh",
+  "url": "https://github.com/maria-rcks/bh",
+  "cat": "devtools",
+  "desc": "Read-only subset of the GitHub CLI covering the reads that coding agents make most, using gh's own login."
+ },
+ {
+  "name": "blood-tls",
+  "url": "https://github.com/0xMassi/blood-tls",
+  "cat": "networking",
+  "desc": "Experimental TLS 1.2 and 1.3 and HTTP/2 client written from scratch in Blood."
+ },
+ {
+  "name": "QR Code Studio",
+  "url": "https://github.com/Den1zzDev/qr.den1zz.dev",
+  "cat": "web",
+  "desc": "Client-side QR code generator and PWA compiled to WebAssembly.",
+  "demo": "https://qr.den1zz.dev"
+ },
+ {
+  "name": "blood-zed",
+  "url": "https://github.com/WillCraig/blood-zed",
+  "cat": "editors",
+  "desc": "Zed extension with syntax highlighting, LSP support, tasks and runnable tests for Blood."
+ },
+ {
+  "name": "blood58",
+  "url": "https://github.com/echohtp/blood58",
+  "cat": "libraries",
+  "desc": "Drop-in bs58 replacement: Base58 for JavaScript, written in Blood and shipped as WebAssembly.",
+  "demo": "https://echohtp.github.io/blood58/"
+ },
+ {
+  "name": "btree",
+  "url": "https://github.com/ishaan-jindal/btree",
+  "cat": "devtools",
+  "desc": "Rewrite of tree(1) in pure Blood."
+ },
+ {
+  "name": "bcsx2",
+  "url": "https://github.com/maria-rcks/bcsx2",
+  "cat": "systems",
+  "desc": "PlayStation 2 emulator for macOS and Linux."
+ },
+ {
+  "name": "brep",
+  "url": "https://github.com/maria-rcks/brep",
+  "cat": "devtools",
+  "desc": "Grep and find combined in one command-line search tool."
+ },
+ {
+  "name": "type-o",
+  "url": "https://github.com/oorestisime/type-o",
+  "cat": "agents",
+  "desc": "Port of the AI SDK for building LLM applications."
+ },
+ {
+  "name": "biopsy",
+  "url": "https://github.com/rvcas/biopsy",
+  "cat": "libraries",
+  "desc": "Miette-inspired pretty diagnostic and error reporting for terminals."
+ },
+ {
+  "name": "splatter",
+  "url": "https://github.com/ChiefAnthony/splatter",
+  "cat": "desktop",
+  "desc": "App launcher for macOS."
+ },
+ {
+  "name": "blood-ts-mode",
+  "url": "https://github.com/GodJeam/blood-ts-mode",
+  "cat": "editors",
+  "desc": "Emacs tree-sitter major mode with Eglot LSP integration and a CLI workflow."
+ },
+ {
+  "name": "blood-repl",
+  "url": "https://github.com/MoviaQ/blood-repl",
+  "cat": "devtools",
+  "desc": "Interactive REPL for Blood (unofficial)."
+ },
+ {
+  "name": "duckblood",
+  "url": "https://github.com/adonm/duckblood",
+  "cat": "databases",
+  "desc": "Columnar SQL OLAP engine in pure Blood with object caching and Parquet and archive file access."
+ },
+ {
+  "name": "blood-bank",
+  "url": "https://github.com/andcross-studio/blood-bank",
+  "cat": "databases",
+  "desc": "Early data store for Blood apps where screens read cached data without waiting while another thread fetches and saves."
+ },
+ {
+  "name": "telegram-bot.blood",
+  "url": "https://github.com/distortriver/telegram-bot.blood",
+  "cat": "networking",
+  "desc": "Telegram Bot API library covering every method and type, with long polling, webhooks, file uploads and offline tests."
+ },
+ {
+  "name": "bloodshot (evalexpr)",
+  "url": "https://github.com/evalexpr/bloodshot",
+  "cat": "terminal",
+  "desc": "Records terminal sessions from VHS .tape files."
+ },
+ {
+  "name": "Vessel (hectoragofi)",
+  "url": "https://github.com/hectoragofi/vessel",
+  "cat": "desktop",
+  "desc": "Early agent-safe desktop app framework for Windows: AI agents can use your app and you approve every change they make."
+ },
+ {
+  "name": "TypeO",
+  "url": "https://github.com/kilwizac/TypeO",
+  "cat": "formats",
+  "desc": "Clean-room converter from native SOLIDWORKS files to STEP, glTF/GLB, STL, OBJ and Parasolid XT, with BOM export."
+ },
+ {
+  "name": "Blood Royale",
+  "url": "https://github.com/luiscleto/bloodroyale",
+  "cat": "games",
+  "desc": "Browser battle royale set in Hell for one player or hundreds, using WebGL2, WebAssembly and WebSockets.",
+  "demo": "https://cleto.dev/bloodroyale/"
+ },
+ {
+  "name": "birror",
+  "url": "https://github.com/maria-rcks/birror",
+  "cat": "desktop",
+  "desc": "Webcam mirror that lives in the macOS menu bar."
+ },
+ {
+  "name": "Pulse",
+  "url": "https://github.com/michidk/pulse",
+  "cat": "games",
+  "desc": "AI-native 3D game engine with Vulkan, Rapier physics, a WebGPU build and a CLI that lets coding agents run and test games headlessly.",
+  "demo": "https://michidk.github.io/pulse/"
+ },
+ {
+  "name": "period",
+  "url": "https://github.com/puppetto/period",
+  "cat": "devtools",
+  "desc": "Open source cron scheduler with local jobs, live reload and optional Cloudflare storage.",
+  "demo": "https://period-cli.pages.dev"
+ },
+ {
+  "name": "Sanguine",
+  "url": "https://github.com/slb350/sanguine",
+  "cat": "agents",
+  "desc": "Extensible terminal coding agent harness."
+ },
+ {
+  "name": "blood-mongo",
+  "url": "https://github.com/tedin7/blood-mongo",
+  "cat": "databases",
+  "desc": "MongoDB client and BSON library."
+ },
+ {
+  "name": "dapple",
+  "url": "https://github.com/wlkr-si/dapple",
+  "cat": "graphics",
+  "desc": "CPU ray tracer with caustics, physics and sound, with a WebAssembly build and MCP support.",
+  "demo": "https://dapple.wlkr.si"
+ },
+ {
+  "name": "remux",
+  "url": "https://github.com/8bury/remux.blood",
+  "cat": "media",
+  "desc": "Reads, writes and remuxes MKV, WebM, MP4 and MOV files in pure Blood."
+ },
+ {
+  "name": "dhampir",
+  "url": "https://github.com/ArchDaemon87/dhampir",
+  "cat": "agents",
+  "desc": "Plain-English local AI model finder, installer and chat TUI for Omarchy."
+ },
+ {
+  "name": "blooddex",
+  "url": "https://github.com/Decryptu/blooddex",
+  "cat": "terminal",
+  "desc": "Pokemon sprite viewer for your terminal."
+ },
+ {
+  "name": "bsed",
+  "url": "https://github.com/FelineStateMachine/bsed",
+  "cat": "devtools",
+  "desc": "Implementation of sed (public mirror)."
+ },
+ {
+  "name": "transfuse",
+  "url": "https://github.com/Isaac-Harper/transfuse",
+  "cat": "build",
+  "desc": "Deploys a Blood web app to Vercel with one command."
+ },
+ {
+  "name": "Blood Machine",
+  "url": "https://github.com/LordEmonad/Blood-Machine",
+  "cat": "games",
+  "desc": "Programmable mechanical computer inside a game, with two CPUs, a live assembly workshop and a DOOM port."
+ },
+ {
+  "name": "OpenARK",
+  "url": "https://github.com/Noisemaker111/OpenARK",
+  "cat": "games",
+  "desc": "Work-in-progress rebuild of the ARK: Survival Evolved client, desktop app and dedicated server from real game files."
+ },
+ {
+  "name": "minecraft-modding-tools",
+  "url": "https://github.com/Noisemaker111/minecraft-modding-tools",
+  "cat": "devtools",
+  "desc": "Java-vs-Blood compatibility oracle, automated LWJGL and JDK binding codegen and a quick test loop for Minecraft modding."
+ },
+ {
+  "name": "bloodbox",
+  "url": "https://github.com/RahilBhavan/bloodbox",
+  "cat": "devtools",
+  "desc": "Everyday command-line tools rebuilt in Blood and checked against the originals."
+ },
+ {
+  "name": "blood-btop",
+  "url": "https://github.com/SerJaimeLannister/blood-btop",
+  "cat": "terminal",
+  "desc": "Port of the btop terminal resource monitor.",
+  "demo": "https://serjaimelannister.github.io/blood-btop/"
+ },
+ {
+  "name": "bloodharness",
+  "url": "https://github.com/Tanaboonnnnn/bloodharness",
+  "cat": "agents",
+  "desc": "Lightweight coding-agent harness written entirely in Blood."
+ },
+ {
+  "name": "blood-seekho",
+  "url": "https://github.com/TheAakashSingh/blood-seekho",
+  "cat": "learning",
+  "desc": "Tutorial for learning Blood in Hindi.",
+  "demo": "https://blood-seekho.vercel.app"
+ },
+ {
+  "name": "discord.blood (Wolfkid200444)",
+  "url": "https://github.com/Wolfkid200444/discord.blood",
+  "cat": "networking",
+  "desc": "Discord bot framework."
+ },
+ {
+  "name": "blood-bm25",
+  "url": "https://github.com/adonm/blood-bm25",
+  "cat": "databases",
+  "desc": "Pure-Blood BM25 full-text search index with Roaring bitmaps, phrase, prefix and fuzzy queries, and Zstd segments."
+ },
+ {
+  "name": "blood-geo",
+  "url": "https://github.com/adonm/blood-geo",
+  "cat": "science",
+  "desc": "Geospatial library with WKB, WKT and GeoJSON, an R-tree, CRS transforms, H3 and vector tiles."
+ },
+ {
+  "name": "blood-inet",
+  "url": "https://github.com/adonm/blood-inet",
+  "cat": "networking",
+  "desc": "IPv4 and IPv6 CIDR parsing, containment and subnet math."
+ },
+ {
+  "name": "blood-woff",
+  "url": "https://github.com/adonm/blood-woff",
+  "cat": "formats",
+  "desc": "WOFF 1.0 and WOFF 2.0 web font decoder to SFNT/OpenType."
+ },
+ {
+  "name": "bleed",
+  "url": "https://github.com/adri-cry/bleed",
+  "cat": "agents",
+  "desc": "Finds where AI coding agents waste tokens, for Claude Code, Codex and OpenCode."
+ },
+ {
+  "name": "dialysis",
+  "url": "https://github.com/andcross-studio/dialysis",
+  "cat": "devtools",
+  "desc": "Early set of architecture rules for Blood, written in Blood, each explaining why it matters and what to write instead."
+ },
+ {
+  "name": "dreyri",
+  "url": "https://github.com/aoprisan/dreyri",
+  "cat": "web",
+  "desc": "Experimental server-run live web apps for Blood, written in the style of Elm."
+ },
+ {
+  "name": "blood-token",
+  "url": "https://github.com/arihantbansal/blood-token",
+  "cat": "libraries",
+  "desc": "Solana SPL token transfer program written in Blood."
+ },
+ {
+  "name": "blood-in-the-browser",
+  "url": "https://github.com/blood-school/blood-in-the-browser",
+  "cat": "devtools",
+  "desc": "Blood's checker and test runner compiled to WebAssembly so you can check and test programs in a web page (unofficial)."
+ },
+ {
+  "name": "homebridge-powerview-gen2",
+  "url": "https://github.com/brandonarrindell/homebridge-powerview-gen2",
+  "cat": "platform",
+  "desc": "Homebridge plugin to control PowerView Gen 2 shades and scenes through Apple Home and Siri (unofficial)."
+ },
+ {
+  "name": "minip2p-blood",
+  "url": "https://github.com/deepso7/minip2p-blood",
+  "cat": "networking",
+  "desc": "Experimental Linux bindings for minip2p, a small Rust libp2p implementation."
+ },
+ {
+  "name": "openidea-blood",
+  "url": "https://github.com/distortriver/openidea-blood",
+  "cat": "editors",
+  "desc": "OpenIDEA plugin with highlighting, structure view, file icons, LSP and gutter test runs."
+ },
+ {
+  "name": "blood-passkey",
+  "url": "https://github.com/ericfode/blood-passkey",
+  "cat": "security",
+  "desc": "Passkey (WebAuthn) sign-in."
+ },
+ {
+  "name": "blood-workers",
+  "url": "https://github.com/ericfode/blood-workers",
+  "cat": "systems",
+  "desc": "Isolated worker processes with deadlines, memory limits and restarts."
+ },
+ {
+  "name": "blood-numerics",
+  "url": "https://github.com/gamenerds/blood-numerics",
+  "cat": "science",
+  "desc": "Numerical packages including numpy-compatible random numbers, FFT, curves, marching cubes and OpenCV-compatible drawing and filters."
+ },
+ {
+  "name": "siri-tts",
+  "url": "https://github.com/harsh2204/siri-tts",
+  "cat": "media",
+  "desc": "On-device text-to-speech for Apple silicon Macs using Siri voices, with a CLI, a local HTTP API, WAV/CAF/PCM export and word timings."
+ },
+ {
+  "name": "orlok",
+  "url": "https://github.com/husseymarcos/orlok",
+  "cat": "devtools",
+  "desc": "Drives a real browser from the shell one short command at a time, useful for screenshots and coding agents."
+ },
+ {
+  "name": "blood-earcut",
+  "url": "https://github.com/lassenordahl/blood-earcut",
+  "cat": "graphics",
+  "desc": "Port of Mapbox's earcut polygon triangulation, with holes, 3D polygons and extrusion.",
+  "demo": "https://lassenordahl.github.io/blood-earcut/"
+ },
+ {
+  "name": "av1enc",
+  "url": "https://github.com/librelifecode/av1enc",
+  "cat": "media",
+  "desc": "AV1 video encoder that turns Y4M input into IVF output."
+ },
+ {
+  "name": "blood-inertia",
+  "url": "https://github.com/logres-io/blood-inertia",
+  "cat": "web",
+  "desc": "Inertia adapter built on Blood's own http package (experimental, unofficial)."
+ },
+ {
+  "name": "envfuse",
+  "url": "https://github.com/lukeshay/envfuse",
+  "cat": "devtools",
+  "desc": "Combines environment variables from different sources, including AWS."
+ },
+ {
+  "name": "blibc",
+  "url": "https://github.com/maria-rcks/blibc",
+  "cat": "systems",
+  "desc": "C library intended as a replacement for glibc."
+ },
+ {
+  "name": "bsys",
+  "url": "https://github.com/maria-rcks/bsys",
+  "cat": "systems",
+  "desc": "Single program that boots a Linux machine, acting as init, service manager and package manager."
+ },
+ {
+  "name": "bloodtrail",
+  "url": "https://github.com/mattmartinez/bloodtrail",
+  "cat": "devtools",
+  "desc": "Offline baseline-vs-incident log diffing and citation checking."
+ },
+ {
+  "name": "blood-agent",
+  "url": "https://github.com/monikalnbo/blood-agent",
+  "cat": "agents",
+  "desc": "Application-layer building blocks for agents: agent loop, tool registry, memory, RAG retrieval and workflows (source-available license)."
+ },
+ {
+  "name": "blood-net",
+  "url": "https://github.com/monikalnbo/blood-net",
+  "cat": "networking",
+  "desc": "HTTP server and client, MCP codec and OpenAI-compatible LLM protocol layers (source-available license)."
+ },
+ {
+  "name": "blood-agent (terminal API)",
+  "url": "https://github.com/msalexms/blood-agent",
+  "cat": "agents",
+  "desc": "Local agent API for terminal apps that lets AI tools drive terminals over loopback HTTP."
+ },
+ {
+  "name": "blood-clicks",
+  "url": "https://github.com/msalexms/blood-clicks",
+  "cat": "platform",
+  "desc": "Right, middle and side mouse click support for Blood programs on Windows and X11."
+ },
+ {
+  "name": "blood-edit",
+  "url": "https://github.com/msalexms/blood-edit",
+  "cat": "editors",
+  "desc": "Full-screen terminal text editor for Windows and Linux."
+ },
+ {
+  "name": "blood-filesearch",
+  "url": "https://github.com/msalexms/blood-filesearch",
+  "cat": "devtools",
+  "desc": "Text search and line filtering for files too big to load."
+ },
+ {
+  "name": "blood-logtime",
+  "url": "https://github.com/msalexms/blood-logtime",
+  "cat": "devtools",
+  "desc": "Jumps to a moment in a huge log file by binary search."
+ },
+ {
+  "name": "blood-sessionwatch",
+  "url": "https://github.com/msalexms/blood-sessionwatch",
+  "cat": "terminal",
+  "desc": "Detects when a long command has finished or a dropped SSH session is worth reopening."
+ },
+ {
+  "name": "blood-snippets",
+  "url": "https://github.com/msalexms/blood-snippets",
+  "cat": "devtools",
+  "desc": "Parameterized command templates with a TOML snippet store."
+ },
+ {
+  "name": "blood-tunnel",
+  "url": "https://github.com/msalexms/blood-tunnel",
+  "cat": "networking",
+  "desc": "SSH port forwarding rules (-L, -R, -D)."
+ },
+ {
+  "name": "macsweep",
+  "url": "https://github.com/muthhukumar/macsweep-blood",
+  "cat": "desktop",
+  "desc": "Native macOS disk cleaner."
+ },
+ {
+  "name": "Blood of Duty",
+  "url": "https://github.com/nearbycoder/blood-of-duty",
+  "cat": "games",
+  "desc": "Five-a-side browser FPS where everyone is made of blood, drawn with WebGPU.",
+  "demo": "https://nearbycoder.github.io/blood-of-duty/"
+ },
+ {
+  "name": "Vampi",
+  "url": "https://github.com/nearbycoder/vampi",
+  "cat": "agents",
+  "desc": "Malleable, self-hosted software you drive with coding agents and MCP.",
+  "demo": "https://nearbycoder.github.io/vampi/"
+ },
+ {
+  "name": "vena",
+  "url": "https://github.com/odonckers/vena",
+  "cat": "desktop",
+  "desc": "Rewrite of the Spaceman macOS tiling window manager."
+ },
+ {
+  "name": "venule",
+  "url": "https://github.com/ojwow/venule",
+  "cat": "desktop",
+  "desc": "Read-only Kubernetes desktop viewer for Linux with replica history and no Prometheus requirement."
+ },
+ {
+  "name": "parla-blood",
+  "url": "https://github.com/parlajs/parla-blood",
+  "cat": "libraries",
+  "desc": "Typed i18n where a macro reads ICU and MessageFormat 2 messages at compile time.",
+  "demo": "https://parlajs.github.io/parla-blood/"
+ },
+ {
+  "name": "bpypdf",
+  "url": "https://github.com/qnoox/bpypdf",
+  "cat": "formats",
+  "desc": "Read, change, search and clean PDF files from Python, with pypdf's API on an engine written in Blood."
+ },
+ {
+  "name": "blood-frontmatter",
+  "url": "https://github.com/raythurman2386/blood-frontmatter",
+  "cat": "formats",
+  "desc": "Flat YAML-style frontmatter reader for Markdown."
+ },
+ {
+  "name": "muninn-vault-lint",
+  "url": "https://github.com/raythurman2386/muninn-vault-lint",
+  "cat": "devtools",
+  "desc": "Read-only Muninn vault linter reporting broken wikilinks, bad heading and block fragments, and duplicate titles."
+ },
+ {
+  "name": "opah",
+  "url": "https://github.com/regueiroangel/opah",
+  "cat": "desktop",
+  "desc": "File manager with previews, tags and a dock."
+ },
+ {
+  "name": "BDtcg",
+  "url": "https://github.com/six-tech/BDtcg",
+  "cat": "libraries",
+  "desc": "Design-token core, expressions and two-stage codegen for DTCG 2025.10, ported from dXn.Dtcg.",
+  "demo": "https://six-tech.github.io/BDtcg/"
+ },
+ {
+  "name": "BReactive",
+  "url": "https://github.com/six-tech/BReactive",
+  "cat": "libraries",
+  "desc": "Framework-independent reactive state and incremental collections, ported from dXn.Reactive.",
+  "demo": "https://six-tech.github.io/BReactive/"
+ },
+ {
+  "name": "BloodyRelease",
+  "url": "https://github.com/six-tech/BloodyRelease",
+  "cat": "build",
+  "desc": "Publishes Blood packages from CI using a Release PR, ported from release-plz.",
+  "demo": "https://six-tech.github.io/BloodyRelease/"
+ },
+ {
+  "name": "sbar-blood",
+  "url": "https://github.com/starkwm/sbar-blood",
+  "cat": "desktop",
+  "desc": "Experimental port of sbar, the macOS status bar."
+ },
+ {
+  "name": "converfree",
+  "url": "https://github.com/sxoni/converfree-Blood",
+  "cat": "media",
+  "desc": "Windows video-to-WebM batch converter with a native interface, using AV1 and Opus."
+ },
+ {
+  "name": "blood-htop",
+  "url": "https://github.com/tedin7/blood-htop",
+  "cat": "terminal",
+  "desc": "Interactive Linux process viewer in the spirit of htop."
+ },
+ {
+  "name": "netexpress",
+  "url": "https://github.com/tedin7/netexpress",
+  "cat": "formats",
+  "desc": "Reads NeTEx public transport timetables and writes them as GTFS, as a library and command line."
+ },
+ {
+  "name": "bone-native",
+  "url": "https://github.com/tuancookiez-hub/bone-native",
+  "cat": "mobile",
+  "desc": "iPhone apps with real iOS views, flexbox and sound, with no JavaScript, Swift or Xcode project."
+ },
+ {
+  "name": "pearl",
+  "url": "https://github.com/vasilvestre/pearl",
+  "cat": "agents",
+  "desc": "Runs Harbor and Terminal-Bench tasks with OpenCode, with live transcripts and sub-agent support."
+ },
+ {
+  "name": "bloodflow",
+  "url": "https://github.com/wojteksacewicz/bloodflow",
+  "cat": "agents",
+  "desc": "Google Flow CLI and MCP server for AI agents, a port of gflow-rs."
+ },
+ {
+  "name": "blood-webgl",
+  "url": "https://github.com/yusakman/blood-webgl",
+  "cat": "graphics",
+  "desc": "WebGL2 bindings and a testable host contract, including an in-VM record host."
+ },
+ {
+  "name": "Awesome Blood (ExtraBinoss)",
+  "url": "https://github.com/ExtraBinoss/awesome-blood",
+  "cat": "directories",
+  "desc": "Curated list of apps, libraries, developer tools and learning resources built with Blood.",
+  "demo": "https://extrabinoss.github.io/awesome-blood/"
+ },
+ {
+  "name": "Awesome Blood Verified",
+  "url": "https://github.com/AkashPriyadarshii/awesome-blood",
+  "cat": "directories",
+  "desc": "Community list of Blood projects compile-tested in CI, with a compatibility matrix, badges and open JSON data. Not affiliated with Anomaly.",
+  "demo": "https://awesome-blood.pages.dev"
+ },
+ {
+  "name": "Gush",
+  "url": "https://github.com/Grandbusta/gush",
+  "cat": "build",
+  "desc": "Drop-in npm replacement that installs packages from a shared store and writes the same package-lock.json."
+ },
+ {
+  "name": "Lark",
+  "url": "https://github.com/adonm/lark",
+  "cat": "platform",
+  "desc": "Household voice assistant with ESP32-S3 touchscreen terminals, local speech recognition and synthesis, intercom, timers and weather."
+ },
+ {
+  "name": "BloodGraph",
+  "url": "https://github.com/oieduardorabelo/bloodgraph",
+  "cat": "agents",
+  "desc": "Typed graph runtime for durable workflows that survive crashes, inspired by LangGraph; version 0.0.1 and not for production."
+ },
+ {
+  "name": "BloodLog",
+  "url": "https://github.com/0xkernveil/BloodLog",
+  "cat": "security",
+  "desc": "Local streaming log analysis engine with VRL remapping, Sigma detection, temporal correlation and process trees."
+ },
+ {
+  "name": "hemo",
+  "url": "https://github.com/NovusEdge/hemo",
+  "cat": "build",
+  "desc": "Unofficial terminal installer for the Blood toolchain."
+ },
+ {
+  "name": "amqp",
+  "url": "https://github.com/infinitytmbots/amqp.blood",
+  "cat": "networking",
+  "desc": "RabbitMQ client; not yet for production.",
+  "demo": "https://amqp.bloodpkgs.org/"
+ },
+ {
+  "name": "bloodvh",
+  "url": "https://github.com/lassenordahl/bloodvh",
+  "cat": "graphics",
+  "desc": "Bounding volume hierarchy library for triangle meshes: raycasts, mouse picking, closest-point queries and collision detection.",
+  "demo": "https://lassenordahl.github.io/bloodvh/"
+ },
+ {
+  "name": "bit",
+  "url": "https://github.com/maria-rcks/bit",
+  "cat": "devtools",
+  "desc": "Early reimplementation of everyday git commands for Linux that hands everything else to the installed git."
+ },
+ {
+  "name": "burl",
+  "url": "https://github.com/maria-rcks/burl",
+  "cat": "devtools",
+  "desc": "Early curl-compatible tool for everyday downloads that hands other requests to the original curl."
+ },
+ {
+  "name": "bloodbORM",
+  "url": "https://github.com/pabloprx/bloodborm",
+  "cat": "databases",
+  "desc": "Experimental SQLite schema migration tool that generates migrations from struct changes, with the SQLite engine also written in Blood.",
+  "demo": "https://blood-lang.org"
+ },
+ {
+  "name": "bfps",
+  "url": "https://github.com/ssebastianoo/bfps",
+  "cat": "games",
+  "desc": "Multiplayer browser first-person shooter whose game and server share the same Blood code, running as WebAssembly in the page.",
+  "demo": "https://bfps.gir8.it"
+ },
+ {
+  "name": "Artery",
+  "url": "https://github.com/DavideCarvalho/artery",
+  "cat": "web",
+  "desc": "Batteries-included application framework with controllers, ORM, HTTP server, auth, sessions, caching, workflows and observability modules.",
+  "demo": "https://davidecarvalho.github.io/artery/"
+ },
+ {
+  "name": "Marklight",
+  "url": "https://github.com/GuilhermeFaga/marklight",
+  "cat": "desktop",
+  "desc": "Lightweight Markdown notepad for Linux on Wayland."
+ },
+ {
+  "name": "Clot",
+  "url": "https://github.com/TeodorVecerdi/claude-clot-engine",
+  "cat": "graphics",
+  "desc": "Small 3D engine and scene editor with physics and scripting that runs in the browser as WebAssembly without a GPU.",
+  "demo": "https://vecerdi.ai/claude-clot-engine/dist/"
+ },
+ {
+  "name": "Vixen",
+  "url": "https://github.com/adonm/vixen",
+  "cat": "desktop",
+  "desc": "Capability-gated multi-process web browser written entirely in Blood with no unsafe code."
+ },
+ {
+  "name": "dev-island",
+  "url": "https://github.com/ayoub-bahadda/dev-island",
+  "cat": "desktop",
+  "desc": "macOS Dynamic Island-style notch widget for developers showing open ports, Spotify, CPU and memory, and coding agent status."
+ },
+ {
+  "name": "blood-spacemolt",
+  "url": "https://github.com/ericfode/blood-spacemolt",
+  "cat": "games",
+  "desc": "SpaceMolt game client with typed WebSocket API messages, a single poll loop for many connections and a fake game server for tests."
+ },
+ {
+  "name": "Blood QBSP",
+  "url": "https://github.com/gsimone/blood-qbsp",
+  "cat": "games",
+  "desc": "Incremental Quake map compiler that builds BSP29 and BSP2 maps with collision, parallel visibility and bounced RGB lighting."
+ },
+ {
+  "name": "Sherlock Blood",
+  "url": "https://github.com/irazasyed/sherlock-blood",
+  "cat": "security",
+  "desc": "Experimental native port of Sherlock that searches for a username across many social networks."
+ },
+ {
+  "name": "Blood for Playdate",
+  "url": "https://github.com/kubukoz/playdate-blood",
+  "cat": "games",
+  "desc": "Library with the full Playdate C API, build script for the Simulator and console, and an example game."
+ },
+ {
+  "name": "bdiff",
+  "url": "https://github.com/maria-rcks/bdiff",
+  "cat": "devtools",
+  "desc": "Early GNU diff-compatible tool for Linux that hands uncertain cases to the original diff."
+ },
+ {
+  "name": "bproc",
+  "url": "https://github.com/maria-rcks/bproc",
+  "cat": "devtools",
+  "desc": "Single program covering ps, ss, lsof, free, kill, pgrep, pkill, uptime, top, mount and umount on Linux."
+ },
+ {
+  "name": "Calculator",
+  "url": "https://github.com/pedrohvsouza/blood-calculator",
+  "cat": "desktop",
+  "desc": "Rewrite of GNOME Calculator for Wayland without a toolkit, with basic, advanced, financial and programming modes."
+ },
+ {
+  "name": "BAdk",
+  "url": "https://github.com/six-tech/BAdk",
+  "cat": "agents",
+  "desc": "Port of adk-rust v3.1.0 as capability-isolated packages for building AI agents.",
+  "demo": "https://six-tech.github.io/BAdk/"
+ },
+ {
+  "name": "bpe",
+  "url": "https://github.com/superintelligenceco/bpe",
+  "cat": "agents",
+  "desc": "Tiktoken-compatible byte-pair encoding tokenizer supporting cl100k_base, o200k_base and r50k_base."
+ },
+ {
+  "name": "bjsonpath",
+  "url": "https://github.com/vedantdadhich21/bjsonpath",
+  "cat": "formats",
+  "desc": "RFC 9535 JSONPath implementation."
+ },
+ {
+  "name": "blood-etcd",
+  "url": "https://github.com/wythe-ve/blood-etcd",
+  "cat": "databases",
+  "desc": "etcd v3 key-value client with mutual TLS, compare-and-swap transactions, revision-pinned scans and an in-memory test backend."
+ },
+ {
+  "name": "Bloody Hopalong",
+  "url": "https://github.com/Aditeya/bloody-hopalong",
+  "cat": "graphics",
+  "desc": "Real-time Barry Martin Hopalong orbit visualizer with parallel CPU and Metal GPU particle renderers."
+ },
+ {
+  "name": "The Bloodpress",
+  "url": "https://github.com/BenMcH/bloodpress",
+  "cat": "web",
+  "desc": "Local-first single-user daily newspaper and command center shipped as one native binary and an installable PWA."
+ },
+ {
+  "name": "Bloody Letters",
+  "url": "https://github.com/EntasisLabs/bloody-letters",
+  "cat": "graphics",
+  "desc": "Hemoglyph, a capability package that renders Grapheme UI applications through Blood's native GPU UI toolkit."
+ },
+ {
+  "name": "blood-spec-conformance",
+  "url": "https://github.com/Folch/blood-spec-conformance",
+  "cat": "devtools",
+  "desc": "Community conformance harness that runs the ownership-spec examples against Blood's checker and publishes a matrix per toolchain release."
+ },
+ {
+  "name": "bring",
+  "url": "https://github.com/Kevin-Mok/bring",
+  "cat": "agents",
+  "desc": "Tool that runs and coordinates multiple coding agents from one log with one keypress."
+ },
+ {
+  "name": "RadSim Blood",
+  "url": "https://github.com/MBemera/radsimblood",
+  "cat": "agents",
+  "desc": "Native terminal coding agent with persistent memory, rewritten from RadSim."
+ },
+ {
+  "name": "Compute",
+  "url": "https://github.com/Noisemaker111/compute",
+  "cat": "devtools",
+  "desc": "Runs builds, tests and GPU jobs locally or on trusted machines, streaming output and returning changed files; early release."
+ },
+ {
+  "name": "Blood transfusions boogaloo",
+  "url": "https://github.com/OneNoted/blood-transfusions-boogaloo",
+  "cat": "learning",
+  "desc": "Collection of example programs, including games, a photo editor, a spreadsheet and simulators, running in the browser as WebAssembly.",
+  "demo": "https://onenoted.github.io/blood-transfusions-boogaloo/"
+ },
+ {
+  "name": "blood-ts-mapper",
+  "url": "https://github.com/RockITFuel/blood-ts-mapper",
+  "cat": "devtools",
+  "desc": "Imports Blood API contracts into TypeScript as types and an Effect client without codegen, with live LSP feedback."
+ },
+ {
+  "name": "Bloody Docs",
+  "url": "https://github.com/SetupCZ/bloody-docs",
+  "cat": "devtools",
+  "desc": "Generates Markdown API docs for Blood packages, with searchable HTML output and documentation checks."
+ },
+ {
+  "name": "Bloodmoon",
+  "url": "https://github.com/Tanaboonnnnn/bloodmoon",
+  "cat": "graphics",
+  "desc": "Physically-based path tracer."
+ },
+ {
+  "name": "nabz",
+  "url": "https://github.com/TheAakashSingh/nabz",
+  "cat": "agents",
+  "desc": "AI phone agents that answer Twilio calls with Gemini Live, plus a simulator for testing calls without a phone."
+ },
+ {
+  "name": "Bandage",
+  "url": "https://github.com/Yabuk/bandage",
+  "cat": "media",
+  "desc": "Written music toolkit: Alda-subset text to notes, Standard MIDI in and out, harmony checks, SVG piano roll and a SoundFont 2 player."
+ },
+ {
+  "name": "blood-qr",
+  "url": "https://github.com/adonm/blood-qr",
+  "cat": "libraries",
+  "desc": "ISO/IEC 18004 QR code encoder with a terminal half-block renderer."
+ },
+ {
+  "name": "blood-wayland-shm",
+  "url": "https://github.com/adonm/blood-wayland-shm",
+  "cat": "platform",
+  "desc": "Wayland shared-memory window backend with client-side decorations and a software compositor for Blood's ui package."
+ },
+ {
+  "name": "blood-xlsx",
+  "url": "https://github.com/adonm/blood-xlsx",
+  "cat": "formats",
+  "desc": "Excel .xlsx spreadsheet reader and writer."
+ },
+ {
+  "name": "Bloodcast",
+  "url": "https://github.com/alexeira/bloodcast",
+  "cat": "media",
+  "desc": "Early alpha native macOS screen recorder that automatically zooms to follow your pointer."
+ },
+ {
+  "name": "Man UI",
+  "url": "https://github.com/andcross-studio/man-ui",
+  "cat": "libraries",
+  "desc": "Early library for list behavior, motion and screen reader stops in Blood apps; you draw the visuals."
+ },
+ {
+  "name": "blood-brotli",
+  "url": "https://github.com/arch-fan/blood-brotli",
+  "cat": "formats",
+  "desc": "Brotli (RFC 7932) encoder, also usable as a C library, complementing Blood's decompress-only brotli package."
+ },
+ {
+  "name": "mini",
+  "url": "https://github.com/arnavprabhu/mini",
+  "cat": "agents",
+  "desc": "Small terminal coding agent that works with any OpenAI-compatible API and runs shell commands and edits files without asking for confirmation.",
+  "demo": "https://mini.arnavprabhu.com"
+ },
+ {
+  "name": "Gauze",
+  "url": "https://github.com/bobgoodson/gauze",
+  "cat": "networking",
+  "desc": "Parent-focused DNS filter for the whole house, shipped as one small file.",
+  "demo": "https://gauze.dev"
+ },
+ {
+  "name": "html-sanitizer",
+  "url": "https://github.com/distortriver/html-sanitizer.blood",
+  "cat": "security",
+  "desc": "HTML sanitizer that cleans untrusted HTML against an allowlist to prevent XSS, in the spirit of ammonia and DOMPurify."
+ },
+ {
+  "name": "Qooked",
+  "url": "https://github.com/donpimponnousacondom-afk/qooked",
+  "cat": "games",
+  "desc": "Port of Quake (1996) with ray traced lighting, HDR and a chainsaw; Linux first, Windows 11 alpha."
+ },
+ {
+  "name": "blood-mcp (ericfode)",
+  "url": "https://github.com/ericfode/blood-mcp",
+  "cat": "agents",
+  "desc": "Model Context Protocol servers and clients with input schemas generated from Blood types, over streamable HTTP."
+ },
+ {
+  "name": "blood-pgkit",
+  "url": "https://github.com/ericfode/blood-pgkit",
+  "cat": "databases",
+  "desc": "PostgreSQL toolkit with local sockets, session options, typed tables, schema checks and throwaway test databases, built on Blood's pg client."
+ },
+ {
+  "name": "Stackula",
+  "url": "https://github.com/evalexpr/stackula",
+  "cat": "devtools",
+  "desc": "Interactive flame graph tool, a port of FlameGraph, that collapses profiler stacks, compares profiles and writes self-contained SVGs."
+ },
+ {
+  "name": "Vapor",
+  "url": "https://github.com/gcole14/Vapor",
+  "cat": "games",
+  "desc": "Native Windows game library client unifying Steam, Riot, Battle.net, Epic, EA, Minecraft and RSI games."
+ },
+ {
+  "name": "Blood Experiments",
+  "url": "https://github.com/helioLJ/blood-experiments",
+  "cat": "graphics",
+  "desc": "Six visual toys built to learn Blood, including a garden, fluid, 3D reef, piano and live shaders, compiled to WebAssembly."
+ },
+ {
+  "name": "Blood Writer",
+  "url": "https://github.com/inertia026/blood-writer",
+  "cat": "desktop",
+  "desc": "Small word processor for Windows shipped as a single file."
+ },
+ {
+  "name": "blood-meshoptimizer",
+  "url": "https://github.com/lassenordahl/blood-meshoptimizer",
+  "cat": "graphics",
+  "desc": "Port of meshoptimizer for mesh simplification, levels of detail, and vertex cache, overdraw and fetch optimization.",
+  "demo": "https://lassenordahl.github.io/blood-meshoptimizer/"
+ },
+ {
+  "name": "blood-actor",
+  "url": "https://github.com/logres-io/blood-actor",
+  "cat": "databases",
+  "desc": "Experimental durable actors stored in SQLite or PostgreSQL that handle one message at a time."
+ },
+ {
+  "name": "blood-raft",
+  "url": "https://github.com/logres-io/blood-raft",
+  "cat": "networking",
+  "desc": "Experimental Raft consensus implementation with elections, snapshots and a crash-safe file store."
+ },
+ {
+  "name": "bcore",
+  "url": "https://github.com/maria-rcks/bcore",
+  "cat": "devtools",
+  "desc": "Single binary providing cat, sort, cp and 36 other everyday core utilities compatible with GNU coreutils."
+ },
+ {
+  "name": "bq",
+  "url": "https://github.com/maria-rcks/bq",
+  "cat": "devtools",
+  "desc": "jq-compatible JSON processor for Linux built on bjq that hands uncertain calls to the original jq."
+ },
+ {
+  "name": "prana",
+  "url": "https://github.com/mark-groves/prana",
+  "cat": "platform",
+  "desc": "Hardware companion, read-only diagnostics CLI and UEFI firmware inspector for the Lenovo Yoga Pro 9 16IMH9 on Omarchy Linux."
+ },
+ {
+  "name": "clot (michidk)",
+  "url": "https://github.com/michidk/clot",
+  "cat": "devtools",
+  "desc": "Env variables, config files, validation rules and richer help for Blood's std.cli command lines."
+ },
+ {
+  "name": "blood-graphics",
+  "url": "https://github.com/monikalnbo/blood-graphics",
+  "cat": "graphics",
+  "desc": "Software graphics package with framebuffer rendering, 3D modelling with OBJ export and a Qt-style UI layer rendered to images."
+ },
+ {
+  "name": "blood-pip",
+  "url": "https://github.com/monikalnbo/blood-pip",
+  "cat": "build",
+  "desc": "Pip-shaped package manager for Blood ecosystem packages with a local index, vendored install and workspace wiring."
+ },
+ {
+  "name": "blood-backdrop",
+  "url": "https://github.com/msalexms/blood-backdrop",
+  "cat": "graphics",
+  "desc": "Soft coloured glow backdrops, still or drifting like a lava lamp, for Blood apps."
+ },
+ {
+  "name": "blood-console",
+  "url": "https://github.com/msalexms/blood-console",
+  "cat": "terminal",
+  "desc": "Terminal access with raw mode, size and key input on Windows and Linux."
+ },
+ {
+  "name": "blood-editor",
+  "url": "https://github.com/msalexms/blood-editor",
+  "cat": "editors",
+  "desc": "Headless code editor core with buffer, selection, undo, search and line operations."
+ },
+ {
+  "name": "blood-highlight",
+  "url": "https://github.com/msalexms/blood-highlight",
+  "cat": "editors",
+  "desc": "Line-based syntax highlighting that detects a file's language and produces coloured spans."
+ },
+ {
+  "name": "blood-mcp (msalexms)",
+  "url": "https://github.com/msalexms/blood-mcp",
+  "cat": "agents",
+  "desc": "Model Context Protocol server library over stdio and HTTP, written from the specification."
+ },
+ {
+  "name": "blood-settings",
+  "url": "https://github.com/msalexms/blood-settings",
+  "cat": "terminal",
+  "desc": "Reads ams-term's settings.toml and provides its 21 terminal themes as data."
+ },
+ {
+  "name": "blood-ssh",
+  "url": "https://github.com/msalexms/blood-ssh",
+  "cat": "networking",
+  "desc": "SSH 2 client with terminals, commands, SFTP, tunnels and jump hosts; unaudited."
+ },
+ {
+  "name": "blood-update",
+  "url": "https://github.com/msalexms/blood-update",
+  "cat": "build",
+  "desc": "Update checking against GitHub releases: builds the API address, parses the JSON, compares versions and picks the installer."
+ },
+ {
+  "name": "Appchat",
+  "url": "https://github.com/mysbryce/oxy-example-appchat",
+  "cat": "desktop",
+  "desc": "Example desktop chat app built with Oxy, using a native window, a WebSocket server and SQLite.",
+  "demo": "https://oxy.bloodpkgs.org/showcase"
+ },
+ {
+  "name": "Hell House",
+  "url": "https://github.com/nearbycoder/hell-house",
+  "cat": "games",
+  "desc": "First-person horror game that runs in the browser, drawn with WebGPU.",
+  "demo": "https://nearbycoder.github.io/hell-house/play/"
+ },
+ {
+  "name": "Rakt Engine",
+  "url": "https://github.com/notakshayp/rakt",
+  "cat": "games",
+  "desc": "Game engine with Metal shaders on Apple Silicon where agents can play scenes and replay bugs."
+ },
+ {
+  "name": "blood-dotenv",
+  "url": "https://github.com/oieduardorabelo/blood-dotenv",
+  "cat": "libraries",
+  "desc": "Dotenv library that reads environment variables with .env file fallback or parses .env text directly."
+ },
+ {
+  "name": "Bloodier",
+  "url": "https://github.com/onurceri/bloodier",
+  "cat": "editors",
+  "desc": "Unofficial VS Code support with a code formatter and Test Explorer."
+ },
+ {
+  "name": "pokeblood",
+  "url": "https://github.com/polentino/pokeblood",
+  "cat": "games",
+  "desc": "Pokemon Red rebuilt from a translation of pret/pokered and compiled to WebAssembly to run in the browser.",
+  "demo": "https://polentino.github.io/pokeblood"
+ },
+ {
+  "name": "flipbook",
+  "url": "https://github.com/rashedInt32/flipbook",
+  "cat": "devtools",
+  "desc": "Animates a file's git history in the terminal or Neovim so you can see why a line is the way it is."
+ },
+ {
+  "name": "blood-wikilink",
+  "url": "https://github.com/raythurman2386/blood-wikilink",
+  "cat": "formats",
+  "desc": "Obsidian-style wikilink, heading and block reference parser for Markdown."
+ },
+ {
+  "name": "MCP Blood SDK",
+  "url": "https://github.com/reality-tunnel/mcp-blood-sdk",
+  "cat": "agents",
+  "desc": "Model Context Protocol SDK with servers and clients over HTTP and stdio for protocol revision 2026-07-28."
+ },
+ {
+  "name": "Blood OS",
+  "url": "https://github.com/rezk2ll/blood-os",
+  "cat": "systems",
+  "desc": "Desktop operating system written from the boot sector to the web browser, with no Linux underneath."
+ },
+ {
+  "name": "Blood for VS Code",
+  "url": "https://github.com/sankalpmukim/blood-vscode",
+  "cat": "editors",
+  "desc": "Unofficial VS Code support with TextMate grammar, snippets, LSP client, tasks and problem matchers."
+ },
+ {
+  "name": "BIntl",
+  "url": "https://github.com/six-tech/BIntl",
+  "cat": "libraries",
+  "desc": "Internationalization workspace covering CLDR, UCA, IANA time zones and ECMA-402, ported from dXn.Intl.",
+  "demo": "https://six-tech.github.io/BIntl/"
+ },
+ {
+  "name": "BSignalR",
+  "url": "https://github.com/six-tech/BSignalR",
+  "cat": "web",
+  "desc": "Port of dXn.SignalR with the SignalR protocol, server, HTTP host, client and codegen.",
+  "demo": "https://six-tech.github.io/BSignalR/"
+ },
+ {
+  "name": "BloodCraft",
+  "url": "https://github.com/smile-minecraft/BloodCraft",
+  "cat": "games",
+  "desc": "Headless Minecraft bot engine with a CLI, MCP server and Python SDK for decision models."
+ },
+ {
+  "name": "stags-blood",
+  "url": "https://github.com/starkwm/stags-blood",
+  "cat": "desktop",
+  "desc": "Experimental port of stags, a window tagging daemon for macOS."
+ },
+ {
+  "name": "WikiD",
+  "url": "https://github.com/t0dorakis/wikid",
+  "cat": "agents",
+  "desc": "Stores a coding agent's decisions, experiments and runbooks as Markdown in your repository, with search and strict checks."
+ },
+ {
+  "name": "blood-nfd",
+  "url": "https://github.com/tedin7/blood-nfd",
+  "cat": "libraries",
+  "desc": "Unicode NFD decomposition and accent-insensitive text folding for search."
+ },
+ {
+  "name": "4ad-blood",
+  "url": "https://github.com/tombell/4ad-blood",
+  "cat": "libraries",
+  "desc": "Port of 4ad.js that parses and rolls dice syntax like 2d20+2 with basic modifiers."
+ },
+ {
+  "name": "Venna",
+  "url": "https://github.com/turdutra/venna",
+  "cat": "web",
+  "desc": "Self-hosted feed reader that combines RSS and Atom feeds into streams, syncs read state and has an LLM-judged For you feed."
+ },
+ {
+  "name": "Lull",
+  "url": "https://github.com/wlkr-si/lull",
+  "cat": "graphics",
+  "desc": "Painted idle-screen worlds lit by the real sun and moon, with scenes defined in one file."
+ },
+ {
+  "name": "blood-gltf",
+  "url": "https://github.com/yusakman/blood-gltf",
+  "cat": "formats",
+  "desc": "glTF 2.0 and GLB reader that assembles meshes, materials, nodes, skins and animations."
+ },
+ {
+  "name": "blood-apidiff",
+  "url": "https://github.com/yuseferi/blood-apidiff",
+  "cat": "devtools",
+  "desc": "Finds breaking API changes between two versions of a Blood package."
+ }
 ]
