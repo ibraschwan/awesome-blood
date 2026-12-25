@@ -59,7 +59,7 @@ def validate(cats, projects):
 def anchor(title):
     """GitHub's heading anchor: lowercase, drop punctuation and emoji, spaces to hyphens."""
     a = title.lower()
-    a = re.sub(r"[^\w\- ]", "", a)
+    a = re.sub(r"[^\w\- \ufe0f]", "", a)  # GitHub keeps emoji variation selectors
     return a.replace(" ", "-")
 
 
