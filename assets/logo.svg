@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 128" width="96" height="128" role="img" aria-labelledby="t">
+  <title id="t">A red blood drop</title>
+  <defs>
+    <radialGradient id="g" cx="38%" cy="58%" r="70%">
+      <stop offset="0" stop-color="#ff3b3b"/>
+      <stop offset=".55" stop-color="#c4122f"/>
+      <stop offset="1" stop-color="#5c0714"/>
+    </radialGradient>
+  </defs>
+  <path d="M48 4C48 4 10 54 10 82a38 38 0 0 0 76 0C86 54 48 4 48 4z" fill="url(#g)"/>
+  <ellipse cx="33" cy="80" rx="7" ry="13" fill="#fff" opacity=".28" transform="rotate(18 33 80)"/>
+</svg>
