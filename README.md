@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 397 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 398 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -210,6 +210,7 @@ _Everyday CLI tools written in Blood._
 - [paint2blood](https://github.com/haalp/paint2blood) - Ports Python, Go, TypeScript and Rust code to Blood and checks the result against the original.
 - [period](https://github.com/puppetto/period) - Open source cron scheduler with local jobs, live reload and optional Cloudflare storage. ([demo](https://period-cli.pages.dev))
 - [Rotkeeper Blood](https://github.com/drawmeanelephant/rotkeeper-blood) - Offline static site generator and preservation toolkit for Markdown, themes and archives; in development.
+- [runut](https://github.com/satyakwok/runut) - Finds failed requests in JSON and logfmt logs and groups them by the first problem seen. ([demo](https://runut.satyakwok.dev))
 - [Stackula](https://github.com/evalexpr/stackula) - Interactive flame graph tool, a port of FlameGraph, that collapses profiler stacks, compares profiles and writes self-contained SVGs.
 - [Undermind](https://github.com/eznix86/undermind) - Runs a Procfile and cron jobs from one binary on Linux, macOS and in containers.
 - [uq](https://github.com/kaumnen/uq) - Command-line processor for YAML, JSON, XML, TOML and more.
