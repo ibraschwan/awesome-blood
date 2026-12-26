@@ -2506,5 +2506,11 @@
   "url": "https://github.com/ibraschwan/blood-trace",
   "cat": "devtools",
   "desc": "Summarizes Chrome performance traces while streaming them: slowest events, long tasks, per-thread busy time and an HTML report."
+ },
+ {
+  "name": "blood-av",
+  "url": "https://github.com/ibraschwan/blood-av",
+  "cat": "media",
+  "desc": "ffmpeg alternative for WAV, FLAC and Y4M with ffmpeg's command line: sample formats, trims, volume, afade, resampling, crop/flip/scale."
  }
 ]

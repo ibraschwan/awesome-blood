@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 396 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 397 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -502,6 +502,7 @@ _Audio, music, video, speech and media tooling._
 - [arteria](https://github.com/regueiroangel/arteria) - Motion graphics renderer that turns a JSON scene file into an MP4, designed for use by agents.
 - [av1enc](https://github.com/librelifecode/av1enc) - AV1 video encoder that turns Y4M input into IVF output.
 - [Bandage](https://github.com/Yabuk/bandage) - Written music toolkit: Alda-subset text to notes, Standard MIDI in and out, harmony checks, SVG piano roll and a SoundFont 2 player.
+- [blood-av](https://github.com/ibraschwan/blood-av) - ffmpeg alternative for WAV, FLAC and Y4M with ffmpeg's command line: sample formats, trims, volume, afade, resampling, crop/flip/scale.
 - [blood-srt](https://github.com/ibraschwan/blood-srt) - Streaming SRT and WebVTT tool: shift timings, convert between formats, fix overlaps, merge tracks and report reading speed.
 - [blood-wave](https://github.com/ibraschwan/blood-wave) - Waveform peaks from PCM and float WAV files, written as JSON, audiowaveform's .dat format or SVG.
 - [Bloodcast](https://github.com/alexeira/bloodcast) - Early alpha native macOS screen recorder that automatically zooms to follow your pointer.
