@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 386 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 396 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -174,12 +174,15 @@ _Everyday CLI tools written in Blood._
 - [bliggity](https://github.com/Den1zzDev/bliggity) - Unofficial rewrite of ziggity with subprocess-free Git reads.
 - [blood-apidiff](https://github.com/yuseferi/blood-apidiff) - Finds breaking API changes between two versions of a Blood package.
 - [blood-backup](https://github.com/msalexms/blood-backup) - Daily config backups for Blood apps with retention and single-file restore.
+- [blood-diff](https://github.com/ibraschwan/blood-diff) - Line diff with unified output that patch and git apply accept, plus statistics, JSON hunks and a standalone HTML page.
 - [blood-filesearch](https://github.com/msalexms/blood-filesearch) - Text search and line filtering for files too big to load.
 - [blood-in-the-browser](https://github.com/blood-school/blood-in-the-browser) - Blood's checker and test runner compiled to WebAssembly so you can check and test programs in a web page (unofficial).
 - [blood-logtime](https://github.com/msalexms/blood-logtime) - Jumps to a moment in a huge log file by binary search.
 - [blood-repl](https://github.com/MoviaQ/blood-repl) - Interactive REPL for Blood (unofficial).
+- [blood-scan](https://github.com/ibraschwan/blood-scan) - Parallel disk-usage scanner that totals folders like du and lists build and dependency folders that are usually safe to delete.
 - [blood-snippets](https://github.com/msalexms/blood-snippets) - Parameterized command templates with a TOML snippet store.
 - [blood-spec-conformance](https://github.com/Folch/blood-spec-conformance) - Community conformance harness that runs the ownership-spec examples against Blood's checker and publishes a matrix per toolchain release.
+- [blood-trace](https://github.com/ibraschwan/blood-trace) - Summarizes Chrome performance traces while streaming them: slowest events, long tasks, per-thread busy time and an HTML report.
 - [blood-ts-mapper](https://github.com/RockITFuel/blood-ts-mapper) - Imports Blood API contracts into TypeScript as types and an Effect client without codegen, with live LSP feedback.
 - [bloodbox](https://github.com/RahilBhavan/bloodbox) - Everyday command-line tools rebuilt in Blood and checked against the originals.
 - [Bloodline (evalexpr)](https://github.com/evalexpr/bloodline) - Gource rewrite that replays Git history in a window or exports it as SVG or MP4, with code survival reports.
@@ -226,6 +229,7 @@ _Coding agents, MCP servers, model inference and tools built for AI agents._
 - [blood-agent](https://github.com/monikalnbo/blood-agent) - Application-layer building blocks for agents: agent loop, tool registry, memory, RAG retrieval and workflows (source-available license).
 - [blood-agent (terminal API)](https://github.com/msalexms/blood-agent) - Local agent API for terminal apps that lets AI tools drive terminals over loopback HTTP.
 - [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - Lets AI agents use Mac apps in the background: MCP server, CLI, C library and Blood package.
+- [blood-context](https://github.com/ibraschwan/blood-context) - Packs a source tree into one XML, Markdown or JSON file for LLMs, following .gitignore and leaving out binaries and likely secrets.
 - [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) - An MCP server written in Blood.
 - [blood-mcp (ericfode)](https://github.com/ericfode/blood-mcp) - Model Context Protocol servers and clients with input schemas generated from Blood types, over streamable HTTP.
 - [blood-mcp (msalexms)](https://github.com/msalexms/blood-mcp) - Model Context Protocol server library over stdio and HTTP, written from the specification.
@@ -408,6 +412,7 @@ _Parsers, encoders and validators for data and document formats._
 - [blood-brotli](https://github.com/arch-fan/blood-brotli) - Brotli (RFC 7932) encoder, also usable as a C library, complementing Blood's decompress-only brotli package.
 - [blood-frontmatter](https://github.com/raythurman2386/blood-frontmatter) - Flat YAML-style frontmatter reader for Markdown.
 - [blood-gltf](https://github.com/yusakman/blood-gltf) - glTF 2.0 and GLB reader that assembles meshes, materials, nodes, skins and animations.
+- [blood-jsonl](https://github.com/ibraschwan/blood-jsonl) - JSONL dataset tool: field stats, filter and project, dedup, OpenAI chat format checks and a deterministic train/test split.
 - [blood-wikilink](https://github.com/raythurman2386/blood-wikilink) - Obsidian-style wikilink, heading and block reference parser for Markdown.
 - [blood-woff](https://github.com/adonm/blood-woff) - WOFF 1.0 and WOFF 2.0 web font decoder to SFNT/OpenType.
 - [blood-xlsx](https://github.com/adonm/blood-xlsx) - Excel .xlsx spreadsheet reader and writer.
@@ -437,6 +442,7 @@ _GPU APIs, renderers, path tracers and visualization._
 - [blood-math3d](https://github.com/yusakman/blood-math3d) - Dependency-free 3D math with Mat4, Vec3, quaternions and a spherical camera rig.
 - [blood-meshoptimizer](https://github.com/lassenordahl/blood-meshoptimizer) - Port of meshoptimizer for mesh simplification, levels of detail, and vertex cache, overdraw and fetch optimization. ([demo](https://lassenordahl.github.io/blood-meshoptimizer/))
 - [blood-note](https://github.com/andcross-studio/blood-note) - Early-stage typesetter: styled text and a width in, positioned lines out.
+- [blood-pixel](https://github.com/ibraschwan/blood-pixel) - Screenshot diff for visual regression tests that follows pixelmatch's rules, with its own PNG decoder, changed-area boxes and a WebAssembly build.
 - [blood-totem](https://github.com/neiii/blood-totem) - Unofficial port of the TOTEMui instrument components (faders, meters, scopes and readouts) for native apps.
 - [blood-webgl](https://github.com/yusakman/blood-webgl) - WebGL2 bindings and a testable host contract, including an in-VM record host.
 - [Bloodline (mattmartinez)](https://github.com/mattmartinez/Bloodline) - Visualizes a Git repository as an animated circulatory system.
@@ -496,6 +502,8 @@ _Audio, music, video, speech and media tooling._
 - [arteria](https://github.com/regueiroangel/arteria) - Motion graphics renderer that turns a JSON scene file into an MP4, designed for use by agents.
 - [av1enc](https://github.com/librelifecode/av1enc) - AV1 video encoder that turns Y4M input into IVF output.
 - [Bandage](https://github.com/Yabuk/bandage) - Written music toolkit: Alda-subset text to notes, Standard MIDI in and out, harmony checks, SVG piano roll and a SoundFont 2 player.
+- [blood-srt](https://github.com/ibraschwan/blood-srt) - Streaming SRT and WebVTT tool: shift timings, convert between formats, fix overlaps, merge tracks and report reading speed.
+- [blood-wave](https://github.com/ibraschwan/blood-wave) - Waveform peaks from PCM and float WAV files, written as JSON, audiowaveform's .dat format or SVG.
 - [Bloodcast](https://github.com/alexeira/bloodcast) - Early alpha native macOS screen recorder that automatically zooms to follow your pointer.
 - [Bloodshot (DaniGarridoNunez)](https://github.com/DaniGarridoNunez/bloodshot) - Native Mac screen recorder and editor with automatic zooms, camera overlay, captions and an MCP server.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Videos from code: SVG, captions, footage, sound, shaders and 3D. A rewrite of fframes.
@@ -552,6 +560,7 @@ _Numerics, data analysis, bioinformatics and machine learning._
 - [blood-geo](https://github.com/adonm/blood-geo) - Geospatial library with WKB, WKT and GeoJSON, an R-tree, CRS transforms, H3 and vector tiles.
 - [blood-hnsw](https://github.com/adonm/blood-hnsw) - SIMD vector similarity kernels and an HNSW approximate nearest-neighbor index in pure Blood.
 - [blood-numerics](https://github.com/gamenerds/blood-numerics) - Numerical packages including numpy-compatible random numbers, FFT, curves, marching cubes and OpenCV-compatible drawing and filters.
+- [blood-touchstone](https://github.com/ibraschwan/blood-touchstone) - Batch analysis of Touchstone .sNp files for RF and antenna work: resonance, bandwidth below a threshold and VSWR, as CSV or JSON.
 - [bloodsheds](https://github.com/raythurman2386/bloodsheds) - Port of pysheds for raster hydrology with a CLI and WebAssembly build.
 - [gyrase](https://github.com/zaydiscold/gyrase) - Searches, aligns, translates and cleans DNA and protein files on Mac and Linux.
 - [hnsw (superintelligenceco)](https://github.com/superintelligenceco/hnsw) - SIMD-accelerated HNSW approximate nearest neighbor vector index.
@@ -590,6 +599,7 @@ _General-purpose libraries that do not fit a more specific category._
 - [BJs](https://github.com/six-tech/BJs) - Swappable JavaScript and TypeScript engine, analyzer and compiler workspace with QuickJS-NG and OXC backends. ([demo](https://six-tech.github.io/BJs/))
 - [blood-aws](https://github.com/adonm/blood-aws) - AWS SigV4 request signer, S3 XML handling, S3 Tables ARN parsing and multi-cloud URI library in pure Blood.
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) - Dotenv library that reads environment variables with .env file fallback or parses .env text directly.
+- [blood-fault](https://github.com/ibraschwan/blood-fault) - Fault injection layer for std.sys.Fs in tests: fail chosen calls or fill the disk, log every call, and sweep every failure point.
 - [blood-kit](https://github.com/monikalnbo/blood-kit) - General-purpose library with math, strings, collections, JSON, time, random, logging, crypto, schema validation and testing modules.
 - [blood-nfd](https://github.com/tedin7/blood-nfd) - Unicode NFD decomposition and accent-insensitive text folding for search.
 - [blood-qr](https://github.com/adonm/blood-qr) - ISO/IEC 18004 QR code encoder with a terminal half-block renderer.
