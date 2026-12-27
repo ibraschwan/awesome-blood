@@ -1862,6 +1862,13 @@
   "demo": "https://awesome-blood.pages.dev"
  },
  {
+  "name": "Blood Repos",
+  "url": "https://github.com/k1lgor/blood-repos",
+  "cat": "directories",
+  "desc": "Dashboard ranking topic:blood repos cross-checked against verified root package.blood and workspace.blood manifests, with sorting and filters.",
+  "demo": "https://bloodrepos.dev"
+ },
+ {
   "name": "Gush",
   "url": "https://github.com/Grandbusta/gush",
   "cat": "build",
