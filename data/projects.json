@@ -2512,5 +2512,11 @@
   "url": "https://github.com/ibraschwan/blood-av",
   "cat": "media",
   "desc": "ffmpeg alternative for WAV, FLAC and Y4M with ffmpeg's command line: sample formats, trims, volume, afade, resampling, crop/flip/scale."
+ },
+ {
+  "name": "orlok (thehaseebahmed)",
+  "url": "https://github.com/thehaseebahmed/orlok",
+  "cat": "desktop",
+  "desc": "A keyboard launcher for macOS, Windows and Linux that opens apps, looks up system settings, does calculations and conversions, and searches clipboard history."
  }
 ]

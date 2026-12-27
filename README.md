@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 397 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 398 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -303,6 +303,7 @@ _Native desktop apps and GUI frameworks._
 - [macsweep](https://github.com/muthhukumar/macsweep-blood) - Native macOS disk cleaner.
 - [Marklight](https://github.com/GuilhermeFaga/marklight) - Lightweight Markdown notepad for Linux on Wayland.
 - [opah](https://github.com/regueiroangel/opah) - File manager with previews, tags and a dock.
+- [orlok (thehaseebahmed)](https://github.com/thehaseebahmed/orlok) - A keyboard launcher for macOS, Windows and Linux that opens apps, looks up system settings, does calculations and conversions, and searches clipboard history.
 - [oxy](https://github.com/mysbryce/oxy) - Lightweight cross-platform desktop application framework.
 - [Pi Dashboard](https://github.com/raulperod/pi-dashboard) - Windows monitor for a Raspberry Pi 5 showing CPU, RAM, temperature and per-project usage, built in both Go and Blood.
 - [sbar-blood](https://github.com/starkwm/sbar-blood) - Experimental port of sbar, the macOS status bar.
