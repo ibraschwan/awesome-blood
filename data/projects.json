@@ -454,6 +454,12 @@
   "desc": "End-to-end encrypted file transfer between two computers using a short code."
  },
  {
+  "name": "blood-bindgen",
+  "url": "https://github.com/DiegoCraft26/blood-bindgen",
+  "cat": "build",
+  "desc": "Generates Blood bindings from a C header, and checks hand-written ones against it."
+ },
+ {
   "name": "blood-nix (grisetio)",
   "url": "https://github.com/grisetio/blood-nix",
   "cat": "build",

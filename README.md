@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 397 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 398 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -137,6 +137,7 @@ _Syntax highlighting, language servers, formatters and editor plugins._
 
 _Package managers, Nix, Bazel, installers, CI helpers and release tooling._
 
+- [blood-bindgen](https://github.com/DiegoCraft26/blood-bindgen) - Generates Blood bindings from a C header, and checks hand-written ones against it.
 - [blood-compat](https://github.com/yuseferi/blood-compat) - Checks which community projects a new Blood release breaks, in the spirit of Rust's Crater.
 - [blood-nix (grisetio)](https://github.com/grisetio/blood-nix) - Nix packages, modules, templates and a hermetic builder for Blood.
 - [blood-nix (polyvariant)](https://github.com/polyvariant/blood-nix) - Nix packaging for Blood applications.
