@@ -2512,5 +2512,11 @@
   "url": "https://github.com/ibraschwan/blood-av",
   "cat": "media",
   "desc": "ffmpeg alternative for WAV, FLAC and Y4M with ffmpeg's command line: sample formats, trims, volume, afade, resampling, crop/flip/scale."
+ },
+ {
+  "name": "blood-mysql",
+  "url": "https://github.com/festoinc/blood-mysql",
+  "cat": "databases",
+  "desc": "Pure-Blood MySQL and MariaDB client with TLS 1.3, authentication plugins, typed results and client-side parameter binding."
  }
 ]

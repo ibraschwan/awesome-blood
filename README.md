@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 397 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 398 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -363,6 +363,7 @@ _Database engines, clients, ORMs, query builders and GUIs._
 - [blood-bm25](https://github.com/adonm/blood-bm25) - Pure-Blood BM25 full-text search index with Roaring bitmaps, phrase, prefix and fuzzy queries, and Zstd segments.
 - [blood-etcd](https://github.com/wythe-ve/blood-etcd) - etcd v3 key-value client with mutual TLS, compare-and-swap transactions, revision-pinned scans and an in-memory test backend.
 - [blood-mongo](https://github.com/tedin7/blood-mongo) - MongoDB client and BSON library.
+- [blood-mysql](https://github.com/festoinc/blood-mysql) - Pure-Blood MySQL and MariaDB client with TLS 1.3, authentication plugins, typed results and client-side parameter binding.
 - [blood-pgkit](https://github.com/ericfode/blood-pgkit) - PostgreSQL toolkit with local sockets, session options, typed tables, schema checks and throwaway test databases, built on Blood's pg client.
 - [blood-views](https://github.com/ericfode/blood-views) - Derived views over changing facts that update only the rows affected by a change.
 - [bloodbORM](https://github.com/pabloprx/bloodborm) - Experimental SQLite schema migration tool that generates migrations from struct changes, with the SQLite engine also written in Blood. ([demo](https://blood-lang.org))
