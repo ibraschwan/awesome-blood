@@ -135,6 +135,8 @@ _Syntax highlighting, language servers, formatters and editor plugins._
 
 ## 📦 Build, Packaging and Toolchains
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
+
 _Package managers, Nix, Bazel, installers, CI helpers and release tooling._
 
 - [blood-compat](https://github.com/yuseferi/blood-compat) - Checks which community projects a new Blood release breaks, in the spirit of Rust's Crater.
