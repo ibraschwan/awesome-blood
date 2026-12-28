@@ -260,7 +260,13 @@
   "desc": "Native code editor for Blood with autocompletion, inline errors and one-key check, test and run."
  },
  {
-  "name": "Blood Oath",
+  "name": "vein.code",
+    "url": "https://github.com/californiaAlmonds/vein-code",
+    "cat": "editors",
+    "desc": "Lightweight agentic IDE being built in Blood (v0.1 in development; native ui, approval-first agent)."
+  },
+  {
+    "name": "Blood Oath",
   "url": "https://github.com/komplexkonjugat/blood-oath",
   "cat": "security",
   "desc": "Proves requires/ensures contracts on Blood functions or returns a counterexample, with Lean 4 cross-checks."
