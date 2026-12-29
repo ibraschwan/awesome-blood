@@ -272,6 +272,12 @@
   "desc": "Runs a Procfile and cron jobs from one binary on Linux, macOS and in containers."
  },
  {
+  "name": "bleedability",
+  "url": "https://github.com/v2nt/bleedability",
+  "cat": "formats",
+  "desc": "Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability."
+ },
+ {
   "name": "bsoup",
   "url": "https://github.com/dallas-ng/bsoup",
   "cat": "formats",

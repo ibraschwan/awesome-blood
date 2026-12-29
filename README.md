@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 423 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 424 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -423,6 +423,7 @@ _Protocol implementations, API clients, bots and cloud SDKs._
 _Parsers, encoders and validators for data and document formats._
 
 - [bjsonpath](https://github.com/vedantdadhich21/bjsonpath) - RFC 9535 JSONPath implementation.
+- [bleedability](https://github.com/v2nt/bleedability) - Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability.
 - [blood-brotli](https://github.com/arch-fan/blood-brotli) - Brotli (RFC 7932) encoder, also usable as a C library, complementing Blood's decompress-only brotli package.
 - [blood-frontmatter](https://github.com/raythurman2386/blood-frontmatter) - Flat YAML-style frontmatter reader for Markdown.
 - [blood-gltf](https://github.com/yusakman/blood-gltf) - glTF 2.0 and GLB reader that assembles meshes, materials, nodes, skins and animations.
