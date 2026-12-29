@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 397 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 398 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -230,6 +230,7 @@ _Coding agents, MCP servers, model inference and tools built for AI agents._
 - [blood-agent (terminal API)](https://github.com/msalexms/blood-agent) - Local agent API for terminal apps that lets AI tools drive terminals over loopback HTTP.
 - [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - Lets AI agents use Mac apps in the background: MCP server, CLI, C library and Blood package.
 - [blood-context](https://github.com/ibraschwan/blood-context) - Packs a source tree into one XML, Markdown or JSON file for LLMs, following .gitignore and leaving out binaries and likely secrets.
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library that validates LLM JSON replies against a schema and retries with the exact validation errors.
 - [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) - An MCP server written in Blood.
 - [blood-mcp (ericfode)](https://github.com/ericfode/blood-mcp) - Model Context Protocol servers and clients with input schemas generated from Blood types, over streamable HTTP.
 - [blood-mcp (msalexms)](https://github.com/msalexms/blood-mcp) - Model Context Protocol server library over stdio and HTTP, written from the specification.

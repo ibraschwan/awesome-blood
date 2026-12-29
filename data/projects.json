@@ -2512,5 +2512,11 @@
   "url": "https://github.com/ibraschwan/blood-av",
   "cat": "media",
   "desc": "ffmpeg alternative for WAV, FLAC and Y4M with ffmpeg's command line: sample formats, trims, volume, afade, resampling, crop/flip/scale."
+ },
+ {
+  "name": "blood-instructor",
+  "url": "https://github.com/Zul-Qarnain/blood-instructor",
+  "cat": "agents",
+  "desc": "Structured extraction library that validates LLM JSON replies against a schema and retries with the exact validation errors."
  }
 ]
