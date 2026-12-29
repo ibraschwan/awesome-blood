@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 398 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 404 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -195,6 +195,7 @@ _Everyday CLI tools written in Blood._
 - [bsed](https://github.com/FelineStateMachine/bsed) - Implementation of sed (public mirror).
 - [btree](https://github.com/ishaan-jindal/btree) - Rewrite of tree(1) in pure Blood.
 - [burl](https://github.com/maria-rcks/burl) - Early curl-compatible tool for everyday downloads that hands other requests to the original curl.
+- [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI.
 - [clot (michidk)](https://github.com/michidk/clot) - Env variables, config files, validation rules and richer help for Blood's std.cli command lines.
 - [Compute](https://github.com/Noisemaker111/compute) - Runs builds, tests and GPU jobs locally or on trusted machines, streaming output and returning changed files; early release.
 - [CrustyRedForge](https://github.com/cyuxSz/CrustyRedForge) - Experimental engine that searches for Rust and Blood implementations of a function and checks they produce identical output.
@@ -211,6 +212,7 @@ _Everyday CLI tools written in Blood._
 - [paint2blood](https://github.com/haalp/paint2blood) - Ports Python, Go, TypeScript and Rust code to Blood and checks the result against the original.
 - [period](https://github.com/puppetto/period) - Open source cron scheduler with local jobs, live reload and optional Cloudflare storage. ([demo](https://period-cli.pages.dev))
 - [Rotkeeper Blood](https://github.com/drawmeanelephant/rotkeeper-blood) - Offline static site generator and preservation toolkit for Markdown, themes and archives; in development.
+- [runut](https://github.com/satyakwok/runut) - Finds failed requests in JSON and logfmt logs and groups them by the first problem seen. ([demo](https://runut.satyakwok.dev))
 - [Stackula](https://github.com/evalexpr/stackula) - Interactive flame graph tool, a port of FlameGraph, that collapses profiler stacks, compares profiles and writes self-contained SVGs.
 - [Undermind](https://github.com/eznix86/undermind) - Runs a Procfile and cron jobs from one binary on Linux, macOS and in containers.
 - [uq](https://github.com/kaumnen/uq) - Command-line processor for YAML, JSON, XML, TOML and more.
@@ -309,6 +311,7 @@ _Native desktop apps and GUI frameworks._
 - [sbar-blood](https://github.com/starkwm/sbar-blood) - Experimental port of sbar, the macOS status bar.
 - [splatter](https://github.com/ChiefAnthony/splatter) - App launcher for macOS.
 - [stags-blood](https://github.com/starkwm/stags-blood) - Experimental port of stags, a window tagging daemon for macOS.
+- [Traylit](https://github.com/PranshuBasak/Traylit) - Windows tray app with sixty small tools for images, video, audio, text and files, rewritten from QUANT. ([demo](https://traylit.pranshubasak.site))
 - [Vein (TryWorld2026)](https://github.com/TryWorld2026/vein) - Windows disk space visualizer and cleaner, a port of Leech with a Chinese and English interface.
 - [vena](https://github.com/odonckers/vena) - Rewrite of the Spaceman macOS tiling window manager.
 - [venule](https://github.com/ojwow/venule) - Read-only Kubernetes desktop viewer for Linux with replica history and no Prometheus requirement.
@@ -347,6 +350,7 @@ _Web frameworks, servers, runtimes and browser apps._
 - [dreyri](https://github.com/aoprisan/dreyri) - Experimental server-run live web apps for Blood, written in the style of Elm.
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Web browser for Linux written from scratch with its own HTML, CSS and JavaScript engines, usable by people and agents; young and unaudited. ([demo](https://hemoglobin.io))
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Define an API once and get the server, OpenAPI, MCP tools, auth, a CLI and typed clients.
+- [kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework with an HTTP server, app scaffolding, code generators and contract checks that suggest patches.
 - [lifedashboard](https://github.com/arianjinx/lifedashboard) - Archived to-do and journal app for web and macOS, built as an experiment in writing a real app in Blood.
 - [QR Code Studio](https://github.com/Den1zzDev/qr.den1zz.dev) - Client-side QR code generator and PWA compiled to WebAssembly. ([demo](https://qr.den1zz.dev))
 - [The Bloodpress](https://github.com/BenMcH/bloodpress) - Local-first single-user daily newspaper and command center shipped as one native binary and an installable PWA.
@@ -371,6 +375,7 @@ _Database engines, clients, ORMs, query builders and GUIs._
 - [BloodQL](https://github.com/UrosNikolic/bloodql) - Open-source database GUI for PostgreSQL, MySQL, SQLite and ClickHouse on macOS and Linux. ([demo](https://bloodql.com), [video](https://x.com/heyuros/status/2136218581457310039))
 - [duckblood](https://github.com/adonm/duckblood) - Columnar SQL OLAP engine in pure Blood with object caching and Parquet and archive file access.
 - [iceblood](https://github.com/nicosuave/iceblood) - Apache Iceberg-native analytics engine.
+- [linq](https://github.com/dzmitrys-dev/linq-blood-lang) - Pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL.
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - MongoDB client. ([demo](https://mongo.bloodpkgs.org/))
 - [reylo-blood](https://github.com/RockITFuel/reylo-blood) - Checks Blood SQL queries against a real PostgreSQL schema and migrations for types, nullability and row counts.
 - [scab](https://github.com/pabloprx/scab) - Repairs broken SQLite database files.
@@ -523,6 +528,7 @@ _Bindings and tools for macOS, Linux, Wayland, Windows and hardware._
 
 - [blood-clicks](https://github.com/msalexms/blood-clicks) - Right, middle and side mouse click support for Blood programs on Windows and X11.
 - [blood-filedrop](https://github.com/msalexms/blood-filedrop) - Receives files dropped on a window from Windows Explorer.
+- [blood-wayland](https://github.com/Levi1Queda/blood-wayland) - Generate typed Wayland client and server bindings from XML with direct libwayland FFI and test an xdg-shell window in headless Linux CI.
 - [blood-wayland-shm](https://github.com/adonm/blood-wayland-shm) - Wayland shared-memory window backend with client-side decorations and a software compositor for Blood's ui package.
 - [blood-winshells](https://github.com/msalexms/blood-winshells) - Finds installed shells on Windows and Linux, including PowerShell, Git Bash and WSL.
 - [bwl](https://github.com/ribelo/bwl) - Pure-Blood Wayland wire codec, protocol codegen, headless compositor and client library.
