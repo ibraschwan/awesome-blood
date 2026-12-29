@@ -454,12 +454,6 @@
   "desc": "End-to-end encrypted file transfer between two computers using a short code."
  },
  {
-  "name": "blood-bindgen",
-  "url": "https://github.com/DiegoCraft26/blood-bindgen",
-  "cat": "build",
-  "desc": "Generates Blood bindings from a C header, and checks hand-written ones against it."
- },
- {
   "name": "blood-nix (grisetio)",
   "url": "https://github.com/grisetio/blood-nix",
   "cat": "build",
@@ -2518,5 +2512,62 @@
   "url": "https://github.com/ibraschwan/blood-av",
   "cat": "media",
   "desc": "ffmpeg alternative for WAV, FLAC and Y4M with ffmpeg's command line: sample formats, trims, volume, afade, resampling, crop/flip/scale."
+ },
+ {
+  "name": "ccsync",
+  "url": "https://github.com/aoprisan/ccsync/tree/main/blood",
+  "cat": "devtools",
+  "desc": "Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI."
+ },
+ {
+  "name": "runut",
+  "url": "https://github.com/satyakwok/runut",
+  "cat": "devtools",
+  "desc": "Finds failed requests in JSON and logfmt logs and groups them by the first problem seen.",
+  "demo": "https://runut.satyakwok.dev"
+ },
+ {
+  "name": "Traylit",
+  "url": "https://github.com/PranshuBasak/Traylit",
+  "cat": "desktop",
+  "demo": "https://traylit.pranshubasak.site",
+  "desc": "Windows tray app with sixty small tools for images, video, audio, text and files, rewritten from QUANT."
+ },
+ {
+  "name": "kardio",
+  "url": "https://github.com/dzmitrys-dev/kardio",
+  "cat": "web",
+  "desc": "Pre-alpha web framework with an HTTP server, app scaffolding, code generators and contract checks that suggest patches."
+ },
+ {
+  "name": "linq",
+  "url": "https://github.com/dzmitrys-dev/linq-blood-lang",
+  "cat": "databases",
+  "desc": "Pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL."
+ },
+ {
+  "name": "blood-wayland",
+  "url": "https://github.com/Levi1Queda/blood-wayland",
+  "cat": "platform",
+  "desc": "Generate typed Wayland client and server bindings from XML with direct libwayland FFI and test an xdg-shell window in headless Linux CI."
+ },
+ {
+  "name": "Blood Repos",
+  "url": "https://github.com/k1lgor/blood-repos",
+  "cat": "directories",
+  "desc": "Dashboard ranking topic:blood repos cross-checked against verified root package.blood and workspace.blood manifests, with sorting and filters.",
+  "demo": "https://bloodrepos.dev"
+ },
+ {
+  "name": "BloodKit",
+  "url": "https://github.com/z99wE/BloodKit",
+  "cat": "build",
+  "desc": "CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration and CI release validation."
+ },
+ {
+  "name": "blood-bindgen",
+  "url": "https://github.com/DiegoCraft26/blood-bindgen",
+  "cat": "build",
+  "desc": "Generates Blood bindings from a C header, and checks hand-written ones against it."
  }
 ]
