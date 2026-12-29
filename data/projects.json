@@ -2508,16 +2508,22 @@
   "desc": "Summarizes Chrome performance traces while streaming them: slowest events, long tasks, per-thread busy time and an HTML report."
  },
  {
+  "name": "blood-av",
+  "url": "https://github.com/ibraschwan/blood-av",
+  "cat": "media",
+  "desc": "ffmpeg alternative for WAV, FLAC and Y4M with ffmpeg's command line: sample formats, trims, volume, afade, resampling, crop/flip/scale."
+ },
+ {
+  "name": "ccsync",
+  "url": "https://github.com/aoprisan/ccsync/tree/main/blood",
+  "cat": "devtools",
+  "desc": "Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI."
+ },
+ {
   "name": "runut",
   "url": "https://github.com/satyakwok/runut",
   "cat": "devtools",
   "desc": "Finds failed requests in JSON and logfmt logs and groups them by the first problem seen.",
   "demo": "https://runut.satyakwok.dev"
- },
- {
-  "name": "blood-av",
-  "url": "https://github.com/ibraschwan/blood-av",
-  "cat": "media",
-  "desc": "ffmpeg alternative for WAV, FLAC and Y4M with ffmpeg's command line: sample formats, trims, volume, afade, resampling, crop/flip/scale."
  }
 ]
