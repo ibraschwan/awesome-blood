@@ -2400,6 +2400,12 @@
   "desc": "Headless Minecraft bot engine with a CLI, MCP server and Python SDK for decision models."
  },
  {
+  "name": "Blood Engine",
+  "url": "https://github.com/4cecoder/bloodengine",
+  "cat": "games",
+  "desc": "Early 3D game engine for Apple silicon Macs, with rollback netcode, physics, cloth, crowds of animated people and a walkable seaside Rio town."
+ },
+ {
   "name": "stags-blood",
   "url": "https://github.com/starkwm/stags-blood",
   "cat": "desktop",

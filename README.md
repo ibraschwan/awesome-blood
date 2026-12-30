@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 430 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 431 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -489,6 +489,7 @@ _Games, engines and interactive worlds._
 
 - [bfps](https://github.com/ssebastianoo/bfps) - Multiplayer browser first-person shooter whose game and server share the same Blood code, running as WebAssembly in the page. ([demo](https://bfps.gir8.it))
 - [Blood Arcade](https://github.com/luispfreitas/blood-arcade) - Small browser games compiled to WebAssembly modules with no imports.
+- [Blood Engine](https://github.com/4cecoder/bloodengine) - Early 3D game engine for Apple silicon Macs, with rollback netcode, physics, cloth, crowds of animated people and a walkable seaside Rio town.
 - [Blood for Playdate](https://github.com/kubukoz/playdate-blood) - Library with the full Playdate C API, build script for the Simulator and console, and an example game.
 - [Blood Machine](https://github.com/LordEmonad/Blood-Machine) - Programmable mechanical computer inside a game, with two CPUs, a live assembly workshop and a DOOM port.
 - [Blood of Duty](https://github.com/nearbycoder/blood-of-duty) - Five-a-side browser FPS where everyone is made of blood, drawn with WebGPU. ([demo](https://nearbycoder.github.io/blood-of-duty/))
