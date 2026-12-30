@@ -2671,7 +2671,7 @@
   "url": "https://github.com/caionunespn/rubro",
   "cat": "mobile",
   "demo": "https://rubro-ui.pages.dev",
-  "desc": "UI components for iOS and Android apps made with Blood Native, copied into your app by a command so that you can edit them."
+  "desc": "UI components for Blood Native (iOS and Android) and blood-web, copied into your app by a command so that you can edit them."
  },
  {
   "name": "bleedability",

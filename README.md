@@ -338,7 +338,7 @@ _iOS and Android apps and frameworks._
 - [bone-native](https://github.com/tuancookiez-hub/bone-native) - iPhone apps with real iOS views, flexbox and sound, with no JavaScript, Swift or Xcode project.
 - [Red Cart](https://github.com/AhmetSIRIM/red-cart-android) - Experimental Android e-commerce app that rebuilds an open-source Kotlin shop app to test Blood on Android.
 - [Redspine](https://github.com/lifk/Redspine) - Self-hosted reading library and native Android reader that tracks what you have read; personal test project.
-- [Rubro](https://github.com/caionunespn/rubro) - UI components for iOS and Android apps made with Blood Native, copied into your app by a command so that you can edit them. ([demo](https://rubro-ui.pages.dev))
+- [Rubro](https://github.com/caionunespn/rubro) - UI components for Blood Native (iOS and Android) and blood-web, copied into your app by a command so that you can edit them. ([demo](https://rubro-ui.pages.dev))
 - [vein (atresnjo)](https://github.com/atresnjo/vein) - Write apps in Blood and get real UIKit and AppKit views on iPhone and Mac.
 
 <div align="right"><a href="#contents">back to contents ↑</a></div>
