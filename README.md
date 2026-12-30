@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 430 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 431 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -190,6 +190,7 @@ _Everyday CLI tools written in Blood._
 - [blood-trace](https://github.com/ibraschwan/blood-trace) - Summarizes Chrome performance traces while streaming them: slowest events, long tasks, per-thread busy time and an HTML report.
 - [blood-ts-mapper](https://github.com/RockITFuel/blood-ts-mapper) - Imports Blood API contracts into TypeScript as types and an Effect client without codegen, with live LSP feedback.
 - [bloodbox](https://github.com/RahilBhavan/bloodbox) - Everyday command-line tools rebuilt in Blood and checked against the originals.
+- [Bloodcept](https://github.com/codeceptjs/bloodcept) - JavaScript test runner with Blood Browser included.
 - [Bloodline (evalexpr)](https://github.com/evalexpr/bloodline) - Gource rewrite that replays Git history in a window or exports it as SVG or MP4, with code survival reports.
 - [bloodtrail](https://github.com/mattmartinez/bloodtrail) - Offline baseline-vs-incident log diffing and citation checking.
 - [Bloody Docs](https://github.com/SetupCZ/bloody-docs) - Generates Markdown API docs for Blood packages, with searchable HTML output and documentation checks.
