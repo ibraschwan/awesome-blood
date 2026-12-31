@@ -2832,7 +2832,7 @@
  {
   "name": "CAAC",
   "url": "https://github.com/lazy9sascha/contract-as-a-code",
-  "cat": "devtools",
+  "cat": "agents",
   "desc": "Locks the contracts in Blood code after the owner accepts them, and blocks a change to a clause, a type or a helper that a contract uses. Written in Rust."
  }
 ]
