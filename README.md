@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 430 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 433 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -174,6 +174,7 @@ _Everyday CLI tools written in Blood._
 - [bh](https://github.com/maria-rcks/bh) - Read-only subset of the GitHub CLI covering the reads that coding agents make most, using gh's own login.
 - [bit](https://github.com/maria-rcks/bit) - Early reimplementation of everyday git commands for Linux that hands everything else to the installed git.
 - [bkit](https://github.com/maria-rcks/bkit) - Shared base for Blood command-line tools that hands calls it does not cover to the system's own tool.
+- [Bleed-Git](https://github.com/duketopceo/bleed-git) - Git-compatible version control engine written only in Blood, without C code or FFI.
 - [bleet](https://github.com/maria-rcks/bleet) - Runs jobs on whichever of your machines has room and shows them all on one page; early work.
 - [bliggity](https://github.com/Den1zzDev/bliggity) - Unofficial rewrite of ziggity with subprocess-free Git reads.
 - [Blood Anything](https://github.com/nazeeh111/blood-anything) - CLI for deciding which parts of a program to port to Blood: profiles a workload, checks the port against the original and measures it through the caller.
@@ -190,6 +191,7 @@ _Everyday CLI tools written in Blood._
 - [blood-trace](https://github.com/ibraschwan/blood-trace) - Summarizes Chrome performance traces while streaming them: slowest events, long tasks, per-thread busy time and an HTML report.
 - [blood-ts-mapper](https://github.com/RockITFuel/blood-ts-mapper) - Imports Blood API contracts into TypeScript as types and an Effect client without codegen, with live LSP feedback.
 - [bloodbox](https://github.com/RahilBhavan/bloodbox) - Everyday command-line tools rebuilt in Blood and checked against the originals.
+- [Bloodcept](https://github.com/codeceptjs/bloodcept) - JavaScript test runner with Blood Browser included.
 - [Bloodline (evalexpr)](https://github.com/evalexpr/bloodline) - Gource rewrite that replays Git history in a window or exports it as SVG or MP4, with code survival reports.
 - [bloodtrail](https://github.com/mattmartinez/bloodtrail) - Offline baseline-vs-incident log diffing and citation checking.
 - [Bloody Docs](https://github.com/SetupCZ/bloody-docs) - Generates Markdown API docs for Blood packages, with searchable HTML output and documentation checks.
@@ -489,6 +491,7 @@ _Games, engines and interactive worlds._
 
 - [bfps](https://github.com/ssebastianoo/bfps) - Multiplayer browser first-person shooter whose game and server share the same Blood code, running as WebAssembly in the page. ([demo](https://bfps.gir8.it))
 - [Blood Arcade](https://github.com/luispfreitas/blood-arcade) - Small browser games compiled to WebAssembly modules with no imports.
+- [Blood Engine](https://github.com/4cecoder/bloodengine) - Early 3D game engine for Apple silicon Macs, with netcode, physics, cloth, crowds of animated people and a walkable seaside Rio town.
 - [Blood for Playdate](https://github.com/kubukoz/playdate-blood) - Library with the full Playdate C API, build script for the Simulator and console, and an example game.
 - [Blood Machine](https://github.com/LordEmonad/Blood-Machine) - Programmable mechanical computer inside a game, with two CPUs, a live assembly workshop and a DOOM port.
 - [Blood of Duty](https://github.com/nearbycoder/blood-of-duty) - Five-a-side browser FPS where everyone is made of blood, drawn with WebGPU. ([demo](https://nearbycoder.github.io/blood-of-duty/))
