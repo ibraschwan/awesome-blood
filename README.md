@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 430 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 431 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -588,6 +588,7 @@ _Numerics, data analysis, bioinformatics and machine learning._
 - [blood-touchstone](https://github.com/ibraschwan/blood-touchstone) - Batch analysis of Touchstone .sNp files for RF and antenna work: resonance, bandwidth below a threshold and VSWR, as CSV or JSON.
 - [bloodsheds](https://github.com/raythurman2386/bloodsheds) - Port of pysheds for raster hydrology with a CLI and WebAssembly build.
 - [gyrase](https://github.com/zaydiscold/gyrase) - Searches, aligns, translates and cleans DNA and protein files on Mac and Linux.
+- [Hematite](https://github.com/desboisGIT/hematite) - NumPy-style f32 and f64 arrays with views, broadcasting, statistics, linear algebra and matrix products. ([demo](https://desboisgit.github.io/hematite/))
 - [hnsw (superintelligenceco)](https://github.com/superintelligenceco/hnsw) - SIMD-accelerated HNSW approximate nearest neighbor vector index.
 - [kicad-blood](https://github.com/nyaaarc/kicad-blood) - Pre-alpha clean-room KiCad rewrite with a headless CLI, DRC/ERC, fabrication exports and an MCP server.
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Minimal, dependency-free GPT training and inference.

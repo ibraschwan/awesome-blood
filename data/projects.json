@@ -2716,5 +2716,12 @@
   "cat": "web",
   "demo": "https://hummusonrails.github.io/first-blood/",
   "desc": "Compares Arbitrum Fast Feed with standard RPC on Arbitrum Sepolia, matching one Solidity event on both feeds with the same Blood WebAssembly module."
+ },
+ {
+  "name": "Hematite",
+  "url": "https://github.com/desboisGIT/hematite",
+  "cat": "science",
+  "demo": "https://desboisgit.github.io/hematite/",
+  "desc": "NumPy-style f32 and f64 arrays with views, broadcasting, statistics, linear algebra and matrix products."
  }
 ]
