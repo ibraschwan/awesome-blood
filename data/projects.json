@@ -604,6 +604,13 @@
   "desc": "Directory of Blood packages, each installed and type-checked."
  },
  {
+  "name": "bloodbank.sh",
+  "url": "https://github.com/wes/bloodbank",
+  "cat": "directories",
+  "desc": "Package index that crawls public package.blood manifests on GitHub and shows capability badges, generated API docs and ecosystem stats. Written in Blood.",
+  "demo": "https://bloodbank.sh"
+ },
+ {
   "name": "bernel",
   "url": "https://github.com/maria-rcks/bernel",
   "cat": "systems",
