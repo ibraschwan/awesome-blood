@@ -229,6 +229,12 @@
   "desc": "Write iOS and Android apps in Blood that render real native views through React Native's Fabric, run with Expo."
  },
  {
+  "name": "blood-mssql",
+  "url": "https://github.com/culpritsql/blood-mssql",
+  "cat": "databases",
+  "desc": "SQL Server driver with streaming queries, transactions and bulk copy over TDS 8.0."
+ },
+ {
   "name": "BloodQL",
   "url": "https://github.com/UrosNikolic/bloodql",
   "cat": "databases",
