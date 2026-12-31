@@ -229,12 +229,6 @@
   "desc": "Write iOS and Android apps in Blood that render real native views through React Native's Fabric, run with Expo."
  },
  {
-  "name": "blood-mssql",
-  "url": "https://github.com/culpritsql/blood-mssql",
-  "cat": "databases",
-  "desc": "SQL Server driver with streaming queries, transactions and bulk copy over TDS 8.0."
- },
- {
   "name": "BloodQL",
   "url": "https://github.com/UrosNikolic/bloodql",
   "cat": "databases",
@@ -2677,7 +2671,7 @@
   "url": "https://github.com/caionunespn/rubro",
   "cat": "mobile",
   "demo": "https://rubro-ui.pages.dev",
-  "desc": "UI components for iOS and Android apps made with Blood Native, copied into your app by a command so that you can edit them."
+  "desc": "UI components for Blood Native (iOS and Android) and blood-web, copied into your app by a command so that you can edit them."
  },
  {
   "name": "bleedability",
@@ -2722,5 +2716,36 @@
   "cat": "web",
   "demo": "https://hummusonrails.github.io/first-blood/",
   "desc": "Compares Arbitrum Fast Feed with standard RPC on Arbitrum Sepolia, matching one Solidity event on both feeds with the same Blood WebAssembly module."
+ },
+ {
+  "name": "Blood Engine",
+  "url": "https://github.com/4cecoder/bloodengine",
+  "cat": "games",
+  "desc": "Early 3D game engine for Apple silicon Macs, with netcode, physics, cloth, crowds of animated people and a walkable seaside Rio town."
+ },
+ {
+  "name": "Bloodcept",
+  "url": "https://github.com/codeceptjs/bloodcept",
+  "cat": "devtools",
+  "desc": "JavaScript test runner with Blood Browser included."
+ },
+ {
+  "name": "Bleed-Git",
+  "url": "https://github.com/duketopceo/bleed-git",
+  "cat": "devtools",
+  "desc": "Git-compatible version control engine written only in Blood, without C code or FFI."
+ },
+ {
+  "name": "Hematite",
+  "url": "https://github.com/desboisGIT/hematite",
+  "cat": "science",
+  "demo": "https://desboisgit.github.io/hematite/",
+  "desc": "NumPy-style f32 and f64 arrays with views, broadcasting, statistics, linear algebra and matrix products."
+ },
+ {
+  "name": "blood-mssql",
+  "url": "https://github.com/culpritsql/blood-mssql",
+  "cat": "databases",
+  "desc": "SQL Server driver with streaming queries, transactions and bulk copy over TDS 8.0."
  }
 ]
