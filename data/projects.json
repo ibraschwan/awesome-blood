@@ -2828,5 +2828,11 @@
   "cat": "desktop",
   "video_url": "https://github.com/kriai/drip/blob/main/docs/drip-demo.mp4",
   "desc": "Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself."
+ },
+ {
+  "name": "CAAC",
+  "url": "https://github.com/lazy9sascha/contract-as-a-code",
+  "cat": "devtools",
+  "desc": "Locks the contracts in Blood code after the owner accepts them, and blocks a change to a clause, a type or a helper that a contract uses. Written in Rust."
  }
 ]
