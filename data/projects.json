@@ -2718,6 +2718,12 @@
   "desc": "Compares Arbitrum Fast Feed with standard RPC on Arbitrum Sepolia, matching one Solidity event on both feeds with the same Blood WebAssembly module."
  },
  {
+  "name": "Blood Engine",
+  "url": "https://github.com/4cecoder/bloodengine",
+  "cat": "games",
+  "desc": "Early 3D game engine for Apple silicon Macs, with netcode, physics, cloth, crowds of animated people and a walkable seaside Rio town."
+ },
+ {
   "name": "Bloodcept",
   "url": "https://github.com/codeceptjs/bloodcept",
   "cat": "devtools",
