@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 447 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 448 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -294,6 +294,7 @@ _Terminal UI libraries, terminal emulators and terminal apps._
 - [bloodshot (evalexpr)](https://github.com/evalexpr/bloodshot) - Records terminal sessions from VHS .tape files.
 - [bsh](https://github.com/maria-rcks/bsh) - Shell that aims to run bash scripts with the same output and exit codes as bash.
 - [btmux](https://github.com/7331/btmux) - tmux 3.5a-compatible terminal multiplexer for running and driving background programs from agents.
+- [Plasma for Docker](https://github.com/omnilertlab/plasma) - Native terminal dashboard for Docker, Podman, Colima and OrbStack: live RAM/disk per container, one-click reclaim with exact preview, built-in MCP. 0.91 MB binary. ([demo](https://omnilertlab.github.io/plasma/))
 - [Term1zz](https://github.com/Den1zzDev/Term1zz) - Terminal environment manager and dotfile orchestrator for Linux and macOS, built with the batatui terminal UI library.
 
 <div align="right"><a href="#contents">back to contents ↑</a></div>
