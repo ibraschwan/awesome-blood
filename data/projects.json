@@ -2571,6 +2571,12 @@
   "desc": "Generates Blood bindings from a C header, and checks hand-written ones against it."
  },
  {
+  "name": "BloodSugar",
+  "url": "https://github.com/z99wE/BloodSugar",
+  "cat": "build",
+  "desc": "Release tooling: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers."
+ },
+ {
   "name": "vein.code",
   "url": "https://github.com/californiaAlmonds/vein-code",
   "cat": "editors",
