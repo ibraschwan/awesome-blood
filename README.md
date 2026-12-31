@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 430 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 431 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -147,6 +147,7 @@ _Package managers, Nix, Bazel, installers, CI helpers and release tooling._
 - [blood-update](https://github.com/msalexms/blood-update) - Update checking against GitHub releases: builds the API address, parses the JSON, compares versions and picks the installer.
 - [blood.nix](https://github.com/sakompella/blood.nix) - Nix packaging for Blood and buildBloodPackage for Blood projects.
 - [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration and CI release validation.
+- [BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers.
 - [BloodyRelease](https://github.com/six-tech/BloodyRelease) - Publishes Blood packages from CI using a Release PR, ported from release-plz. ([demo](https://six-tech.github.io/BloodyRelease/))
 - [bpip](https://github.com/tryalan-ai/bpip) - Drop-in pip implementation shipped as a native binary.
 - [Gush](https://github.com/Grandbusta/gush) - Drop-in npm replacement that installs packages from a shared store and writes the same package-lock.json.
