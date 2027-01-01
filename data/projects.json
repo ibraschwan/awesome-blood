@@ -2922,5 +2922,11 @@
   "url": "https://github.com/useCallback/heme",
   "cat": "science",
   "desc": "Machine learning library: tensors and autograd, LLM training and LoRA, CPU inference with an OpenAI-compatible server, safetensors, GGUF, ONNX, tokenizers and DataFrames."
+ },
+ {
+  "name": "elk-blood",
+  "url": "https://github.com/jpmanson/elk-blood",
+  "cat": "graphics",
+  "desc": "Port of the Eclipse Layout Kernel (ELK) for automatic graph layout: layered, tree, radial, force and other algorithms, with the same JSON format as elkjs."
  }
 ]

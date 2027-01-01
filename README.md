@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 461 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 462 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -493,6 +493,7 @@ _GPU APIs, renderers, path tracers and visualization._
 - [BTaffy](https://github.com/six-tech/BTaffy) - Port of the Taffy CSS layout engine covering Flexbox, Grid, Block and Float. ([demo](https://six-tech.github.io/BTaffy/))
 - [Clot](https://github.com/TeodorVecerdi/claude-clot-engine) - Small 3D engine and scene editor with physics and scripting that runs in the browser as WebAssembly without a GPU. ([demo](https://vecerdi.ai/claude-clot-engine/dist/))
 - [dapple](https://github.com/wlkr-si/dapple) - CPU ray tracer with caustics, physics and sound, with a WebAssembly build and MCP support. ([demo](https://dapple.wlkr.si))
+- [elk-blood](https://github.com/jpmanson/elk-blood) - Port of the Eclipse Layout Kernel (ELK) for automatic graph layout: layered, tree, radial, force and other algorithms, with the same JSON format as elkjs.
 - [Eyedrops](https://github.com/akontadakis/eyedrops) - Claude Code skill with 27 looks for films made in Anomaly's Bloodshot film studio, such as soft shadows, night fog, water and squash and stretch, written in Blood. ([video](https://github.com/akontadakis/eyedrops/raw/main/docs/media/demo.gif))
 - [hemocharts](https://github.com/fcaravaca/hemocharts) - Data visualization library with a zero-dependency core and SVG and WebAssembly canvas renderers; an experiment. ([demo](https://fcaravaca.github.io/hemocharts/))
 - [hemoglyph](https://github.com/Abaans/hemoglyph) - Icon maker for macOS and the command line that draws matching, animated icons from short text recipes and exports SVG, PNG and Lottie, with an MCP server. ([demo](https://hemoglyph.abaans.dev/))
