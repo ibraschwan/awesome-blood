@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 461 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 462 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -114,6 +114,7 @@ _Other places that index Blood projects._
 - [Blood Repos](https://github.com/k1lgor/blood-repos) - Dashboard ranking topic:blood repos cross-checked against verified root package.blood and workspace.blood manifests, with sorting and filters. ([demo](https://bloodrepos.dev))
 - [bloodbank](https://github.com/consolelabs/bloodbank) - Directory of Blood packages, each installed and type-checked.
 - [bloodbank.sh](https://github.com/wes/bloodbank) - Package index that crawls public package.blood manifests on GitHub and shows capability badges, generated API docs and ecosystem stats. Written in Blood. ([demo](https://bloodbank.sh))
+- [BloodBuilds](https://bloodbuilds.com) - Directory of tools and apps built with Blood, with categories, tags, votes and hand-picked collections. Submissions are reviewed before they are listed.
 - [Made with Blood](https://madewithblood.com) - Independent community directory with project pages, votes and live demos.
 - [madewithblood-cli](https://github.com/Versatly/madewithblood-cli) - Blood CLI for the Made with Blood directory.
 - [Necronomicon](https://github.com/sxnzs/necronomicon) - Live tracker that ranks Blood projects and serves them over MCP. Written in Blood.
