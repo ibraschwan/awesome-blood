@@ -2880,5 +2880,12 @@
   "url": "https://github.com/nshkrdotcom/vasweft",
   "cat": "networking",
   "desc": "Experimental native Blood building blocks for distributed runtimes, with bounded framing, Erlang distribution interoperability, and simulated networking tests."
+ },
+ {
+  "name": "Eyedrops",
+  "url": "https://github.com/akontadakis/eyedrops",
+  "cat": "graphics",
+  "video_url": "https://github.com/akontadakis/eyedrops/raw/main/docs/media/demo.gif",
+  "desc": "Claude Code skill with 27 looks for films made in Anomaly's Bloodshot film studio, such as soft shadows, night fog, water and squash and stretch, written in Blood."
  }
 ]
