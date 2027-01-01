@@ -2527,11 +2527,11 @@
   "demo": "https://runut.satyakwok.dev"
  },
  {
-  "name": "Traylit",
-  "url": "https://github.com/PranshuBasak/Traylit",
+  "name": "BloodTray",
+  "url": "https://github.com/PranshuBasak/BloodTray",
   "cat": "desktop",
-  "demo": "https://traylit.pranshubasak.site",
-  "desc": "Windows tray app with sixty small tools for images, video, audio, text and files, rewritten from QUANT."
+  "demo": "https://bloodtray.pranshubasak.site",
+  "desc": "Windows tray app with 103 small tools for images, video, audio, text, the screen and the phone, rewritten from QUANT."
  },
  {
   "name": "kardio",
@@ -2750,9 +2750,10 @@
  },
  {
   "name": "pib",
-  "url": "https://github.com/Gyblos/pib",
+  "url": "https://github.com/gilbertsahumada/pib",
   "cat": "agents",
-  "desc": "Terminal coding agent, rewritten from Pi in Blood, that starts and follows many agents at once, with plugins, spending limits and 40 model providers."
+  "desc": "Terminal coding agent, rewritten from Pi in Blood, that starts and follows many agents at once, with plugins, spending limits and 40 model providers.",
+  "video_url": "https://x.com/gilbertsahumada/status/2138644595701596602"
  },
  {
   "name": "bloopsub",
@@ -2828,6 +2829,64 @@
   "cat": "desktop",
   "video_url": "https://github.com/kriai/drip/blob/main/docs/drip-demo.mp4",
   "desc": "Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself."
+ },
+ {
+  "name": "CAAC",
+  "url": "https://github.com/lazy9sascha/contract-as-a-code",
+  "cat": "devtools",
+  "desc": "Locks the contracts in Blood code after the owner accepts them, and blocks a change to a clause, a type or a helper that a contract uses. Written in Rust."
+ },
+ {
+  "name": "Bloodstat",
+  "url": "https://github.com/ogentoai/bloodstat",
+  "cat": "web",
+  "desc": "Product analytics server for PostHog's own SDKs, with funnels, session replays, feature flags, surveys and error tracking."
+ },
+ {
+  "name": "Blood SEO",
+  "url": "https://github.com/ogentoai/bloodseo",
+  "cat": "web",
+  "desc": "OpenSEO rebuilt: keyword research, rank tracking, backlinks, site audits and AI visibility, in the browser and over MCP, with data from the paid treg.to API."
+ },
+ {
+  "name": "bloodbank.sh",
+  "url": "https://github.com/wes/bloodbank",
+  "cat": "directories",
+  "desc": "Package index that crawls public package.blood manifests on GitHub and shows capability badges, generated API docs and ecosystem stats. Written in Blood.",
+  "demo": "https://bloodbank.sh"
+ },
+ {
+  "name": "Plasma for Docker",
+  "url": "https://github.com/omnilertlab/plasma",
+  "cat": "terminal",
+  "desc": "Terminal dashboard for Docker, Podman, Colima and OrbStack with live memory and disk use per container, space reclaim with a preview and an MCP server.",
+  "demo": "https://omnilertlab.github.io/plasma/"
+ },
+ {
+  "name": "SerumUI",
+  "url": "https://github.com/rishabhx29/serumui",
+  "cat": "desktop",
+  "desc": "Copy-paste UI component library for Blood with 151 components on pkg/ui and ui.kit, six palettes and an interactive web showcase."
+ },
+ {
+  "name": "simpulse",
+  "url": "https://github.com/gernot-ohner/simpulse",
+  "cat": "science",
+  "demo": "https://simpulse.ohner.dev",
+  "desc": "Discrete-event simulation library with the resource types, events and interrupts of SimPy, plus random-number streams, replications and confidence intervals."
+ },
+ {
+  "name": "Vasweft",
+  "url": "https://github.com/nshkrdotcom/vasweft",
+  "cat": "networking",
+  "desc": "Experimental native Blood building blocks for distributed runtimes, with bounded framing, Erlang distribution interoperability, and simulated networking tests."
+ },
+ {
+  "name": "Eyedrops",
+  "url": "https://github.com/akontadakis/eyedrops",
+  "cat": "graphics",
+  "video_url": "https://github.com/akontadakis/eyedrops/raw/main/docs/media/demo.gif",
+  "desc": "Claude Code skill with 27 looks for films made in Anomaly's Bloodshot film studio, such as soft shadows, night fog, water and squash and stretch, written in Blood."
  },
  {
   "name": "BloodyMary",
