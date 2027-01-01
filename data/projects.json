@@ -2893,8 +2893,8 @@
   "url": "https://github.com/seed-blocks/BloodyMary",
   "cat": "media",
   "demo": "https://bloodymary.dev",
-  "video_url": "https://youtu.be/z5wDw3ciYVc",
-  "desc": "Animation engine for AI agents that turns a JSON scene with characters, type and sound into a video and reports faults in the movement. Pre-release, for Macs with Apple silicon."
+  "video_url": "https://youtu.be/ocsyPU0R8Ck",
+  "desc": "Character animation and rigging engine for AI agents that turns a JSON scene into a video and reports faults in the movement. Pre-release, for macOS on Apple silicon, Windows and Linux."
  },
  {
   "name": "hemoglyph",
