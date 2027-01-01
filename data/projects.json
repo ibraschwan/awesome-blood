@@ -2895,5 +2895,32 @@
   "demo": "https://bloodymary.dev",
   "video_url": "https://youtu.be/z5wDw3ciYVc",
   "desc": "Animation engine for AI agents that turns a JSON scene with characters, type and sound into a video and reports faults in the movement. Pre-release, for Macs with Apple silicon."
+ },
+ {
+  "name": "hemoglyph",
+  "url": "https://github.com/Abaans/hemoglyph",
+  "cat": "graphics",
+  "demo": "https://hemoglyph.abaans.dev/",
+  "desc": "Icon maker for macOS and the command line that draws matching, animated icons from short text recipes and exports SVG, PNG and Lottie, with an MCP server."
+ },
+ {
+  "name": "liquid-blood",
+  "url": "https://github.com/Abaans/liquid-blood",
+  "cat": "graphics",
+  "demo": "https://liquidblood.abaans.dev/",
+  "desc": "Liquid glass renderer for macOS and Linux that bends and lights what is behind a shape, with a command line tool and an MCP server."
+ },
+ {
+  "name": "Silt",
+  "url": "https://github.com/ConnMaz/blood-vst3",
+  "cat": "media",
+  "demo": "https://connmaz.github.io/blood-vst3/",
+  "desc": "Saturation effect whose Blood code runs both as a Windows VST3 plugin and as a WebAssembly demo in the browser, with a check against the native output."
+ },
+ {
+  "name": "Heme",
+  "url": "https://github.com/useCallback/heme",
+  "cat": "science",
+  "desc": "Machine learning library: tensors and autograd, LLM training and LoRA, CPU inference with an OpenAI-compatible server, safetensors, GGUF, ONNX, tokenizers and DataFrames."
  }
 ]

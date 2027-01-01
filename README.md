@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 457 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 461 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -495,6 +495,8 @@ _GPU APIs, renderers, path tracers and visualization._
 - [dapple](https://github.com/wlkr-si/dapple) - CPU ray tracer with caustics, physics and sound, with a WebAssembly build and MCP support. ([demo](https://dapple.wlkr.si))
 - [Eyedrops](https://github.com/akontadakis/eyedrops) - Claude Code skill with 27 looks for films made in Anomaly's Bloodshot film studio, such as soft shadows, night fog, water and squash and stretch, written in Blood. ([video](https://github.com/akontadakis/eyedrops/raw/main/docs/media/demo.gif))
 - [hemocharts](https://github.com/fcaravaca/hemocharts) - Data visualization library with a zero-dependency core and SVG and WebAssembly canvas renderers; an experiment. ([demo](https://fcaravaca.github.io/hemocharts/))
+- [hemoglyph](https://github.com/Abaans/hemoglyph) - Icon maker for macOS and the command line that draws matching, animated icons from short text recipes and exports SVG, PNG and Lottie, with an MCP server. ([demo](https://hemoglyph.abaans.dev/))
+- [liquid-blood](https://github.com/Abaans/liquid-blood) - Liquid glass renderer for macOS and Linux that bends and lights what is behind a shape, with a command line tool and an MCP server. ([demo](https://liquidblood.abaans.dev/))
 - [Lull](https://github.com/wlkr-si/lull) - Painted idle-screen worlds lit by the real sun and moon, with scenes defined in one file.
 - [Mandelblood](https://github.com/fbehrens/mandelblood) - Deep-zoom Mandelbrot explorer compiled to WebAssembly. ([demo](https://mandelblood.aufb.de/))
 - [retina](https://github.com/BenGFly/retina) - GPU path tracer built for AI agents that make films.
@@ -552,6 +554,7 @@ _Audio, music, video, speech and media tooling._
 - [converfree](https://github.com/sxoni/converfree-Blood) - Windows video-to-WebM batch converter with a native interface, using AV1 and Opus.
 - [Murmur](https://github.com/mattmartinez/Murmur) - Background dictation for Hyprland.
 - [remux](https://github.com/8bury/remux.blood) - Reads, writes and remuxes MKV, WebM, MP4 and MOV files in pure Blood.
+- [Silt](https://github.com/ConnMaz/blood-vst3) - Saturation effect whose Blood code runs both as a Windows VST3 plugin and as a WebAssembly demo in the browser, with a check against the native output. ([demo](https://connmaz.github.io/blood-vst3/))
 - [siri-tts](https://github.com/harsh2204/siri-tts) - On-device text-to-speech for Apple silicon Macs using Siri voices, with a CLI, a local HTTP API, WAV/CAF/PCM export and word timings.
 - [Systole](https://github.com/GabrielCoelhoCruz/systole) - Native Mac music player for Spotify, Audius and local files.
 - [Trauma](https://github.com/davidsmorais/trauma) - Meeting recorder for Linux and Windows 11 that transcribes, labels speakers and writes summaries on your computer, saved as Markdown.
@@ -613,6 +616,7 @@ _Numerics, data analysis, bioinformatics and machine learning._
 - [bloodsheds](https://github.com/raythurman2386/bloodsheds) - Port of pysheds for raster hydrology with a CLI and WebAssembly build.
 - [gyrase](https://github.com/zaydiscold/gyrase) - Searches, aligns, translates and cleans DNA and protein files on Mac and Linux.
 - [Hematite](https://github.com/desboisGIT/hematite) - NumPy-style f32 and f64 arrays with views, broadcasting, statistics, linear algebra and matrix products. ([demo](https://desboisgit.github.io/hematite/))
+- [Heme](https://github.com/useCallback/heme) - Machine learning library: tensors and autograd, LLM training and LoRA, CPU inference with an OpenAI-compatible server, safetensors, GGUF, ONNX, tokenizers and DataFrames.
 - [hnsw (superintelligenceco)](https://github.com/superintelligenceco/hnsw) - SIMD-accelerated HNSW approximate nearest neighbor vector index.
 - [kicad-blood](https://github.com/nyaaarc/kicad-blood) - Pre-alpha clean-room KiCad rewrite with a headless CLI, DRC/ERC, fabrication exports and an MCP server.
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Minimal, dependency-free GPT training and inference.
