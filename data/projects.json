@@ -2828,5 +2828,11 @@
   "cat": "desktop",
   "video_url": "https://github.com/kriai/drip/blob/main/docs/drip-demo.mp4",
   "desc": "Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself."
+ },
+ {
+  "name": "blood-proof",
+  "url": "https://github.com/duketopceo/blood-proof",
+  "cat": "security",
+  "desc": "Standalone Lean check of one isolated Blood-emitted Apple Silicon routine, with counterexample tests and stated limits."
  }
 ]

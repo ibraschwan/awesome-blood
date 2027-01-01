@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 447 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 448 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -619,6 +619,7 @@ _Security tooling, scanners and formal verification. Blood's own crypto and TLS 
 - [blood-credentials](https://github.com/msalexms/blood-credentials) - Saves, reads and deletes secrets in the Windows Credential Manager and the Linux Secret Service over D-Bus.
 - [blood-oauth](https://github.com/ericfode/blood-oauth) - OAuth 2.1 authorization server with Model Context Protocol sign-in rules.
 - [blood-passkey](https://github.com/ericfode/blood-passkey) - Passkey (WebAuthn) sign-in.
+- [blood-proof](https://github.com/duketopceo/blood-proof) - Standalone Lean check of one isolated Blood-emitted Apple Silicon routine, with counterexample tests and stated limits.
 - [BloodChef](https://github.com/slfg/bloodChef) - Single-binary CyberChef-style CLI for encoding, hashing, regex and forensics pipelines.
 - [BloodLog](https://github.com/0xkernveil/BloodLog) - Local streaming log analysis engine with VRL remapping, Sigma detection, temporal correlation and process trees.
 - [BloodTriage](https://github.com/0xkernveil/BloodTriage) - Preflight security scanner for AI model packages and release binaries from Hugging Face, Ollama and local files.
