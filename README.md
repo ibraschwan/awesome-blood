@@ -550,7 +550,7 @@ _Audio, music, video, speech and media tooling._
 - [Bloodcast](https://github.com/alexeira/bloodcast) - Early alpha native macOS screen recorder that automatically zooms to follow your pointer.
 - [Bloodshot (DaniGarridoNunez)](https://github.com/DaniGarridoNunez/bloodshot) - Native Mac screen recorder and editor with automatic zooms, camera overlay, captions and an MCP server.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Videos from code: SVG, captions, footage, sound, shaders and 3D. A rewrite of fframes.
-- [BloodyMary](https://github.com/seed-blocks/BloodyMary) - Animation engine for AI agents that turns a JSON scene with characters, type and sound into a video and reports faults in the movement. Pre-release, for Macs with Apple silicon. ([demo](https://bloodymary.dev), [video](https://youtu.be/z5wDw3ciYVc))
+- [BloodyMary](https://github.com/seed-blocks/BloodyMary) - Character animation and rigging engine for AI agents that turns a JSON scene into a video and reports faults in the movement. Pre-release, for macOS on Apple silicon, Windows and Linux. ([demo](https://bloodymary.dev), [video](https://youtu.be/ocsyPU0R8Ck))
 - [converfree](https://github.com/sxoni/converfree-Blood) - Windows video-to-WebM batch converter with a native interface, using AV1 and Opus.
 - [Murmur](https://github.com/mattmartinez/Murmur) - Background dictation for Hyprland.
 - [remux](https://github.com/8bury/remux.blood) - Reads, writes and remuxes MKV, WebM, MP4 and MOV files in pure Blood.
