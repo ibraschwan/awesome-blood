@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 448 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 454 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -113,6 +113,7 @@ _Other places that index Blood projects._
 - [Awesome Blood Verified](https://github.com/AkashPriyadarshii/awesome-blood) - Community list of Blood projects compile-tested in CI, with a compatibility matrix, badges and open JSON data. Not affiliated with Anomaly. ([demo](https://awesome-blood.pages.dev))
 - [Blood Repos](https://github.com/k1lgor/blood-repos) - Dashboard ranking topic:blood repos cross-checked against verified root package.blood and workspace.blood manifests, with sorting and filters. ([demo](https://bloodrepos.dev))
 - [bloodbank](https://github.com/consolelabs/bloodbank) - Directory of Blood packages, each installed and type-checked.
+- [bloodbank.sh](https://github.com/wes/bloodbank) - Package index that crawls public package.blood manifests on GitHub and shows capability badges, generated API docs and ecosystem stats. Written in Blood. ([demo](https://bloodbank.sh))
 - [Made with Blood](https://madewithblood.com) - Independent community directory with project pages, votes and live demos.
 - [madewithblood-cli](https://github.com/Versatly/madewithblood-cli) - Blood CLI for the Made with Blood directory.
 - [Necronomicon](https://github.com/sxnzs/necronomicon) - Live tracker that ranks Blood projects and serves them over MCP. Written in Blood.
@@ -202,6 +203,7 @@ _Everyday CLI tools written in Blood._
 - [bsed](https://github.com/FelineStateMachine/bsed) - Implementation of sed (public mirror).
 - [btree](https://github.com/ishaan-jindal/btree) - Rewrite of tree(1) in pure Blood.
 - [burl](https://github.com/maria-rcks/burl) - Early curl-compatible tool for everyday downloads that hands other requests to the original curl.
+- [CAAC](https://github.com/lazy9sascha/contract-as-a-code) - Locks the contracts in Blood code after the owner accepts them, and blocks a change to a clause, a type or a helper that a contract uses. Written in Rust.
 - [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI.
 - [clot (michidk)](https://github.com/michidk/clot) - Env variables, config files, validation rules and richer help for Blood's std.cli command lines.
 - [Compute](https://github.com/Noisemaker111/compute) - Runs builds, tests and GPU jobs locally or on trusted machines, streaming output and returning changed files; early release.
@@ -265,7 +267,7 @@ _Coding agents, MCP servers, model inference and tools built for AI agents._
 - [Oh My Blood](https://github.com/G-man3207/oh-my-blood) - Minimal terminal AI coding agent that works with Claude, ChatGPT and Grok.
 - [openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk) - Unofficial OpenRouter SDK covering chat, streaming, embeddings, images, audio, video, files, batches and account management.
 - [pearl](https://github.com/vasilvestre/pearl) - Runs Harbor and Terminal-Bench tasks with OpenCode, with live transcripts and sub-agent support.
-- [pib](https://github.com/Gyblos/pib) - Terminal coding agent, rewritten from Pi in Blood, that starts and follows many agents at once, with plugins, spending limits and 40 model providers.
+- [pib](https://github.com/gilbertsahumada/pib) - Terminal coding agent, rewritten from Pi in Blood, that starts and follows many agents at once, with plugins, spending limits and 40 model providers. ([video](https://x.com/gilbertsahumada/status/2138644595701596602))
 - [poppet-blood](https://github.com/poppet-bot/poppet-blood) - Minimal personal AI agent modeled on Poppet, with SQLite storage and OpenAI-compatible model access.
 - [RadSim Blood](https://github.com/MBemera/radsimblood) - Native terminal coding agent with persistent memory, rewritten from RadSim.
 - [Sanguine](https://github.com/slb350/sanguine) - Extensible terminal coding agent harness.
@@ -294,6 +296,7 @@ _Terminal UI libraries, terminal emulators and terminal apps._
 - [bloodshot (evalexpr)](https://github.com/evalexpr/bloodshot) - Records terminal sessions from VHS .tape files.
 - [bsh](https://github.com/maria-rcks/bsh) - Shell that aims to run bash scripts with the same output and exit codes as bash.
 - [btmux](https://github.com/7331/btmux) - tmux 3.5a-compatible terminal multiplexer for running and driving background programs from agents.
+- [Plasma for Docker](https://github.com/omnilertlab/plasma) - Terminal dashboard for Docker, Podman, Colima and OrbStack with live memory and disk use per container, space reclaim with a preview and an MCP server. ([demo](https://omnilertlab.github.io/plasma/))
 - [Term1zz](https://github.com/Den1zzDev/Term1zz) - Terminal environment manager and dotfile orchestrator for Linux and macOS, built with the batatui terminal UI library.
 
 <div align="right"><a href="#contents">back to contents ↑</a></div>
@@ -307,6 +310,7 @@ _Native desktop apps and GUI frameworks._
 - [Blood Writer](https://github.com/inertia026/blood-writer) - Small word processor for Windows shipped as a single file.
 - [BloodmarQ](https://github.com/SwonDev/BloodmarQ) - Native macOS bookmark manager with search by meaning on the Mac itself and MCP tools for agents. ([demo](https://swondev.github.io/BloodmarQ/))
 - [Bloodroot](https://github.com/Wibias/bloodroot) - Native Windows disk-space explorer with a live map, cleanup findings and read-only Git worktree review.
+- [BloodTray](https://github.com/PranshuBasak/BloodTray) - Windows tray app with 103 small tools for images, video, audio, text, the screen and the phone, rewritten from QUANT. ([demo](https://bloodtray.pranshubasak.site))
 - [bludcord](https://github.com/binoverfl0w/bludcord) - A Discord client written in Blood. ([demo](https://binoverfl0w.github.io/bludcord/))
 - [Calculator](https://github.com/pedrohvsouza/blood-calculator) - Rewrite of GNOME Calculator for Wayland without a toolkit, with basic, advanced, financial and programming modes.
 - [Claret](https://github.com/TylerJNewman/claret) - Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, with an AppKit layer in Objective-C.
@@ -324,9 +328,9 @@ _Native desktop apps and GUI frameworks._
 - [oxy](https://github.com/mysbryce/oxy) - Lightweight cross-platform desktop application framework.
 - [Pi Dashboard](https://github.com/raulperod/pi-dashboard) - Windows monitor for a Raspberry Pi 5 showing CPU, RAM, temperature and per-project usage, built in both Go and Blood.
 - [sbar-blood](https://github.com/starkwm/sbar-blood) - Experimental port of sbar, the macOS status bar.
+- [SerumUI](https://github.com/rishabhx29/serumui) - Copy-paste UI component library for Blood with 151 components on pkg/ui and ui.kit, six palettes and an interactive web showcase.
 - [splatter](https://github.com/ChiefAnthony/splatter) - App launcher for macOS.
 - [stags-blood](https://github.com/starkwm/stags-blood) - Experimental port of stags, a window tagging daemon for macOS.
-- [Traylit](https://github.com/PranshuBasak/Traylit) - Windows tray app with sixty small tools for images, video, audio, text and files, rewritten from QUANT. ([demo](https://traylit.pranshubasak.site))
 - [Vein (TryWorld2026)](https://github.com/TryWorld2026/vein) - Windows disk space visualizer and cleaner, a port of Leech with a Chinese and English interface.
 - [VeinExplorer](https://github.com/davidsmorais/vein) - Blood-themed file explorer for Windows and Linux with tabs, called Omavein on Linux.
 - [vena](https://github.com/odonckers/vena) - Rewrite of the Spaceman macOS tiling window manager.
@@ -358,12 +362,14 @@ _Web frameworks, servers, runtimes and browser apps._
 - [actions-view](https://github.com/abhishekpcnair/actions-view) - Shows in the browser which GitHub Actions jobs and steps would run for an event, and the reason for each one. ([demo](https://abhishekpcnair.github.io/actions-view/))
 - [Artery](https://github.com/DavideCarvalho/artery) - Batteries-included application framework with controllers, ORM, HTTP server, auth, sessions, caching, workflows and observability modules. ([demo](https://davidecarvalho.github.io/artery/))
 - [BLADE](https://github.com/ryuzcorp/blade) - Proof-of-concept Durable Objects runtime that runs JavaScript and TypeScript apps with KV, queues and cron.
+- [Blood SEO](https://github.com/ogentoai/bloodseo) - OpenSEO rebuilt: keyword research, rank tracking, backlinks, site audits and AI visibility, in the browser and over MCP, with data from the paid treg.to API.
 - [blood-datastar](https://github.com/logres-io/blood-datastar) - Experimental, unofficial Datastar server SDK that updates pages with HTML and signals over Blood's http package.
 - [blood-inertia](https://github.com/logres-io/blood-inertia) - Inertia adapter built on Blood's own http package (experimental, unofficial).
 - [blood-oath (baronunread)](https://github.com/baronunread/blood-oath) - Accounts and sign-in for Blood apps.
 - [blood-react-compiler](https://github.com/saadel/blood-react-compiler) - Auto-memoizing TSX/JSX React compiler, native and WebAssembly. ([demo](https://saadel.dev/brc/))
 - [blood-web](https://github.com/adonm/blood-web) - Modular web engine workspace covering HTML, CSS, layout, paint, JavaScript, storage and a headless browser in pure Blood.
 - [Bloodboard](https://github.com/dennist12/bloodboard) - Small kanban board with server-rendered HTML and SQLite.
+- [Bloodstat](https://github.com/ogentoai/bloodstat) - Product analytics server for PostHog's own SDKs, with funnels, session replays, feature flags, surveys and error tracking.
 - [BSignalR](https://github.com/six-tech/BSignalR) - Port of dXn.SignalR with the SignalR protocol, server, HTTP host, client and codegen. ([demo](https://six-tech.github.io/BSignalR/))
 - [compose-view](https://github.com/abhishekpcnair/compose-view) - Draws a docker-compose.yml as a wiring diagram in the browser and marks port clashes, missing names and exposed databases. ([demo](https://abhishekpcnair.github.io/compose-view/))
 - [dreyri](https://github.com/aoprisan/dreyri) - Experimental server-run live web apps for Blood, written in the style of Elm.
