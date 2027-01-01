@@ -2922,5 +2922,11 @@
   "url": "https://github.com/useCallback/heme",
   "cat": "science",
   "desc": "Machine learning library: tensors and autograd, LLM training and LoRA, CPU inference with an OpenAI-compatible server, safetensors, GGUF, ONNX, tokenizers and DataFrames."
+ },
+ {
+  "name": "Cadaver",
+  "url": "https://github.com/Archee-Studio/cadaver",
+  "cat": "devtools",
+  "desc": "The headless CAD CLI for agents. Reads, edits, converts and renders DWG and DXF."
  }
 ]
