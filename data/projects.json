@@ -2750,9 +2750,10 @@
  },
  {
   "name": "pib",
-  "url": "https://github.com/Gyblos/pib",
+  "url": "https://github.com/gilbertsahumada/pib",
   "cat": "agents",
-  "desc": "Terminal coding agent, rewritten from Pi in Blood, that starts and follows many agents at once, with plugins, spending limits and 40 model providers."
+  "desc": "Terminal coding agent, rewritten from Pi in Blood, that starts and follows many agents at once, with plugins, spending limits and 40 model providers.",
+  "video_url": "https://x.com/gilbertsahumada/status/2138644595701596602"
  },
  {
   "name": "bloopsub",
@@ -2832,7 +2833,7 @@
  {
   "name": "CAAC",
   "url": "https://github.com/lazy9sascha/contract-as-a-code",
-  "cat": "agents",
+  "cat": "devtools",
   "desc": "Locks the contracts in Blood code after the owner accepts them, and blocks a change to a clause, a type or a helper that a contract uses. Written in Rust."
  }
 ]

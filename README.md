@@ -202,6 +202,7 @@ _Everyday CLI tools written in Blood._
 - [bsed](https://github.com/FelineStateMachine/bsed) - Implementation of sed (public mirror).
 - [btree](https://github.com/ishaan-jindal/btree) - Rewrite of tree(1) in pure Blood.
 - [burl](https://github.com/maria-rcks/burl) - Early curl-compatible tool for everyday downloads that hands other requests to the original curl.
+- [CAAC](https://github.com/lazy9sascha/contract-as-a-code) - Locks the contracts in Blood code after the owner accepts them, and blocks a change to a clause, a type or a helper that a contract uses. Written in Rust.
 - [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI.
 - [clot (michidk)](https://github.com/michidk/clot) - Env variables, config files, validation rules and richer help for Blood's std.cli command lines.
 - [Compute](https://github.com/Noisemaker111/compute) - Runs builds, tests and GPU jobs locally or on trusted machines, streaming output and returning changed files; early release.
@@ -253,7 +254,6 @@ _Coding agents, MCP servers, model inference and tools built for AI agents._
 - [bloodharness](https://github.com/Tanaboonnnnn/bloodharness) - Lightweight coding-agent harness written entirely in Blood.
 - [bpe](https://github.com/superintelligenceco/bpe) - Tiktoken-compatible byte-pair encoding tokenizer supporting cl100k_base, o200k_base and r50k_base.
 - [bring](https://github.com/Kevin-Mok/bring) - Tool that runs and coordinates multiple coding agents from one log with one keypress.
-- [CAAC](https://github.com/lazy9sascha/contract-as-a-code) - Locks the contracts in Blood code after the owner accepts them, and blocks a change to a clause, a type or a helper that a contract uses. Written in Rust.
 - [Cyclops](https://github.com/jimnguyendev/cyclops) - Headless browser for agents with its own HTML, CSS and DevTools protocol implementation and V8 for scripts; young. ([demo](https://jimnguyendev.github.io/cyclops/))
 - [dhampir](https://github.com/ArchDaemon87/dhampir) - Plain-English local AI model finder, installer and chat TUI for Omarchy.
 - [handoff](https://github.com/Mrgon134/handoff) - Local CLI that turns a Claude Code, Codex CLI or OpenCode session plus git state into a handoff brief for the next agent. ([video](https://x.com/MrGon134/status/2136342483097575866))
@@ -266,7 +266,7 @@ _Coding agents, MCP servers, model inference and tools built for AI agents._
 - [Oh My Blood](https://github.com/G-man3207/oh-my-blood) - Minimal terminal AI coding agent that works with Claude, ChatGPT and Grok.
 - [openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk) - Unofficial OpenRouter SDK covering chat, streaming, embeddings, images, audio, video, files, batches and account management.
 - [pearl](https://github.com/vasilvestre/pearl) - Runs Harbor and Terminal-Bench tasks with OpenCode, with live transcripts and sub-agent support.
-- [pib](https://github.com/Gyblos/pib) - Terminal coding agent, rewritten from Pi in Blood, that starts and follows many agents at once, with plugins, spending limits and 40 model providers.
+- [pib](https://github.com/gilbertsahumada/pib) - Terminal coding agent, rewritten from Pi in Blood, that starts and follows many agents at once, with plugins, spending limits and 40 model providers. ([video](https://x.com/gilbertsahumada/status/2138644595701596602))
 - [poppet-blood](https://github.com/poppet-bot/poppet-blood) - Minimal personal AI agent modeled on Poppet, with SQLite storage and OpenAI-compatible model access.
 - [RadSim Blood](https://github.com/MBemera/radsimblood) - Native terminal coding agent with persistent memory, rewritten from RadSim.
 - [Sanguine](https://github.com/slb350/sanguine) - Extensible terminal coding agent harness.
