@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 447 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 448 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -607,6 +607,7 @@ _Numerics, data analysis, bioinformatics and machine learning._
 - [hnsw (superintelligenceco)](https://github.com/superintelligenceco/hnsw) - SIMD-accelerated HNSW approximate nearest neighbor vector index.
 - [kicad-blood](https://github.com/nyaaarc/kicad-blood) - Pre-alpha clean-room KiCad rewrite with a headless CLI, DRC/ERC, fabrication exports and an MCP server.
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Minimal, dependency-free GPT training and inference.
+- [simpulse](https://github.com/gernot-ohner/simpulse) - Discrete-event simulation library with the resource types, events and interrupts of SimPy, plus random-number streams, replications and confidence intervals. ([demo](https://simpulse.ohner.dev))
 
 <div align="right"><a href="#contents">back to contents ↑</a></div>
 
