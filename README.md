@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 461 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 462 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -436,6 +436,7 @@ _Protocol implementations, API clients, bots and cloud SDKs._
 - [minip2p-blood](https://github.com/deepso7/minip2p-blood) - Experimental Linux bindings for minip2p, a small Rust libp2p implementation.
 - [mqtt](https://github.com/infinitytmbots/mqtt.blood) - MQTT 5.0 and 3.1.1 client over TCP, TLS and WebSocket; not for production yet. ([demo](https://mqtt.bloodpkgs.org/))
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Telegram Bot API library covering every method and type, with long polling, webhooks, file uploads and offline tests.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) - A nonblocking TCP event loop with per-connection deadlines and bounded parallel jobs.
 - [Vasweft](https://github.com/nshkrdotcom/vasweft) - Experimental native Blood building blocks for distributed runtimes, with bounded framing, Erlang distribution interoperability, and simulated networking tests.
 - [vitals](https://github.com/cabrinha/vitals) - OpenTelemetry traces, metrics and logs over OTLP/HTTP.
 
