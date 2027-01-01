@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 447 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 448 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -540,6 +540,7 @@ _Audio, music, video, speech and media tooling._
 - [Bloodcast](https://github.com/alexeira/bloodcast) - Early alpha native macOS screen recorder that automatically zooms to follow your pointer.
 - [Bloodshot (DaniGarridoNunez)](https://github.com/DaniGarridoNunez/bloodshot) - Native Mac screen recorder and editor with automatic zooms, camera overlay, captions and an MCP server.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Videos from code: SVG, captions, footage, sound, shaders and 3D. A rewrite of fframes.
+- [BloodyMary](https://github.com/seed-blocks/BloodyMary) - Animation engine for AI agents that turns a JSON scene with characters, type and sound into a video and reports faults in the movement. Pre-release, for Macs with Apple silicon. ([demo](https://bloodymary.dev), [video](https://youtu.be/z5wDw3ciYVc))
 - [converfree](https://github.com/sxoni/converfree-Blood) - Windows video-to-WebM batch converter with a native interface, using AV1 and Opus.
 - [Murmur](https://github.com/mattmartinez/Murmur) - Background dictation for Hyprland.
 - [remux](https://github.com/8bury/remux.blood) - Reads, writes and remuxes MKV, WebM, MP4 and MOV files in pure Blood.
