@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 461 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 462 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -458,6 +458,7 @@ _Parsers, encoders and validators for data and document formats._
 - [bson.blood](https://github.com/infinitytmbots/bson.blood) - MongoDB BSON and Extended JSON. ([demo](https://bson.bloodpkgs.org/))
 - [bsoup](https://github.com/dallas-ng/bsoup) - Beautiful Soup port that parses, searches, edits and prints broken HTML, plus RSS and Atom. ([demo](https://bsoup.dallasng.me/))
 - [capnp-blood](https://github.com/Hebilicious/capnp-blood) - Cap'n Proto wire format, framing and two-party RPC runtime in pure Blood.
+- [Coldblood](https://github.com/0motionguy/coldblood) - Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly. ([demo](https://coldblood.dev))
 - [jsonschema-blood](https://github.com/Hebilicious/jsonschema-blood) - JSON Schema Draft 2020-12 validator in pure Blood.
 - [netexpress](https://github.com/tedin7/netexpress) - Reads NeTEx public transport timetables and writes them as GTFS, as a library and command line.
 - [Quiver](https://github.com/anilozdev/quiver) - Apache Arrow and Parquet reading and writing, with nested columns, encodings, compression and predicate pruning.
