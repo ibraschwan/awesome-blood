@@ -2922,5 +2922,12 @@
   "url": "https://github.com/useCallback/heme",
   "cat": "science",
   "desc": "Machine learning library: tensors and autograd, LLM training and LoRA, CPU inference with an OpenAI-compatible server, safetensors, GGUF, ONNX, tokenizers and DataFrames."
+ },
+ {
+  "name": "croc-bleed",
+  "url": "https://github.com/LogicIncZo/croc-bleed",
+  "cat": "networking",
+  "demo": "https://send.cashlessconsumer.in",
+  "desc": "Clean-room Blood implementation of the croc v11.7.5 wire protocol for end-to-end encrypted file transfer, with relay, CLI and browser client; pre-alpha, crypto and TLS unaudited (MIT)."
  }
 ]
