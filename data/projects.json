@@ -2922,5 +2922,11 @@
   "url": "https://github.com/useCallback/heme",
   "cat": "science",
   "desc": "Machine learning library: tensors and autograd, LLM training and LoRA, CPU inference with an OpenAI-compatible server, safetensors, GGUF, ONNX, tokenizers and DataFrames."
+ },
+ {
+  "name": "superblood",
+  "url": "https://github.com/yanstd888/superblood",
+  "cat": "agents",
+  "desc": "Pre-alpha coding agent harness in Blood: quota-aware routing with 429 fallback, Telegram control, scope-locked tasks and secret redaction. Not yet safe for real keys."
  }
 ]
