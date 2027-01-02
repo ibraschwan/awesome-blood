@@ -2922,5 +2922,12 @@
   "url": "https://github.com/useCallback/heme",
   "cat": "science",
   "desc": "Machine learning library: tensors and autograd, LLM training and LoRA, CPU inference with an OpenAI-compatible server, safetensors, GGUF, ONNX, tokenizers and DataFrames."
+ },
+ {
+  "name": "Blood Transfusion",
+  "url": "https://github.com/monabji/blood-transfusion",
+  "cat": "agents",
+  "demo": "https://monabji.github.io/blood-transfusion/",
+  "desc": "Local HTTP proxy that trims redundant tool outputs from coding agent requests before they reach Anthropic, OpenAI, or Gemini APIs while preserving the prompt cache prefix."
  }
 ]
