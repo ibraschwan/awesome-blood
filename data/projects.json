@@ -260,10 +260,10 @@
   "desc": "Native code editor for Blood with autocompletion, inline errors and one-key check, test and run."
  },
  {
-  "name": "Blood Oath",
-  "url": "https://github.com/komplexkonjugat/blood-oath",
+  "name": "Bloath",
+  "url": "https://github.com/komplexkonjugat/bloath",
   "cat": "security",
-  "desc": "Proves requires/ensures contracts on Blood functions or returns a counterexample, with Lean 4 cross-checks."
+  "desc": "Formal contract and equivalence verifier for Blood with a 620-line pure-Blood proof kernel, machine-code validation, and Lean 4 soundness proofs."
  },
  {
   "name": "Undermind",
