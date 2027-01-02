@@ -263,6 +263,7 @@
   "name": "Bloath",
   "url": "https://github.com/komplexkonjugat/bloath",
   "cat": "security",
+  "demo": "https://www.bloath.dev/",
   "desc": "Formal contract and equivalence verifier for Blood with a 620-line pure-Blood proof kernel, machine-code validation, and Lean 4 soundness proofs."
  },
  {

@@ -628,7 +628,7 @@ _Numerics, data analysis, bioinformatics and machine learning._
 
 _Security tooling, scanners and formal verification. Blood's own crypto and TLS are unaudited._
 
-- [Blood Oath](https://github.com/komplexkonjugat/blood-oath) - Proves requires/ensures contracts on Blood functions or returns a counterexample, with Lean 4 cross-checks.
+- [Bloath](https://github.com/komplexkonjugat/bloath) - Formal contract and equivalence verifier for Blood with a 620-line pure-Blood proof kernel, machine-code validation, and Lean 4 soundness proofs. ([demo](https://www.bloath.dev/))
 - [Blood Scanner](https://github.com/hashgraph-online/blood-scanner) - Static security scanner and trust scoring for Blood projects, also available as a GitHub Action.
 - [blood-credentials](https://github.com/msalexms/blood-credentials) - Saves, reads and deletes secrets in the Windows Credential Manager and the Linux Secret Service over D-Bus.
 - [blood-oauth](https://github.com/ericfode/blood-oauth) - OAuth 2.1 authorization server with Model Context Protocol sign-in rules.
