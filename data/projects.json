@@ -2918,6 +2918,14 @@
   "desc": "Saturation effect whose Blood code runs both as a Windows VST3 plugin and as a WebAssembly demo in the browser, with a check against the native output."
  },
  {
+  "name": "Rushes",
+  "url": "https://github.com/ansh2822/rushes",
+  "cat": "media",
+  "demo": "https://ansh2822.github.io/rushes/",
+  "video_url": "https://x.com/akanshu028/status/2139289494058840308",
+  "desc": "Shows what a coding agent changes in your videos, pictures and films made in code while it works, circles the changes and keeps every version, for Macs with Apple silicon."
+ },
+ {
   "name": "Heme",
   "url": "https://github.com/useCallback/heme",
   "cat": "science",
