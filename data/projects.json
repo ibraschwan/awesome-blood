@@ -2922,5 +2922,11 @@
   "url": "https://github.com/useCallback/heme",
   "cat": "science",
   "desc": "Machine learning library: tensors and autograd, LLM training and LoRA, CPU inference with an OpenAI-compatible server, safetensors, GGUF, ONNX, tokenizers and DataFrames."
+ },
+ {
+  "name": "Bleedvalve",
+  "url": "https://github.com/codzz/bleedvalve",
+  "cat": "desktop",
+  "desc": "Disk space map for Windows, macOS and Linux that also shows what is inside WSL and Docker Desktop disks on Windows, and shrinks them."
  }
 ]

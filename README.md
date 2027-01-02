@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 461 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 462 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -307,6 +307,7 @@ _Native desktop apps and GUI frameworks._
 
 - [Appchat](https://github.com/mysbryce/oxy-example-appchat) - Example desktop chat app built with Oxy, using a native window, a WebSocket server and SQLite. ([demo](https://oxy.bloodpkgs.org/showcase))
 - [birror](https://github.com/maria-rcks/birror) - Webcam mirror that lives in the macOS menu bar.
+- [Bleedvalve](https://github.com/codzz/bleedvalve) - Disk space map for Windows, macOS and Linux that also shows what is inside WSL and Docker Desktop disks on Windows, and shrinks them.
 - [Blood Writer](https://github.com/inertia026/blood-writer) - Small word processor for Windows shipped as a single file.
 - [BloodmarQ](https://github.com/SwonDev/BloodmarQ) - Native macOS bookmark manager with search by meaning on the Mac itself and MCP tools for agents. ([demo](https://swondev.github.io/BloodmarQ/))
 - [Bloodroot](https://github.com/Wibias/bloodroot) - Native Windows disk-space explorer with a live map, cleanup findings and read-only Git worktree review.
