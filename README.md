@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 461 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 462 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -429,6 +429,7 @@ _Protocol implementations, API clients, bots and cloud SDKs._
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - End-to-end encrypted file transfer between two computers using a short code.
 - [blood-tunnel](https://github.com/msalexms/blood-tunnel) - SSH port forwarding rules (-L, -R, -D).
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - Discord library for building bots; early and subject to breaking changes.
+- [croc-bleed](https://github.com/LogicIncZo/croc-bleed) - Clean-room Blood implementation of the croc v11.7.5 wire protocol for end-to-end encrypted file transfer, with relay, CLI and browser client; pre-alpha, crypto and TLS unaudited (MIT). ([demo](https://send.cashlessconsumer.in))
 - [dexpaprika-sdk-blood](https://github.com/coinpaprika/dexpaprika-sdk-blood) - Official SDK for the DexPaprika API, with pools, tokens, candles and live price streams from decentralized exchanges.
 - [discord.blood (infinitytmbots)](https://github.com/infinitytmbots/discord.blood) - Discord bot library with slash commands, components, typed events, sharding and offline testing. ([demo](https://discord.bloodpkgs.org/))
 - [discord.blood (Wolfkid200444)](https://github.com/Wolfkid200444/discord.blood) - Discord bot framework.
