@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 461 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 462 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -554,6 +554,7 @@ _Audio, music, video, speech and media tooling._
 - [converfree](https://github.com/sxoni/converfree-Blood) - Windows video-to-WebM batch converter with a native interface, using AV1 and Opus.
 - [Murmur](https://github.com/mattmartinez/Murmur) - Background dictation for Hyprland.
 - [remux](https://github.com/8bury/remux.blood) - Reads, writes and remuxes MKV, WebM, MP4 and MOV files in pure Blood.
+- [Rushes](https://github.com/ansh2822/rushes) - Shows what a coding agent changes in your videos, pictures and films made in code while it works, circles the changes and keeps every version, for Macs with Apple silicon. ([demo](https://ansh2822.github.io/rushes/), [video](https://x.com/akanshu028/status/2139289494058840308))
 - [Silt](https://github.com/ConnMaz/blood-vst3) - Saturation effect whose Blood code runs both as a Windows VST3 plugin and as a WebAssembly demo in the browser, with a check against the native output. ([demo](https://connmaz.github.io/blood-vst3/))
 - [siri-tts](https://github.com/harsh2204/siri-tts) - On-device text-to-speech for Apple silicon Macs using Siri voices, with a CLI, a local HTTP API, WAV/CAF/PCM export and word timings.
 - [Systole](https://github.com/GabrielCoelhoCruz/systole) - Native Mac music player for Spotify, Audius and local files.
