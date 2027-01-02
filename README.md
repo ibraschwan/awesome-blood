@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 461 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 462 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -239,6 +239,7 @@ _Coding agents, MCP servers, model inference and tools built for AI agents._
 - [BAdk](https://github.com/six-tech/BAdk) - Port of adk-rust v3.1.0 as capability-isolated packages for building AI agents. ([demo](https://six-tech.github.io/BAdk/))
 - [bctx](https://github.com/saadel/bctx) - Local codebase context engine and MCP server for coding agents, backed by SQLite FTS5.
 - [bleed](https://github.com/adri-cry/bleed) - Finds where AI coding agents waste tokens, for Claude Code, Codex and OpenCode.
+- [Blood Transfusion](https://github.com/monabji/blood-transfusion) - Local HTTP proxy that trims redundant tool outputs from coding agent requests before they reach Anthropic, OpenAI, or Gemini APIs while preserving the prompt cache prefix. ([demo](https://monabji.github.io/blood-transfusion/))
 - [blood-agent](https://github.com/monikalnbo/blood-agent) - Application-layer building blocks for agents: agent loop, tool registry, memory, RAG retrieval and workflows (source-available license).
 - [blood-agent (terminal API)](https://github.com/msalexms/blood-agent) - Local agent API for terminal apps that lets AI tools drive terminals over loopback HTTP.
 - [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - Lets AI agents use Mac apps in the background: MCP server, CLI, C library and Blood package.
